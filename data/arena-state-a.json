@@ -13269,8 +13269,158 @@
    "reason": "候选清一色半导体今日普涨4%~10%,耐科、大港已接近涨停是最后一棒,我不接;中芯龙芯广立微这类抱团票还没极端拥挤但价位也不便宜,盘前空着仓位等回落更干净。",
    "status": "expired",
    "note": "撮合日 2026-11-24 ≠ 下单日 2026-11-23"
+  },
+  {
+   "id": 476,
+   "fill_date": "2026-11-30",
+   "master": "buffett",
+   "action": "HOLD",
+   "sym": "",
+   "reason": "我已满仓8个我真正看得懂的好生意，现金留着等更好的价，追高和凑单都不是我的游戏。",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "id": 477,
+   "fill_date": "2026-11-30",
+   "master": "duan",
+   "action": "HOLD",
+   "sym": "",
+   "reason": "手里都是我看得懂的顶级好生意,茅台五粮液福耀迈瑞,文化本分、模式一流,不折腾。",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "id": 478,
+   "fill_date": "2026-11-30",
+   "master": "duan",
+   "action": "HOLD",
+   "sym": "",
+   "reason": "现金只剩6万多,不够再开一仓,而三个候选今天都没给我明显便宜的价,那就空着等,追高是傻事。",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "id": 479,
+   "fill_date": "2026-11-30",
+   "master": "serenity",
+   "action": "HOLD",
+   "sym": "",
+   "reason": "十仓已满、现金只剩¥830,所有持仓都是我亲手挑的全村唯一卡脖子,没理由在这个位置自残换仓。",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "id": 480,
+   "fill_date": "2026-11-30",
+   "master": "serenity",
+   "action": "HOLD",
+   "sym": "",
+   "reason": "锗业-5.9%、中稀-6.3%被错杀,但InP和镝铽的瓶颈逻辑没坏,下游光通信和稀土武器化的钱还在涌,我按兵不动不止损。",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "id": 481,
+   "fill_date": "2026-11-30",
+   "master": "serenity",
+   "action": "HOLD",
+   "sym": "",
+   "reason": "兆威+22%是灵巧手结构件的方向性兑现,Optimus量产洪流还没真正开闸,这种票我不会提前下车。",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "id": 482,
+   "fill_date": "2026-11-30",
+   "master": "druckenmiller",
+   "action": "SELL",
+   "sym": "688506",
+   "reason": "创新药不是流动性主风口，成本以下还磨蹭，错了就砍，腾出子弹给最硬的半导体和AI基建。",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "id": 483,
+   "fill_date": "2026-11-30",
+   "master": "druckenmiller",
+   "action": "SELL",
+   "sym": "603501",
+   "reason": "豪威在半导体里是最弱的马，成本下方走不动，逆势的刀不接，换成跑得最猛的。",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "id": 484,
+   "fill_date": "2026-11-30",
+   "master": "druckenmiller",
+   "action": "HOLD",
+   "sym": "",
+   "reason": "华丰+22.8%是组合里跑最猛的马，AI互联+军工双顺风，趋势没转就继续骑。",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "id": 485,
+   "fill_date": "2026-11-30",
+   "master": "druckenmiller",
+   "action": "HOLD",
+   "sym": "",
+   "reason": "中芯是国家级半导体顺风的核心载体，+5.5%趋势完好，拿住。",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "id": 486,
+   "fill_date": "2026-11-30",
+   "master": "druckenmiller",
+   "action": "BUY",
+   "sym": "300604",
+   "reason": "先进封装/HBM放量是AI基建最硬的边际，机构抱团趋势向上，+11.7%还没透支，骑最强的马。",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "id": 487,
+   "fill_date": "2026-11-30",
+   "master": "druckenmiller",
+   "action": "BUY",
+   "sym": "301095",
+   "reason": "广立微半导体国产替代+出口管制顺风最硬，今日仅+3.7%价位不高，顺风低位切入。",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "id": 488,
+   "fill_date": "2026-11-30",
+   "master": "sentiment",
+   "action": "SELL",
+   "sym": "603129",
+   "reason": "春风动力浮亏-3.6%、资金没接力也没情绪共振，死水票，先出掉不占弹性仓位。",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "id": 489,
+   "fill_date": "2026-11-30",
+   "master": "sentiment",
+   "action": "HOLD",
+   "sym": "",
+   "reason": "广立微、视涯、生益、拓维都是半导体/AI硬件主线抱团票，资金还在场、情绪没到极端狂热，继续拿。",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "id": 490,
+   "fill_date": "2026-11-30",
+   "master": "sentiment",
+   "action": "HOLD",
+   "sym": "",
+   "reason": "隆鑫通用低空经济情绪偏弱但没破位，微利先放着看资金是否回流。",
+   "status": "pending",
+   "note": ""
   }
  ],
- "next_order_id": 476,
+ "next_order_id": 491,
  "splits": []
 }

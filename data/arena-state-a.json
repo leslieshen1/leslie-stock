@@ -4,7 +4,7 @@
   "duan": 62445.0,
   "serenity": 830.0,
   "druckenmiller": 65744.0,
-  "sentiment": 76314.0
+  "sentiment": 143755.0
  },
  "positions": [
   {
@@ -162,13 +162,6 @@
    "entry_date": "2026-11-19"
   },
   {
-   "master": "sentiment",
-   "sym": "301095",
-   "shares": 2100,
-   "entry": 57.08,
-   "entry_date": "2026-11-20"
-  },
-  {
    "master": "serenity",
    "sym": "688582",
    "shares": 2100,
@@ -176,24 +169,10 @@
    "entry_date": "2026-11-24"
   },
   {
-   "master": "sentiment",
-   "sym": "688781",
-   "shares": 2300,
-   "entry": 49.06,
-   "entry_date": "2026-11-24"
-  },
-  {
    "master": "serenity",
    "sym": "000831",
    "shares": 1300,
    "entry": 37.11,
-   "entry_date": "2026-11-25"
-  },
-  {
-   "master": "sentiment",
-   "sym": "688183",
-   "shares": 1500,
-   "entry": 74.55,
    "entry_date": "2026-11-25"
   },
   {
@@ -254,10 +233,31 @@
   },
   {
    "master": "sentiment",
-   "sym": "002261",
-   "shares": 5300,
-   "entry": 20.96,
-   "entry_date": "2026-11-27"
+   "sym": "002829",
+   "shares": 9500,
+   "entry": 13.42,
+   "entry_date": "2026-12-01"
+  },
+  {
+   "master": "sentiment",
+   "sym": "688331",
+   "shares": 1300,
+   "entry": 92.98,
+   "entry_date": "2026-12-01"
+  },
+  {
+   "master": "sentiment",
+   "sym": "000426",
+   "shares": 5900,
+   "entry": 21.62,
+   "entry_date": "2026-12-01"
+  },
+  {
+   "master": "sentiment",
+   "sym": "002430",
+   "shares": 4900,
+   "entry": 25.73,
+   "entry_date": "2026-12-01"
   }
  ],
  "nav": [
@@ -2835,6 +2835,31 @@
    "master": "sentiment",
    "date": "2026-11-27",
    "nav": 751217.0
+  },
+  {
+   "master": "buffett",
+   "date": "2026-12-01",
+   "nav": 1067776.0
+  },
+  {
+   "master": "duan",
+   "date": "2026-12-01",
+   "nav": 1147454.0
+  },
+  {
+   "master": "serenity",
+   "date": "2026-12-01",
+   "nav": 672464.0
+  },
+  {
+   "master": "druckenmiller",
+   "date": "2026-12-01",
+   "nav": 548375.0
+  },
+  {
+   "master": "sentiment",
+   "date": "2026-12-01",
+   "nav": 857011.0
   }
  ],
  "trades": [
@@ -8517,6 +8542,86 @@
    "price": 20.96,
    "reason": "华为+AI算力+信创三标签叠加,散户与游资活跃度高。",
    "src": "rule"
+  },
+  {
+   "date": "2026-12-01",
+   "master": "sentiment",
+   "side": "SELL",
+   "sym": "301095",
+   "shares": 2100,
+   "price": 71.23,
+   "reason": "+24.8% 止盈落袋 —— 情绪给的钱要趁情绪还在时拿走",
+   "src": "rule"
+  },
+  {
+   "date": "2026-12-01",
+   "master": "sentiment",
+   "side": "SELL",
+   "sym": "688781",
+   "shares": 2300,
+   "price": 59.97,
+   "reason": "+22.2% 止盈落袋 —— 情绪给的钱要趁情绪还在时拿走",
+   "src": "rule"
+  },
+  {
+   "date": "2026-12-01",
+   "master": "sentiment",
+   "side": "SELL",
+   "sym": "688183",
+   "shares": 1500,
+   "price": 98.31,
+   "reason": "+31.9% 止盈落袋 —— 情绪给的钱要趁情绪还在时拿走",
+   "src": "rule"
+  },
+  {
+   "date": "2026-12-01",
+   "master": "sentiment",
+   "side": "SELL",
+   "sym": "002261",
+   "shares": 5300,
+   "price": 25.37,
+   "reason": "+21.0% 止盈落袋 —— 情绪给的钱要趁情绪还在时拿走",
+   "src": "rule"
+  },
+  {
+   "date": "2026-12-01",
+   "master": "sentiment",
+   "side": "BUY",
+   "sym": "002829",
+   "shares": 9500,
+   "price": 13.42,
+   "reason": "军工+无人机题材活跃,情绪偏暖。",
+   "src": "rule"
+  },
+  {
+   "date": "2026-12-01",
+   "master": "sentiment",
+   "side": "BUY",
+   "sym": "688331",
+   "shares": 1300,
+   "price": 92.98,
+   "reason": "创新药出海是当前医药板块最热主线,百元股+ADC龙头自带话题,License-out消息是情绪引爆点。",
+   "src": "rule"
+  },
+  {
+   "date": "2026-12-01",
+   "master": "sentiment",
+   "side": "BUY",
+   "sym": "000426",
+   "shares": 5900,
+   "price": 21.62,
+   "reason": "小金属+AI 焊料+银光伏多重题材,资金在金属涨价时抱团炒。",
+   "src": "rule"
+  },
+  {
+   "date": "2026-12-01",
+   "master": "sentiment",
+   "side": "BUY",
+   "sym": "002430",
+   "shares": 4900,
+   "price": 25.73,
+   "reason": "半导体+聚变双题材加持,工业龙头难得有情绪弹性。",
+   "src": "rule"
   }
  ],
  "orders": [
@@ -13277,8 +13382,8 @@
    "action": "HOLD",
    "sym": "",
    "reason": "我已满仓8个我真正看得懂的好生意，现金留着等更好的价，追高和凑单都不是我的游戏。",
-   "status": "pending",
-   "note": ""
+   "status": "expired",
+   "note": "撮合日 2026-12-01 ≠ 下单日 2026-11-30"
   },
   {
    "id": 477,
@@ -13287,8 +13392,8 @@
    "action": "HOLD",
    "sym": "",
    "reason": "手里都是我看得懂的顶级好生意,茅台五粮液福耀迈瑞,文化本分、模式一流,不折腾。",
-   "status": "pending",
-   "note": ""
+   "status": "expired",
+   "note": "撮合日 2026-12-01 ≠ 下单日 2026-11-30"
   },
   {
    "id": 478,
@@ -13297,8 +13402,8 @@
    "action": "HOLD",
    "sym": "",
    "reason": "现金只剩6万多,不够再开一仓,而三个候选今天都没给我明显便宜的价,那就空着等,追高是傻事。",
-   "status": "pending",
-   "note": ""
+   "status": "expired",
+   "note": "撮合日 2026-12-01 ≠ 下单日 2026-11-30"
   },
   {
    "id": 479,
@@ -13307,8 +13412,8 @@
    "action": "HOLD",
    "sym": "",
    "reason": "十仓已满、现金只剩¥830,所有持仓都是我亲手挑的全村唯一卡脖子,没理由在这个位置自残换仓。",
-   "status": "pending",
-   "note": ""
+   "status": "expired",
+   "note": "撮合日 2026-12-01 ≠ 下单日 2026-11-30"
   },
   {
    "id": 480,
@@ -13317,8 +13422,8 @@
    "action": "HOLD",
    "sym": "",
    "reason": "锗业-5.9%、中稀-6.3%被错杀,但InP和镝铽的瓶颈逻辑没坏,下游光通信和稀土武器化的钱还在涌,我按兵不动不止损。",
-   "status": "pending",
-   "note": ""
+   "status": "expired",
+   "note": "撮合日 2026-12-01 ≠ 下单日 2026-11-30"
   },
   {
    "id": 481,
@@ -13327,8 +13432,8 @@
    "action": "HOLD",
    "sym": "",
    "reason": "兆威+22%是灵巧手结构件的方向性兑现,Optimus量产洪流还没真正开闸,这种票我不会提前下车。",
-   "status": "pending",
-   "note": ""
+   "status": "expired",
+   "note": "撮合日 2026-12-01 ≠ 下单日 2026-11-30"
   },
   {
    "id": 482,
@@ -13337,8 +13442,8 @@
    "action": "SELL",
    "sym": "688506",
    "reason": "创新药不是流动性主风口，成本以下还磨蹭，错了就砍，腾出子弹给最硬的半导体和AI基建。",
-   "status": "pending",
-   "note": ""
+   "status": "expired",
+   "note": "撮合日 2026-12-01 ≠ 下单日 2026-11-30"
   },
   {
    "id": 483,
@@ -13347,8 +13452,8 @@
    "action": "SELL",
    "sym": "603501",
    "reason": "豪威在半导体里是最弱的马，成本下方走不动，逆势的刀不接，换成跑得最猛的。",
-   "status": "pending",
-   "note": ""
+   "status": "expired",
+   "note": "撮合日 2026-12-01 ≠ 下单日 2026-11-30"
   },
   {
    "id": 484,
@@ -13357,8 +13462,8 @@
    "action": "HOLD",
    "sym": "",
    "reason": "华丰+22.8%是组合里跑最猛的马，AI互联+军工双顺风，趋势没转就继续骑。",
-   "status": "pending",
-   "note": ""
+   "status": "expired",
+   "note": "撮合日 2026-12-01 ≠ 下单日 2026-11-30"
   },
   {
    "id": 485,
@@ -13367,8 +13472,8 @@
    "action": "HOLD",
    "sym": "",
    "reason": "中芯是国家级半导体顺风的核心载体，+5.5%趋势完好，拿住。",
-   "status": "pending",
-   "note": ""
+   "status": "expired",
+   "note": "撮合日 2026-12-01 ≠ 下单日 2026-11-30"
   },
   {
    "id": 486,
@@ -13377,8 +13482,8 @@
    "action": "BUY",
    "sym": "300604",
    "reason": "先进封装/HBM放量是AI基建最硬的边际，机构抱团趋势向上，+11.7%还没透支，骑最强的马。",
-   "status": "pending",
-   "note": ""
+   "status": "expired",
+   "note": "撮合日 2026-12-01 ≠ 下单日 2026-11-30"
   },
   {
    "id": 487,
@@ -13387,8 +13492,8 @@
    "action": "BUY",
    "sym": "301095",
    "reason": "广立微半导体国产替代+出口管制顺风最硬，今日仅+3.7%价位不高，顺风低位切入。",
-   "status": "pending",
-   "note": ""
+   "status": "expired",
+   "note": "撮合日 2026-12-01 ≠ 下单日 2026-11-30"
   },
   {
    "id": 488,
@@ -13397,8 +13502,8 @@
    "action": "SELL",
    "sym": "603129",
    "reason": "春风动力浮亏-3.6%、资金没接力也没情绪共振，死水票，先出掉不占弹性仓位。",
-   "status": "pending",
-   "note": ""
+   "status": "expired",
+   "note": "撮合日 2026-12-01 ≠ 下单日 2026-11-30"
   },
   {
    "id": 489,
@@ -13407,8 +13512,8 @@
    "action": "HOLD",
    "sym": "",
    "reason": "广立微、视涯、生益、拓维都是半导体/AI硬件主线抱团票，资金还在场、情绪没到极端狂热，继续拿。",
-   "status": "pending",
-   "note": ""
+   "status": "expired",
+   "note": "撮合日 2026-12-01 ≠ 下单日 2026-11-30"
   },
   {
    "id": 490,
@@ -13417,8 +13522,8 @@
    "action": "HOLD",
    "sym": "",
    "reason": "隆鑫通用低空经济情绪偏弱但没破位，微利先放着看资金是否回流。",
-   "status": "pending",
-   "note": ""
+   "status": "expired",
+   "note": "撮合日 2026-12-01 ≠ 下单日 2026-11-30"
   }
  ],
  "next_order_id": 491,

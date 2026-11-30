@@ -12474,9 +12474,189 @@
    "reason": "中概被打到地板人人嫌、盘口冷清正是聪明钱悄悄回补位,今晨大盘普涨+2.25%风偏回来,冷门埋伏比追高安全。",
    "status": "pending",
    "note": ""
+  },
+  {
+   "id": 678,
+   "fill_date": "2026-11-30",
+   "master": "buffett",
+   "action": "HOLD",
+   "sym": "",
+   "reason": "我这八个仓位个个是宽护城河的好生意,TSM、GOOG账面浮亏不改变生意本质,我买的是十年二十年,不是今天的报价。",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "id": 679,
+   "fill_date": "2026-11-30",
+   "master": "duan",
+   "action": "HOLD",
+   "sym": "",
+   "reason": "四个仓位全是看了十年也挑不出毛病的好生意,文化本分,盘前这点波动跟我没关系,拿着就是了。",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "id": 680,
+   "fill_date": "2026-11-30",
+   "master": "duan",
+   "action": "HOLD",
+   "sym": "",
+   "reason": "TSM现在浮亏我一点不慌,它替全世界做制程、客户离不开它,这种生意价格跌反而是送分,我只管拿住。",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "id": 681,
+   "fill_date": "2026-11-30",
+   "master": "duan",
+   "action": "HOLD",
+   "sym": "",
+   "reason": "候选里不少是顶级好生意,但今天不少已经爆拉,我不接最后一棒;现金留着等真正的便宜,不为买满去追高。",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "id": 682,
+   "fill_date": "2026-11-30",
+   "master": "serenity",
+   "action": "SELL",
+   "sym": "LITE",
+   "reason": "-37%深套、成本$820买在天花板上,InP瓶颈逻辑没变但我这仓已被错杀的那块本金吃光了,盘前+4.77%反抽给我出场窗口,换成没被定死的瓶颈标的。",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "id": 683,
+   "fill_date": "2026-11-30",
+   "master": "serenity",
+   "action": "BUY",
+   "sym": "STVN",
+   "reason": "GLP-1量产洪流底下真正卡脖子的硼硅玻璃cartridge+无菌灌装,盘前只+0.67%没爆拉、还在pre-rerating阶段,四件套齐、下游每一支笔都吃它BOM,这才是我该加的冷门上游。",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "id": 684,
+   "fill_date": "2026-11-30",
+   "master": "serenity",
+   "action": "HOLD",
+   "sym": "",
+   "reason": "STX/ACLS/LASR/LPTH/AMPX这些今日盘前已经+6%~+10%爆拉,我的评分是对生意不是对这个价位,绝不接最后一棒,宁可空着等回落。",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "id": 685,
+   "fill_date": "2026-11-30",
+   "master": "druckenmiller",
+   "action": "SELL",
+   "sym": "CEG",
+   "reason": "电力主线我留纯载体,但CEG已-12.3%逆风跑输TLN,趋势转坏的仓我不扛,砍掉换强马。",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "id": 686,
+   "fill_date": "2026-11-30",
+   "master": "druckenmiller",
+   "action": "SELL",
+   "sym": "VST",
+   "reason": "同样-12.5%,机械止损边缘的弱马,逆流动性的风就不碰,先砍出血。",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "id": 687,
+   "fill_date": "2026-11-30",
+   "master": "druckenmiller",
+   "action": "BUY",
+   "sym": "META",
+   "reason": "纳指盘前领涨+0.86%,这是AI+流动性最硬的旗舰,盘前只+0.85%没爆拉,顺风高弹性载体我上。",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "id": 688,
+   "fill_date": "2026-11-30",
+   "master": "druckenmiller",
+   "action": "BUY",
+   "sym": "MPWR",
+   "reason": "AI capex是最大流动性叙事,纯血半导体弹性载体,盘前+2.77%趋势仍在,顺这匹马。",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "id": 689,
+   "fill_date": "2026-11-30",
+   "master": "druckenmiller",
+   "action": "HOLD",
+   "sym": "",
+   "reason": "LLY肥胖龙头、SEZL/BB强马、TLN电力纯载体继续骑,趋势没转不动。",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "id": 690,
+   "fill_date": "2026-11-30",
+   "master": "sentiment",
+   "action": "SELL",
+   "sym": "SUPV",
+   "reason": "阿根廷主题票已亏35%、情绪顺风时你没赢它反转时跌成这样,死水亏钱仓必须砍掉换子弹。",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "id": 691,
+   "fill_date": "2026-11-30",
+   "master": "sentiment",
+   "action": "SELL",
+   "sym": "FCNCA",
+   "reason": "盘前虽+2.48%但已亏8.5%濒临机械止损线,天价股换手稀薄、没有新资金流入催化,先出。",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "id": 692,
+   "fill_date": "2026-11-30",
+   "master": "sentiment",
+   "action": "SELL",
+   "sym": "LQDA",
+   "reason": "官司事件驱动赚了35%,这种极易瞬间反转的情绪票,锁利走人不贪最后一段。",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "id": 693,
+   "fill_date": "2026-11-30",
+   "master": "sentiment",
+   "action": "BUY",
+   "sym": "BBD",
+   "reason": "$2.8巴西破银行人人嫌、价值/高股息EM资金在冰点里悄悄进,盘前只+0.36%没爆拉,正是反向埋伏位。",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "id": 694,
+   "fill_date": "2026-11-30",
+   "master": "sentiment",
+   "action": "BUY",
+   "sym": "BBDO",
+   "reason": "同一条巴西冰点反向线,被遗忘多年的高股息大盘今日刚启动,钱从冰点往上抬、不拥挤。",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "id": 695,
+   "fill_date": "2026-11-30",
+   "master": "sentiment",
+   "action": "HOLD",
+   "sym": "",
+   "reason": "贵金属/银矿一堆候选盘前已翻红掉头,情绪偏热拥挤度抬头,不接最后一棒。",
+   "status": "pending",
+   "note": ""
   }
  ],
- "next_order_id": 678,
+ "next_order_id": 696,
  "notes": [
   {
    "date": "2026-06-12",

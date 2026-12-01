@@ -12654,9 +12654,189 @@
    "reason": "贵金属/银矿一堆候选盘前已翻红掉头,情绪偏热拥挤度抬头,不接最后一棒。",
    "status": "pending",
    "note": ""
+  },
+  {
+   "id": 696,
+   "fill_date": "2026-12-01",
+   "master": "buffett",
+   "action": "HOLD",
+   "sym": "",
+   "reason": "我这八门生意都是看得懂的宽护城河——TSM、谷歌、Meta、ACGL、VRSN、BLK、ZTS、PEP,短期价格波动与我无关,我拿的是十年的owner earnings。",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "id": 697,
+   "fill_date": "2026-12-01",
+   "master": "buffett",
+   "action": "HOLD",
+   "sym": "",
+   "reason": "候选里的好生意Costco、AXP、CB、MKL我都爱,但要么贵得只能坐板凳看,要么现金只剩三万多,凑不出一仓,不为买满而追高。",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "id": 698,
+   "fill_date": "2026-12-01",
+   "master": "duan",
+   "action": "HOLD",
+   "sym": "",
+   "reason": "这四门生意我看了几十年都挑不出毛病,好公司拿着不动就是最好的操作,不折腾。",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "id": 699,
+   "fill_date": "2026-12-01",
+   "master": "serenity",
+   "action": "SELL",
+   "sym": "LITE",
+   "reason": "昨收$514被腰斩、成本$820深亏37%，盘前反弹正好借机出，瓶颈逻辑没变但这仓位的止损纪律该认了，换更干净的钱。",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "id": 700,
+   "fill_date": "2026-12-01",
+   "master": "serenity",
+   "action": "BUY",
+   "sym": "UAMY",
+   "reason": "锑的西半球冶炼单点，和我手里PPTA同一条卡脖子链，盘前才+3.44%没爆拉，冷门小盘被错杀正合我胃口，方向性做多。",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "id": 701,
+   "fill_date": "2026-12-01",
+   "master": "serenity",
+   "action": "HOLD",
+   "sym": "",
+   "reason": "STX/VECO/LASR/LPTH/AIP今日盘前都已爆拉4%+，不接最后一棒；其余持仓瓶颈四件套仍齐，深亏的是β回撤不是逻辑破，按兵不动。",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "id": 702,
+   "fill_date": "2026-12-01",
+   "master": "druckenmiller",
+   "action": "SELL",
+   "sym": "VST",
+   "reason": "逆风仓位亏12.5%,电力载体趋势已转,我手里CEG也同样在亏,这种逆流动性的仓位我不留,砍掉止损。",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "id": 703,
+   "fill_date": "2026-12-01",
+   "master": "druckenmiller",
+   "action": "SELL",
+   "sym": "CEG",
+   "reason": "同样亏12.3%快到机械止损线,电力叙事没能把它拉回来,错了就砍,不跟它死磕。",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "id": 704,
+   "fill_date": "2026-12-01",
+   "master": "druckenmiller",
+   "action": "SELL",
+   "sym": "TENB",
+   "reason": "盘前-2.06%动量继续降温,我自己都说动量在走弱,没理由占着弹药,出掉换马。",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "id": 705,
+   "fill_date": "2026-12-01",
+   "master": "druckenmiller",
+   "action": "BUY",
+   "sym": "META",
+   "reason": "评分88的旗舰,盘前只+0.69%没爆拉,AI+流动性现金流最硬的高弹性载体,纳指领涨这就是风口,我上。",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "id": 706,
+   "fill_date": "2026-12-01",
+   "master": "druckenmiller",
+   "action": "BUY",
+   "sym": "GFI",
+   "reason": "黄金央行扫货+实际利率见顶的大趋势正在兑现,盘前+3.54%趋势确认不是接刀,高弹性纯多头载体我骑。",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "id": 707,
+   "fill_date": "2026-12-01",
+   "master": "druckenmiller",
+   "action": "HOLD",
+   "sym": "",
+   "reason": "TLN、LLY、SEZL、BB、MANH都在顺风且盈利,趋势没转我不动。",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "id": 708,
+   "fill_date": "2026-12-01",
+   "master": "sentiment",
+   "action": "SELL",
+   "sym": "SUPV",
+   "reason": "已经-35%还在亏,阿根廷主题票情绪一旦反转就是深坑,这种死套资金我不等它回本,留着也是情绪拥挤的尾巴。",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "id": 709,
+   "fill_date": "2026-12-01",
+   "master": "sentiment",
+   "action": "SELL",
+   "sym": "FCNCA",
+   "reason": "盘前+3.4%给了个出逃窗口,但这票亏8.5%、昨天才被区域银行情绪带起,资金托底不牢,我趁反弹减掉这块拖累。",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "id": 710,
+   "fill_date": "2026-12-01",
+   "master": "sentiment",
+   "action": "HOLD",
+   "sym": "",
+   "reason": "+35%的事件驱动盈利单,钱还在押它赢官司,情绪没见顶就让利润奔跑,但手指放在卖出键上。",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "id": 711,
+   "fill_date": "2026-12-01",
+   "master": "sentiment",
+   "action": "HOLD",
+   "sym": "",
+   "reason": "物理AI资金还在往里走、盘前+1.98%续暖,拥挤但没到狂热,顺势拿着。",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "id": 712,
+   "fill_date": "2026-12-01",
+   "master": "sentiment",
+   "action": "BUY",
+   "sym": "BBD",
+   "reason": "巴西高股息EM票还在冰点、盘前几乎没动没被爆拉,正是价值/EM资金悄悄进的反向埋伏位,不追高就该埋在这种死水边缘。",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "id": 713,
+   "fill_date": "2026-12-01",
+   "master": "sentiment",
+   "action": "BUY",
+   "sym": "QFIN",
+   "reason": "中概从冰点往上抬、资金慢慢回流,今日才+13%盘前未爆,便宜高股息回购给托底,小仓埋伏情绪拐点。",
+   "status": "pending",
+   "note": ""
   }
  ],
- "next_order_id": 696,
+ "next_order_id": 714,
  "notes": [
   {
    "date": "2026-06-12",

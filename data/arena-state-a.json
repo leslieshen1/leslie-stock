@@ -13725,8 +13725,188 @@
    "reason": "半导体+聚变双题材，工业龙头难得有弹性，持有。",
    "status": "filled",
    "note": ""
+  },
+  {
+   "id": 506,
+   "fill_date": "2026-12-03",
+   "master": "buffett",
+   "action": "HOLD",
+   "sym": "",
+   "reason": "我这八门生意护城河都还在，账面也都是盈利或小幅浮亏，没有理由因为短期波动去动它们。",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "id": 507,
+   "fill_date": "2026-12-03",
+   "master": "buffett",
+   "action": "HOLD",
+   "sym": "",
+   "reason": "豪迈科技浮亏11%，但轮胎模具隐形冠军的生意质量没变，我买的是生意不是报价，继续持有。",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "id": 508,
+   "fill_date": "2026-12-03",
+   "master": "buffett",
+   "action": "HOLD",
+   "sym": "",
+   "reason": "现金只剩5.6万，不足一个标准仓，候选里没有一个便宜到让我动用零钱追进去——宁可空着等好价。",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "id": 509,
+   "fill_date": "2026-12-03",
+   "master": "duan",
+   "action": "HOLD",
+   "sym": "",
+   "reason": "四个仓位都是我看得懂的好生意、文化也本分,拿着就是了,不折腾。",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "id": 510,
+   "fill_date": "2026-12-03",
+   "master": "duan",
+   "action": "HOLD",
+   "sym": "",
+   "reason": "汾酒今天盘前已经窜了3.4%,好生意也别追这一棒,等它自己回来。",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "id": 511,
+   "fill_date": "2026-12-03",
+   "master": "duan",
+   "action": "HOLD",
+   "sym": "",
+   "reason": "钢联、万华都是好模式,但现金留着等个更舒服的价位,买满不是本事。",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "id": 512,
+   "fill_date": "2026-12-03",
+   "master": "serenity",
+   "action": "HOLD",
+   "sym": "",
+   "reason": "九仓满配、全是真·卡脖子单点,盈利都在跑,现金只剩¥830,没子弹也没必要动——赢家不碰。",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "id": 513,
+   "fill_date": "2026-12-03",
+   "master": "serenity",
+   "action": "BUY",
+   "sym": "002050",
+   "reason": "三花是Optimus灵巧手已认证的精密阀件独苗,今日-0.8%没追高,正是人形量产洪流前的卡位,可惜现金不够。",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "id": 514,
+   "fill_date": "2026-12-03",
+   "master": "druckenmiller",
+   "action": "HOLD",
+   "sym": "",
+   "reason": "半导体国产替代+AI算力这条政策流动性大风还在吹,我这堆高弹性载体全在风里,华丰+83%、屹唐+30%趋势未转,不动。",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "id": 515,
+   "fill_date": "2026-12-03",
+   "master": "druckenmiller",
+   "action": "SELL",
+   "sym": "002371",
+   "reason": "北方华创+0.4%趴着不动，同样是半导体设备风却跑不动，这匹马明显掉队，割掉换现金等更强的载体。",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "id": 516,
+   "fill_date": "2026-12-03",
+   "master": "druckenmiller",
+   "action": "BUY",
+   "sym": "688361",
+   "reason": "中科飞测评分84、今日+5.1%还没爆拉接近涨停，量检设备是国产替代最硬环节且动量正起，用北方华创腾出的仓位骑这匹更强的马。",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "id": 517,
+   "fill_date": "2026-12-03",
+   "master": "sentiment",
+   "action": "SELL",
+   "sym": "688331",
+   "reason": "创新药情绪已经狂热+3.5%在手，License-out预期差已被price in，趁资金还抱团时兑现，情绪反转极快不恋战。",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "id": 518,
+   "fill_date": "2026-12-03",
+   "master": "sentiment",
+   "action": "SELL",
+   "sym": "002430",
+   "reason": "聚变半导体双题材但盘前仍-1%、持仓亏损，死水无增量资金入场，情绪没点着就是没戏，换出。",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "id": 519,
+   "fill_date": "2026-12-03",
+   "master": "sentiment",
+   "action": "HOLD",
+   "sym": "",
+   "reason": "低空经济仍是阶段性聚资金热门，情绪偏顺，拿着观察资金是否继续流入。",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "id": 520,
+   "fill_date": "2026-12-03",
+   "master": "sentiment",
+   "action": "HOLD",
+   "sym": "",
+   "reason": "强势出海消费的资金叙事还在延续，不追不减。",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "id": 521,
+   "fill_date": "2026-12-03",
+   "master": "sentiment",
+   "action": "HOLD",
+   "sym": "",
+   "reason": "军工无人机情绪偏暖，和智明达同向，先留着。",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "id": 522,
+   "fill_date": "2026-12-03",
+   "master": "sentiment",
+   "action": "BUY",
+   "sym": "688352",
+   "reason": "先进封装连创新高、资金正在抱团，趋势确立且今日仅+11%未封死涨停，是现在最干净的主流资金入场方向。",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "id": 523,
+   "fill_date": "2026-12-03",
+   "master": "sentiment",
+   "action": "BUY",
+   "sym": "688392",
+   "reason": "复合集流体+半导体设备主线有基金重仓背书，+10.7%非一字板，顺势接力聪明钱不接散户最后一棒。",
+   "status": "pending",
+   "note": ""
   }
  ],
- "next_order_id": 506,
+ "next_order_id": 524,
  "splits": []
 }

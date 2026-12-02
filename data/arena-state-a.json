@@ -3,8 +3,8 @@
   "buffett": 56017.0,
   "duan": 62445.0,
   "serenity": 830.0,
-  "druckenmiller": 65744.0,
-  "sentiment": 143755.0
+  "druckenmiller": 115989.0,
+  "sentiment": 268717.0
  },
  "positions": [
   {
@@ -198,23 +198,9 @@
   },
   {
    "master": "druckenmiller",
-   "sym": "000400",
-   "shares": 2100,
-   "entry": 25.6,
-   "entry_date": "2026-11-26"
-  },
-  {
-   "master": "druckenmiller",
    "sym": "002179",
    "shares": 1600,
    "entry": 32.7,
-   "entry_date": "2026-11-26"
-  },
-  {
-   "master": "druckenmiller",
-   "sym": "603501",
-   "shares": 600,
-   "entry": 83.84,
    "entry_date": "2026-11-26"
   },
   {
@@ -247,17 +233,17 @@
   },
   {
    "master": "sentiment",
-   "sym": "000426",
-   "shares": 5900,
-   "entry": 21.62,
-   "entry_date": "2026-12-01"
-  },
-  {
-   "master": "sentiment",
    "sym": "002430",
    "shares": 4900,
    "entry": 25.73,
    "entry_date": "2026-12-01"
+  },
+  {
+   "master": "druckenmiller",
+   "sym": "002371",
+   "shares": 100,
+   "entry": 564.08,
+   "entry_date": "2026-12-02"
   }
  ],
  "nav": [
@@ -2860,6 +2846,31 @@
    "master": "sentiment",
    "date": "2026-12-01",
    "nav": 857011.0
+  },
+  {
+   "master": "buffett",
+   "date": "2026-12-02",
+   "nav": 1068883.0
+  },
+  {
+   "master": "duan",
+   "date": "2026-12-02",
+   "nav": 1152377.0
+  },
+  {
+   "master": "serenity",
+   "date": "2026-12-02",
+   "nav": 679344.0
+  },
+  {
+   "master": "druckenmiller",
+   "date": "2026-12-02",
+   "nav": 542921.0
+  },
+  {
+   "master": "sentiment",
+   "date": "2026-12-02",
+   "nav": 856910.0
   }
  ],
  "trades": [
@@ -8622,6 +8633,46 @@
    "price": 25.73,
    "reason": "半导体+聚变双题材加持,工业龙头难得有情绪弹性。",
    "src": "rule"
+  },
+  {
+   "date": "2026-12-02",
+   "master": "druckenmiller",
+   "side": "SELL",
+   "sym": "603501",
+   "shares": 600,
+   "price": 84.41,
+   "reason": "豪威只赚0.7%，三重共振的故事没在价格上兑现，半死不活的马留着占仓位，砍掉换子弹。",
+   "src": "ai"
+  },
+  {
+   "date": "2026-12-02",
+   "master": "druckenmiller",
+   "side": "SELL",
+   "sym": "000400",
+   "shares": 2100,
+   "price": 26.67,
+   "reason": "许继只涨4.2%远弱于我其他半导体主线，电网这条风没有半导体国产替代猛，边际弹性不够，让出来。",
+   "src": "ai"
+  },
+  {
+   "date": "2026-12-02",
+   "master": "druckenmiller",
+   "side": "BUY",
+   "sym": "002371",
+   "shares": 100,
+   "price": 564.08,
+   "reason": "北方华创是A股半导体国产替代最硬的龙头，出口管制+大基金三期催化在变强，今日+11.6%是顺风不是末段，骑最强的马。",
+   "src": "ai"
+  },
+  {
+   "date": "2026-12-02",
+   "master": "sentiment",
+   "side": "SELL",
+   "sym": "000426",
+   "shares": 5900,
+   "price": 21.18,
+   "reason": "小金属抱团资金在退潮，盘前-2%又死水没新催化，这票情绪段已过，让位给更活跃的钱。",
+   "src": "ai"
   }
  ],
  "orders": [
@@ -13532,7 +13583,7 @@
    "action": "HOLD",
    "sym": "",
    "reason": "我手里这八门生意都是看懂的好公司，护城河还在，没有理由折腾。",
-   "status": "pending",
+   "status": "filled",
    "note": ""
   },
   {
@@ -13542,7 +13593,7 @@
    "action": "HOLD",
    "sym": "",
    "reason": "候选里凡是今天盘前爆拉10%、20%、28%的，我一概不接最后一棒——好生意也不值得为冲动付蠢价。",
-   "status": "pending",
+   "status": "filled",
    "note": ""
   },
   {
@@ -13552,7 +13603,7 @@
    "action": "HOLD",
    "sym": "",
    "reason": "手里四个都是看得懂的好生意,文化本分,拿着就行,不折腾。",
-   "status": "pending",
+   "status": "filled",
    "note": ""
   },
   {
@@ -13562,7 +13613,7 @@
    "action": "HOLD",
    "sym": "",
    "reason": "候选三个今天都涨上来了,汾酒万华钢联都不便宜,好生意也不为追高付蠢价,空着仓位等好价。",
-   "status": "pending",
+   "status": "filled",
    "note": ""
   },
   {
@@ -13572,7 +13623,7 @@
    "action": "HOLD",
    "sym": "",
    "reason": "十仓满了,持仓个个都是全村唯一的真瓶颈,没理由在今晨这种普涨爆拉里换马——我手里就是我满世界找的那批脸。",
-   "status": "pending",
+   "status": "filled",
    "note": ""
   },
   {
@@ -13582,7 +13633,7 @@
    "action": "SELL",
    "sym": "603501",
    "reason": "豪威只赚0.7%，三重共振的故事没在价格上兑现，半死不活的马留着占仓位，砍掉换子弹。",
-   "status": "pending",
+   "status": "filled",
    "note": ""
   },
   {
@@ -13592,7 +13643,7 @@
    "action": "SELL",
    "sym": "000400",
    "reason": "许继只涨4.2%远弱于我其他半导体主线，电网这条风没有半导体国产替代猛，边际弹性不够，让出来。",
-   "status": "pending",
+   "status": "filled",
    "note": ""
   },
   {
@@ -13602,7 +13653,7 @@
    "action": "HOLD",
    "sym": "",
    "reason": "百利天恒、中芯、安集、华丰、屹唐、中航光电全在最强的半导体国产替代+AI+军工政策风里，趋势未转，紧骑不动。",
-   "status": "pending",
+   "status": "filled",
    "note": ""
   },
   {
@@ -13612,7 +13663,7 @@
    "action": "BUY",
    "sym": "002371",
    "reason": "北方华创是A股半导体国产替代最硬的龙头，出口管制+大基金三期催化在变强，今日+11.6%是顺风不是末段，骑最强的马。",
-   "status": "pending",
+   "status": "filled",
    "note": ""
   },
   {
@@ -13622,7 +13673,7 @@
    "action": "SELL",
    "sym": "000426",
    "reason": "小金属抱团资金在退潮，盘前-2%又死水没新催化，这票情绪段已过，让位给更活跃的钱。",
-   "status": "pending",
+   "status": "filled",
    "note": ""
   },
   {
@@ -13632,7 +13683,7 @@
    "action": "HOLD",
    "sym": "",
    "reason": "低空经济还在聚资金，情绪偏顺，持有但盯紧反转。",
-   "status": "pending",
+   "status": "filled",
    "note": ""
   },
   {
@@ -13642,7 +13693,7 @@
    "action": "HOLD",
    "sym": "",
    "reason": "强势出海消费已被资金认账，趋势没破就拿着。",
-   "status": "pending",
+   "status": "filled",
    "note": ""
   },
   {
@@ -13652,7 +13703,7 @@
    "action": "HOLD",
    "sym": "",
    "reason": "创新药出海是医药最热主线，ADC龙头有话题有资金，留着等License-out引爆。",
-   "status": "pending",
+   "status": "filled",
    "note": ""
   },
   {
@@ -13662,7 +13713,7 @@
    "action": "HOLD",
    "sym": "",
    "reason": "军工无人机题材尚暖，微亏但没见资金逃，先观察。",
-   "status": "pending",
+   "status": "filled",
    "note": ""
   },
   {
@@ -13672,7 +13723,7 @@
    "action": "HOLD",
    "sym": "",
    "reason": "半导体+聚变双题材，工业龙头难得有弹性，持有。",
-   "status": "pending",
+   "status": "filled",
    "note": ""
   }
  ],

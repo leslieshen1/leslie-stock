@@ -12834,9 +12834,279 @@
    "reason": "中概从冰点往上抬、资金慢慢回流,今日才+13%盘前未爆,便宜高股息回购给托底,小仓埋伏情绪拐点。",
    "status": "pending",
    "note": ""
+  },
+  {
+   "id": 714,
+   "fill_date": "2026-12-02",
+   "master": "buffett",
+   "action": "HOLD",
+   "sym": "",
+   "reason": "我这八门生意都是看得懂、有宽护城河的,短期盘前噪音不改十年叙事,我按兵不动。",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "id": 715,
+   "fill_date": "2026-12-02",
+   "master": "buffett",
+   "action": "HOLD",
+   "sym": "",
+   "reason": "GOOG账面浮亏不改搜索收费站的本质,TSM同理,我拿十年的东西不会因为几根K线卖掉。",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "id": 716,
+   "fill_date": "2026-12-02",
+   "master": "duan",
+   "action": "HOLD",
+   "sym": "",
+   "reason": "我这四门生意——Costco、台积电、VeriSign、苹果——我看了十几二十年都挑不出毛病,商业模式和文化都本分,今天盘面涨跌跟我没关系,拿着就是。",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "id": 717,
+   "fill_date": "2026-12-02",
+   "master": "serenity",
+   "action": "SELL",
+   "sym": "LITE",
+   "reason": "它曾是我最硬的EML/InP瓶颈信念,但-37%已触机械止损区、盘前再杀-5.47%,营收兑现没跟上估值,方向性信念不等于无限扛单,砍掉释放仓位。",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "id": 718,
+   "fill_date": "2026-12-02",
+   "master": "serenity",
+   "action": "HOLD",
+   "sym": "",
+   "reason": "每支获批的细胞/基因疗法都在它的保存液里活着,四件套齐全,+40%仍是我手里最干净的瓶颈,继续拿。",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "id": 719,
+   "fill_date": "2026-12-02",
+   "master": "serenity",
+   "action": "HOLD",
+   "sym": "",
+   "reason": "美国本土唯一可许可锑源,穿甲弹夜视的BOM都吃它,回撤不改卡脖子位置,拿住。",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "id": 720,
+   "fill_date": "2026-12-02",
+   "master": "serenity",
+   "action": "HOLD",
+   "sym": "",
+   "reason": "美国唯一持牌HALEU浓缩商,SMR装料必须走这条管,-25%是情绪不是逻辑崩,方向性多头不因跌打折。",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "id": 721,
+   "fill_date": "2026-12-02",
+   "master": "serenity",
+   "action": "HOLD",
+   "sym": "",
+   "reason": "那台没人愿意做的小涡喷发动机仍是巡航导弹/攻击无人机的真卡点,瓶颈没破,拿。",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "id": 722,
+   "fill_date": "2026-12-02",
+   "master": "serenity",
+   "action": "HOLD",
+   "sym": "",
+   "reason": "ex-China稀土的那个瓶颈,逻辑没变,继续持有。",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "id": 723,
+   "fill_date": "2026-12-02",
+   "master": "serenity",
+   "action": "HOLD",
+   "sym": "",
+   "reason": "磷光发光材料独家卡脖子,每块OLED屏BOM都分它一块,四件套齐,拿。",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "id": 724,
+   "fill_date": "2026-12-02",
+   "master": "serenity",
+   "action": "HOLD",
+   "sym": "",
+   "reason": "AI光互联的特种玻璃与光纤长在康宁手里,hyperscaler capex还在爆,拿住。",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "id": 725,
+   "fill_date": "2026-12-02",
+   "master": "serenity",
+   "action": "HOLD",
+   "sym": "",
+   "reason": "AI算力卡在可通电机柜,它攥着已并网兆瓦和长约,瓶颈仍在,拿。",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "id": 726,
+   "fill_date": "2026-12-02",
+   "master": "serenity",
+   "action": "HOLD",
+   "sym": "",
+   "reason": "同时卡氟源/低GWP制冷剂/电子级含氟材料的上游瓶颈,盈利也还在,持有。",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "id": 727,
+   "fill_date": "2026-12-02",
+   "master": "druckenmiller",
+   "action": "SELL",
+   "sym": "CEG",
+   "reason": "电力载体-12.3%已经逆着流动性在走，趋势转坏就砍，不跟亏损谈恋爱。",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "id": 728,
+   "fill_date": "2026-12-02",
+   "master": "druckenmiller",
+   "action": "SELL",
+   "sym": "VST",
+   "reason": "同样-12.5%、盘前继续-1.34%，这匹马已经不涨了，AI电力这条线资金撤了就不扛。",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "id": 729,
+   "fill_date": "2026-12-02",
+   "master": "druckenmiller",
+   "action": "SELL",
+   "sym": "TENB",
+   "reason": "自己都承认动量在降温，盘前又-2.82%，弱势票先清出去腾子弹。",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "id": 730,
+   "fill_date": "2026-12-02",
+   "master": "druckenmiller",
+   "action": "BUY",
+   "sym": "GFI",
+   "reason": "黄金这条实际利率见顶+央行扫货的大趋势正当风口，GFI盘前+2.5%趋势在兑现，我顺这个风换马。",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "id": 731,
+   "fill_date": "2026-12-02",
+   "master": "druckenmiller",
+   "action": "BUY",
+   "sym": "WPM",
+   "reason": "同一条黄金大趋势里没有成本通胀拖累的高弹性载体，盘前温和不追高，赔率不对称向上。",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "id": 732,
+   "fill_date": "2026-12-02",
+   "master": "druckenmiller",
+   "action": "HOLD",
+   "sym": "",
+   "reason": "LLY、SEZL、BB这些盈利强马继续骑，趋势没转不动它们。",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "id": 733,
+   "fill_date": "2026-12-02",
+   "master": "sentiment",
+   "action": "SELL",
+   "sym": "FCNCA",
+   "reason": "盘前-1.8%、已亏8.5%贴近止损，天价股机构玩物此刻没资金往里进，死水割肉换现金。",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "id": 734,
+   "fill_date": "2026-12-02",
+   "master": "sentiment",
+   "action": "SELL",
+   "sym": "SUPV",
+   "reason": "亏35%深套、阿根廷主题情绪早已反转，盘前反抽+3.68%是情绪出口不是重建仓，趁反抽减掉。",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "id": 735,
+   "fill_date": "2026-12-02",
+   "master": "sentiment",
+   "action": "HOLD",
+   "sym": "",
+   "reason": "盈利35%、钱还在押官司放量，盘前+1.12%情绪未反转，让利润奔跑但随时准备跑。",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "id": 736,
+   "fill_date": "2026-12-02",
+   "master": "sentiment",
+   "action": "HOLD",
+   "sym": "",
+   "reason": "物理AI叙事资金仍在，盘前-2.27%是拥挤度下的正常震荡，暂留但情绪一翻脸就撤。",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "id": 737,
+   "fill_date": "2026-12-02",
+   "master": "sentiment",
+   "action": "HOLD",
+   "sym": "",
+   "reason": "高股息把收益型资金黏住、盘口稳，温和偏暖的死钱托底可继续持有。",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "id": 738,
+   "fill_date": "2026-12-02",
+   "master": "sentiment",
+   "action": "HOLD",
+   "sym": "",
+   "reason": "区域银行修复主题资金还顺，但拥挤度抬头，不加不减观察。",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "id": 739,
+   "fill_date": "2026-12-02",
+   "master": "sentiment",
+   "action": "BUY",
+   "sym": "VERA",
+   "reason": "Phase 3催化前期权在往里压、情绪处升温段未过热，盘前-0.45%没爆拉，是读数前顺势埋伏的位置。",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "id": 740,
+   "fill_date": "2026-12-02",
+   "master": "sentiment",
+   "action": "BUY",
+   "sym": "SKE",
+   "reason": "贵金属是这轮资金香饽饽、金矿钱明显在进，盘前+0.58%温和未狂热，顺这股风建仓。",
+   "status": "pending",
+   "note": ""
   }
  ],
- "next_order_id": 714,
+ "next_order_id": 741,
  "notes": [
   {
    "date": "2026-06-12",

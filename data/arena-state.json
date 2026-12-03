@@ -13104,9 +13104,159 @@
    "reason": "贵金属是这轮资金香饽饽、金矿钱明显在进，盘前+0.58%温和未狂热，顺这股风建仓。",
    "status": "pending",
    "note": ""
+  },
+  {
+   "id": 741,
+   "fill_date": "2026-12-03",
+   "master": "buffett",
+   "action": "HOLD",
+   "sym": "",
+   "reason": "全市场盘前普跌只是β波动,我买的是生意不是今天的报价,我的桥和收费站照样收费。",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "id": 742,
+   "fill_date": "2026-12-03",
+   "master": "buffett",
+   "action": "HOLD",
+   "sym": "",
+   "reason": "账面浮亏-23%我毫不在意——搜索这座收费站的长期经济性没变,恐慌折价反而是我偏爱的,但现金已见底不加。",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "id": 743,
+   "fill_date": "2026-12-03",
+   "master": "duan",
+   "action": "HOLD",
+   "sym": "",
+   "reason": "我这四门生意都是看了十年也挑不出毛病的——Costco、台积电、VeriSign、苹果,商业模式和文化我都想明白了,今天大盘普跌我更不该乱动。",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "id": 744,
+   "fill_date": "2026-12-03",
+   "master": "serenity",
+   "action": "SELL",
+   "sym": "LITE",
+   "reason": "账面已爆亏37%,股价从820塌到514,InP瓶颈逻辑没错但这台车早被市场重估透了还回吐一半,把死钱腾出来。",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "id": 745,
+   "fill_date": "2026-12-03",
+   "master": "serenity",
+   "action": "BUY",
+   "sym": "STX",
+   "reason": "HAMR良率+玻璃基板+磁头双寡头,每一块AI训练数据落盘都得吃nearline大容量盘,昨日+7.9%后盘前回吐-2.34%刚好给我接货,不接最后一棒接这口回踩。",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "id": 746,
+   "fill_date": "2026-12-03",
+   "master": "serenity",
+   "action": "HOLD",
+   "sym": "",
+   "reason": "大盘普跌-1.2%,我的瓶颈篮子正被β拖着一起杀,但PPTA/MP/LEU/KTOS这些真卡脖子环节逻辑一个没破,被错杀不是减仓理由。",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "id": 747,
+   "fill_date": "2026-12-03",
+   "master": "druckenmiller",
+   "action": "SELL",
+   "sym": "VST",
+   "reason": "逆风大潮里电力重仓-12.5%还在失血，趋势已转，错了快砍。",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "id": 748,
+   "fill_date": "2026-12-03",
+   "master": "druckenmiller",
+   "action": "SELL",
+   "sym": "CEG",
+   "reason": "同一条电力叙事已失速，-12.3%浮亏还在扩大，不等机械止损我先砍。",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "id": 749,
+   "fill_date": "2026-12-03",
+   "master": "druckenmiller",
+   "action": "SELL",
+   "sym": "MANH",
+   "reason": "大盘普跌、它盘前-1.62%没相对强度，软件动量降温，兑现盈利清仓避险。",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "id": 750,
+   "fill_date": "2026-12-03",
+   "master": "druckenmiller",
+   "action": "HOLD",
+   "sym": "",
+   "reason": "全市场-1.2%普跌日，现金为王，不逆着流动性大潮去接任何刀。",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "id": 751,
+   "fill_date": "2026-12-03",
+   "master": "sentiment",
+   "action": "SELL",
+   "sym": "SUPV",
+   "reason": "阿根廷改革故事的情绪资金已经撤了,-35%深套、盘口没有接力资金,死水不如认赔换血。",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "id": 752,
+   "fill_date": "2026-12-03",
+   "master": "sentiment",
+   "action": "SELL",
+   "sym": "FCNCA",
+   "reason": "盘前-1.63%、全天指数普跌β压顶,这票资金面温吞没催化,-8.5%逼近机械止损,主动让出。",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "id": 753,
+   "fill_date": "2026-12-03",
+   "master": "sentiment",
+   "action": "SELL",
+   "sym": "LQDA",
+   "reason": "+35%事件驱动的利润已经到手,官司预期是极易瞬间反转的情绪,盘前只+0.2%没新增资金,落袋为安。",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "id": 754,
+   "fill_date": "2026-12-03",
+   "master": "sentiment",
+   "action": "BUY",
+   "sym": "BBD",
+   "reason": "巴西高股息大盘在冰点被散户嫌弃、EM价值资金悄悄进,盘前-0.63%没追高、反向埋伏位正合适。",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "id": 755,
+   "fill_date": "2026-12-03",
+   "master": "sentiment",
+   "action": "BUY",
+   "sym": "ELPC",
+   "reason": "民营化+高股息+巴西重估有资金慢配,盘口不拥挤不冰点、盘前温和+0.25%,属于没被爆拉的温顺顺风票。",
+   "status": "pending",
+   "note": ""
   }
  ],
- "next_order_id": 741,
+ "next_order_id": 756,
  "notes": [
   {
    "date": "2026-06-12",

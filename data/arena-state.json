@@ -13366,9 +13366,109 @@
    "reason": "民营化+高股息+巴西重估有资金慢配,盘口不拥挤不冰点、盘前温和+0.25%,属于没被爆拉的温顺顺风票。",
    "status": "filled",
    "note": ""
+  },
+  {
+   "id": 756,
+   "fill_date": "2026-12-04",
+   "master": "buffett",
+   "action": "HOLD",
+   "sym": "",
+   "reason": "我手上八门生意个个有宽护城河,盘前这点波动是情绪不是基本面,我拿十年的东西不会因为纳指跌一个半百分点就动。",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "id": 757,
+   "fill_date": "2026-12-04",
+   "master": "buffett",
+   "action": "HOLD",
+   "sym": "",
+   "reason": "现金只剩三万多,凑不出一仓,与其勉强追高不如安静坐着等真正的好价出现。",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "id": 758,
+   "fill_date": "2026-12-04",
+   "master": "duan",
+   "action": "HOLD",
+   "sym": "",
+   "reason": "四门生意我看了都不变——COST、TSM、VRSN、AAPL都是我看懂的十年好生意,TSM盘前又跌只是价格波动,生意一点没坏,我不会因为纳指跌一跌就卖好公司。",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "id": 759,
+   "fill_date": "2026-12-04",
+   "master": "serenity",
+   "action": "HOLD",
+   "sym": "",
+   "reason": "纳指盘前-1.57%、半导体候选普遍-4%到-5.8%盘前跳水,今天是风险资产集体杀估值的日子,我的瓶颈票也在跟跌,但没有一个逻辑被推翻——不接下跌的刀,也不在恐慌里砍真瓶颈。",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "id": 760,
+   "fill_date": "2026-12-04",
+   "master": "serenity",
+   "action": "HOLD",
+   "sym": "",
+   "reason": "现金只剩$123k约18%仓,留着等LITE/VECO/ACLS这批真瓶颈继续砸出pre-rerating的好价再接,今天盘前-5%还不够便宜、更不是企稳。",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "id": 761,
+   "fill_date": "2026-12-04",
+   "master": "serenity",
+   "action": "HOLD",
+   "sym": "",
+   "reason": "BLFS/PPTA/SOLS/CORZ/MP/GLW/OLED/STX八仓全是已验证的卡脖子单点,下游量产洪流没停,风险日里按兵不动就是纪律。",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "id": 762,
+   "fill_date": "2026-12-04",
+   "master": "druckenmiller",
+   "action": "SELL",
+   "sym": "BB",
+   "reason": "纳指盘前杀1.57%,BB盘前-3.32%领跌,趋势股逆风先砍,不恋战。",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "id": 763,
+   "fill_date": "2026-12-04",
+   "master": "druckenmiller",
+   "action": "HOLD",
+   "sym": "",
+   "reason": "纳指重挫、风偏退潮的盘前不是加仓时点,现金留着,逆流动性大潮不乱接刀。",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "id": 764,
+   "fill_date": "2026-12-04",
+   "master": "sentiment",
+   "action": "HOLD",
+   "sym": "",
+   "reason": "纳指盘前-1.57%、几乎所有候选盘前大幅翻绿,今日冲高的量子/算力/半导体票在盘前集体回吐,这是情绪顶部换手的典型信号,聪明钱在今天的爆拉里出货,我不接最后一棒。",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "id": 765,
+   "fill_date": "2026-12-04",
+   "master": "sentiment",
+   "action": "HOLD",
+   "sym": "",
+   "reason": "BBD冰点埋伏逻辑没变、继续持有;ELPC盘前-2.30%但只是跟随大盘的小幅回吐,巴西重估资金线未断,不动。",
+   "status": "pending",
+   "note": ""
   }
  ],
- "next_order_id": 756,
+ "next_order_id": 766,
  "notes": [
   {
    "date": "2026-06-12",

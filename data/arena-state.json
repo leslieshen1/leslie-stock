@@ -2,9 +2,9 @@
  "cash": {
   "buffett": 36360.23,
   "duan": 40172.16,
-  "serenity": 6489.99,
-  "druckenmiller": 47865.69,
-  "sentiment": 89190.71
+  "serenity": 123339.98,
+  "druckenmiller": 326901.43,
+  "sentiment": 580847.83
  },
  "positions": [
   {
@@ -114,23 +114,9 @@
   },
   {
    "master": "serenity",
-   "sym": "LITE",
-   "shares": 111,
-   "entry": 820.59,
-   "entry_date": "2026-08-11"
-  },
-  {
-   "master": "serenity",
    "sym": "CORZ",
    "shares": 5362,
    "entry": 13.48,
-   "entry_date": "2026-10-16"
-  },
-  {
-   "master": "serenity",
-   "sym": "LEU",
-   "shares": 628,
-   "entry": 114.94,
    "entry_date": "2026-10-16"
   },
   {
@@ -162,24 +148,10 @@
    "entry_date": "2026-10-16"
   },
   {
-   "master": "druckenmiller",
-   "sym": "CEG",
-   "shares": 354,
-   "entry": 271.37,
-   "entry_date": "2026-10-16"
-  },
-  {
    "master": "serenity",
    "sym": "GLW",
    "shares": 553,
    "entry": 123.69,
-   "entry_date": "2026-10-23"
-  },
-  {
-   "master": "serenity",
-   "sym": "KTOS",
-   "shares": 1769,
-   "entry": 38.68,
    "entry_date": "2026-10-23"
   },
   {
@@ -204,60 +176,25 @@
    "entry_date": "2026-10-23"
   },
   {
-   "master": "druckenmiller",
-   "sym": "VST",
-   "shares": 652,
-   "entry": 140.16,
-   "entry_date": "2026-10-23"
-  },
-  {
-   "master": "druckenmiller",
-   "sym": "MANH",
-   "shares": 384,
-   "entry": 238.19,
-   "entry_date": "2026-10-23"
+   "master": "serenity",
+   "sym": "STX",
+   "shares": 112,
+   "entry": 581.69,
+   "entry_date": "2026-12-03"
   },
   {
    "master": "sentiment",
-   "sym": "RITM",
-   "shares": 13893,
-   "entry": 9.39,
-   "entry_date": "2026-10-23"
+   "sym": "BBD",
+   "shares": 48809,
+   "entry": 2.55,
+   "entry_date": "2026-12-03"
   },
   {
    "master": "sentiment",
-   "sym": "FCNCA",
-   "shares": 54,
-   "entry": 2375.84,
-   "entry_date": "2026-10-23"
-  },
-  {
-   "master": "sentiment",
-   "sym": "HSAI",
-   "shares": 9935,
-   "entry": 13.13,
-   "entry_date": "2026-10-23"
-  },
-  {
-   "master": "sentiment",
-   "sym": "LQDA",
-   "shares": 3058,
-   "entry": 42.65,
-   "entry_date": "2026-10-23"
-  },
-  {
-   "master": "sentiment",
-   "sym": "CUBI",
-   "shares": 1543,
-   "entry": 84.54,
-   "entry_date": "2026-10-23"
-  },
-  {
-   "master": "sentiment",
-   "sym": "SUPV",
-   "shares": 16854,
-   "entry": 7.74,
-   "entry_date": "2026-10-23"
+   "sym": "ELPC",
+   "shares": 11263,
+   "entry": 11.05,
+   "entry_date": "2026-12-03"
   }
  ],
  "nav": [
@@ -1860,6 +1797,31 @@
    "master": "sentiment",
    "date": "2026-10-23",
    "nav": 869706.77
+  },
+  {
+   "master": "buffett",
+   "date": "2026-12-03",
+   "nav": 1025169.23
+  },
+  {
+   "master": "duan",
+   "date": "2026-12-03",
+   "nav": 1085663.97
+  },
+  {
+   "master": "serenity",
+   "date": "2026-12-03",
+   "nav": 691844.97
+  },
+  {
+   "master": "druckenmiller",
+   "date": "2026-12-03",
+   "nav": 893162.58
+  },
+  {
+   "master": "sentiment",
+   "date": "2026-12-03",
+   "nav": 829766.93
   }
  ],
  "trades": [
@@ -5922,6 +5884,156 @@
    "price": 7.74,
    "reason": "钱还在顺着阿根廷改革故事往里涌,情绪顺风可以顺势,但这种主题票反转起来快得吓人。",
    "src": "rule"
+  },
+  {
+   "date": "2026-12-03",
+   "master": "serenity",
+   "side": "SELL",
+   "sym": "LITE",
+   "shares": 111,
+   "price": 612.64,
+   "reason": "破位 -25.3%,纪律止损 —— 瓶颈逻辑没死也得先离场,活着才有下一枪",
+   "src": "rule"
+  },
+  {
+   "date": "2026-12-03",
+   "master": "serenity",
+   "side": "SELL",
+   "sym": "LEU",
+   "shares": 628,
+   "price": 90.96,
+   "reason": "破位 -20.9%,纪律止损 —— 瓶颈逻辑没死也得先离场,活着才有下一枪",
+   "src": "rule"
+  },
+  {
+   "date": "2026-12-03",
+   "master": "serenity",
+   "side": "SELL",
+   "sym": "KTOS",
+   "shares": 1769,
+   "price": 32.15,
+   "reason": "破位 -16.9%,纪律止损 —— 瓶颈逻辑没死也得先离场,活着才有下一枪",
+   "src": "rule"
+  },
+  {
+   "date": "2026-12-03",
+   "master": "serenity",
+   "side": "BUY",
+   "sym": "STX",
+   "shares": 112,
+   "price": 581.69,
+   "reason": "HAMR良率+玻璃基板+磁头双寡头,每一块AI训练数据落盘都得吃nearline大容量盘,昨日+7.9%后盘前回吐-2.34%刚好给我接货,不接最后一棒接这口回踩。",
+   "src": "ai"
+  },
+  {
+   "date": "2026-12-03",
+   "master": "druckenmiller",
+   "side": "SELL",
+   "sym": "VST",
+   "shares": 652,
+   "price": 133.72,
+   "reason": "20 日动量翻负,趋势不在了 —— 先下车,看对了再上",
+   "src": "rule"
+  },
+  {
+   "date": "2026-12-03",
+   "master": "druckenmiller",
+   "side": "SELL",
+   "sym": "CEG",
+   "shares": 354,
+   "price": 263.55,
+   "reason": "同一条电力叙事已失速，-12.3%浮亏还在扩大，不等机械止损我先砍。",
+   "src": "ai"
+  },
+  {
+   "date": "2026-12-03",
+   "master": "druckenmiller",
+   "side": "SELL",
+   "sym": "MANH",
+   "shares": 384,
+   "price": 256.65,
+   "reason": "大盘普跌、它盘前-1.62%没相对强度，软件动量降温，兑现盈利清仓避险。",
+   "src": "ai"
+  },
+  {
+   "date": "2026-12-03",
+   "master": "sentiment",
+   "side": "SELL",
+   "sym": "RITM",
+   "shares": 13893,
+   "price": 8.41,
+   "reason": "-10.4% 触止损,情绪票不恋战,反转比谁都快",
+   "src": "rule"
+  },
+  {
+   "date": "2026-12-03",
+   "master": "sentiment",
+   "side": "SELL",
+   "sym": "FCNCA",
+   "shares": 54,
+   "price": 2092.07,
+   "reason": "-11.9% 触止损,情绪票不恋战,反转比谁都快",
+   "src": "rule"
+  },
+  {
+   "date": "2026-12-03",
+   "master": "sentiment",
+   "side": "SELL",
+   "sym": "HSAI",
+   "shares": 9935,
+   "price": 13.49,
+   "reason": "持有满 24 个交易日,轮动纪律到点离场(+2.7%)",
+   "src": "rule"
+  },
+  {
+   "date": "2026-12-03",
+   "master": "sentiment",
+   "side": "SELL",
+   "sym": "LQDA",
+   "shares": 3058,
+   "price": 60.91,
+   "reason": "+42.8% 止盈落袋 —— 情绪给的钱要趁情绪还在时拿走",
+   "src": "rule"
+  },
+  {
+   "date": "2026-12-03",
+   "master": "sentiment",
+   "side": "SELL",
+   "sym": "CUBI",
+   "shares": 1543,
+   "price": 73.42,
+   "reason": "-13.2% 触止损,情绪票不恋战,反转比谁都快",
+   "src": "rule"
+  },
+  {
+   "date": "2026-12-03",
+   "master": "sentiment",
+   "side": "SELL",
+   "sym": "SUPV",
+   "shares": 16854,
+   "price": 4.58,
+   "reason": "-40.8% 触止损,情绪票不恋战,反转比谁都快",
+   "src": "rule"
+  },
+  {
+   "date": "2026-12-03",
+   "master": "sentiment",
+   "side": "BUY",
+   "sym": "BBD",
+   "shares": 48809,
+   "price": 2.55,
+   "reason": "巴西高股息大盘在冰点被散户嫌弃、EM价值资金悄悄进,盘前-0.63%没追高、反向埋伏位正合适。",
+   "src": "ai"
+  },
+  {
+   "date": "2026-12-03",
+   "master": "sentiment",
+   "side": "BUY",
+   "sym": "ELPC",
+   "shares": 11263,
+   "price": 11.05,
+   "reason": "民营化+高股息+巴西重估有资金慢配,盘口不拥挤不冰点、盘前温和+0.25%,属于没被爆拉的温顺顺风票。",
+   "src": "ai"
   }
  ],
  "orders": [
@@ -10612,8 +10724,8 @@
    "action": "HOLD",
    "sym": "",
    "reason": "我这八个仓位个个是我看得懂、拿得住的好生意,没理由在今晨普涨里乱动。",
-   "status": "pending",
-   "note": ""
+   "status": "expired",
+   "note": "撮合日 2026-12-03 ≠ 下单日 2026-11-04"
   },
   {
    "id": 492,
@@ -10622,8 +10734,8 @@
    "action": "HOLD",
    "sym": "",
    "reason": "四个持仓都是我看懂的顶级好生意,文化本分,拿着就是了,价格从来不是我每天盯的事。",
-   "status": "pending",
-   "note": ""
+   "status": "expired",
+   "note": "撮合日 2026-12-03 ≠ 下单日 2026-11-04"
   },
   {
    "id": 493,
@@ -10632,8 +10744,8 @@
    "action": "SELL",
    "sym": "LITE",
    "reason": "Lumentum瓶颈逻辑没变但价位从820砸到680、盘前继续跌,这不是pre-rerating而是营收兑现被质疑的下跌刀,认错减震、把子弹腾给更干净的瓶颈。",
-   "status": "pending",
-   "note": ""
+   "status": "expired",
+   "note": "撮合日 2026-12-03 ≠ 下单日 2026-11-04"
   },
   {
    "id": 494,
@@ -10642,8 +10754,8 @@
    "action": "BUY",
    "sym": "UAMY",
    "reason": "锑的卡脖子四件套齐、和PPTA同链共振,$2.88小盘冷门未被充分定价、盘前+3.12%温和不是爆拉,正是被错杀的瓶颈加仓位。",
-   "status": "pending",
-   "note": ""
+   "status": "expired",
+   "note": "撮合日 2026-12-03 ≠ 下单日 2026-11-04"
   },
   {
    "id": 495,
@@ -10652,8 +10764,8 @@
    "action": "BUY",
    "sym": "SHC",
    "reason": "钴-60+写进FDA文件的灭菌产能是医械链最硬单点,今日-9.6%被错杀、盘前转正企稳,正好低吸这类验证周期长到替不掉的瓶颈。",
-   "status": "pending",
-   "note": ""
+   "status": "expired",
+   "note": "撮合日 2026-12-03 ≠ 下单日 2026-11-04"
   },
   {
    "id": 496,
@@ -10662,8 +10774,8 @@
    "action": "HOLD",
    "sym": "",
    "reason": "PPTA盘前+7.31%锑链在发酵、BLFS/CORZ/LEU/MP瓶颈逻辑都没破,CORZ盘前-6%是机柜明牌的高波动震荡不是逻辑变坏,按兵不动继续拿。",
-   "status": "pending",
-   "note": ""
+   "status": "expired",
+   "note": "撮合日 2026-12-03 ≠ 下单日 2026-11-04"
   },
   {
    "id": 497,
@@ -10672,8 +10784,8 @@
    "action": "SELL",
    "sym": "VST",
    "reason": "电力AI主线今晨盘前-6.33%整条塌,趋势已转我不恋战,砍。",
-   "status": "pending",
-   "note": ""
+   "status": "expired",
+   "note": "撮合日 2026-12-03 ≠ 下单日 2026-11-04"
   },
   {
    "id": 498,
@@ -10682,8 +10794,8 @@
    "action": "SELL",
    "sym": "CEG",
    "reason": "同样是电力链,盘前-4.15%且已亏-2.9%,主线破位我不逆风加码。",
-   "status": "pending",
-   "note": ""
+   "status": "expired",
+   "note": "撮合日 2026-12-03 ≠ 下单日 2026-11-04"
   },
   {
    "id": 499,
@@ -10692,8 +10804,8 @@
    "action": "SELL",
    "sym": "TLN",
    "reason": "AI电力三兄弟齐跌盘前-6.87%,利润回吐锁死,顺势出清这匹失速马。",
-   "status": "pending",
-   "note": ""
+   "status": "expired",
+   "note": "撮合日 2026-12-03 ≠ 下单日 2026-11-04"
   },
   {
    "id": 500,
@@ -10702,8 +10814,8 @@
    "action": "SELL",
    "sym": "SEZL",
    "reason": "已亏-7.3%逼近机械止损,盘前反抽给我出场窗口,先走。",
-   "status": "pending",
-   "note": ""
+   "status": "expired",
+   "note": "撮合日 2026-12-03 ≠ 下单日 2026-11-04"
   },
   {
    "id": 501,
@@ -10712,8 +10824,8 @@
    "action": "BUY",
    "sym": "GD",
    "reason": "国防开支超级周期是最清晰的世俗大趋势,盘前-2.53%回落反而给了不追高的好入场。",
-   "status": "pending",
-   "note": ""
+   "status": "expired",
+   "note": "撮合日 2026-12-03 ≠ 下单日 2026-11-04"
   },
   {
    "id": 502,
@@ -10722,8 +10834,8 @@
    "action": "BUY",
    "sym": "KKR",
    "reason": "降息+私募信贷双击的高β弹簧,盘前+1.26%温和不狂热,赔率不对称向上。",
-   "status": "pending",
-   "note": ""
+   "status": "expired",
+   "note": "撮合日 2026-12-03 ≠ 下单日 2026-11-04"
   },
   {
    "id": 503,
@@ -10732,8 +10844,8 @@
    "action": "SELL",
    "sym": "SUPV",
    "reason": "盘前+7%反抽给了出逃窗口,但这票已亏-22.7%、阿根廷主题情绪早就翻脸,反抽就是流动性出口,我借光跑。",
-   "status": "pending",
-   "note": ""
+   "status": "expired",
+   "note": "撮合日 2026-12-03 ≠ 下单日 2026-11-04"
   },
   {
    "id": 504,
@@ -10742,8 +10854,8 @@
    "action": "SELL",
    "sym": "HSAI",
    "reason": "盘前+6.1%把-8.1%的亏损修回来一截,物理AI拥挤度早上来、情绪反转极快,我趁这口反弹气减掉这块烫手筹码。",
-   "status": "pending",
-   "note": ""
+   "status": "expired",
+   "note": "撮合日 2026-12-03 ≠ 下单日 2026-11-04"
   },
   {
    "id": 505,
@@ -10752,8 +10864,8 @@
    "action": "BUY",
    "sym": "INIO",
    "reason": "AI电力接力AI算力成为新资金共识,机构在加但还没全民狂热的甜蜜段,盘前-5.52%的回落正好给我不追高的入场点。",
-   "status": "pending",
-   "note": ""
+   "status": "expired",
+   "note": "撮合日 2026-12-03 ≠ 下单日 2026-11-04"
   },
   {
    "id": 506,
@@ -10762,8 +10874,8 @@
    "action": "BUY",
    "sym": "CORZ",
    "reason": "AI电力纯标的叙事资金在线、评分最高,盘前-6%把拥挤的追高者洗了一遍,这种回落反而是我顺势埋伏的好价而非接刀。",
-   "status": "pending",
-   "note": ""
+   "status": "expired",
+   "note": "撮合日 2026-12-03 ≠ 下单日 2026-11-04"
   },
   {
    "id": 507,
@@ -10772,8 +10884,8 @@
    "action": "HOLD",
    "sym": "",
    "reason": "RITM股息黏资金、FCNCA机构玩物、LQDA/CUBI情绪顺风但事件型,先按兵不动看资金是否续流。",
-   "status": "pending",
-   "note": ""
+   "status": "expired",
+   "note": "撮合日 2026-12-03 ≠ 下单日 2026-11-04"
   },
   {
    "id": 508,
@@ -10782,8 +10894,8 @@
    "action": "HOLD",
    "sym": "",
    "reason": "我满仓拿的都是看得懂、有宽护城河的生意,没有哪一个到了贵得必须卖的地步,屁股坐稳不动最省力。",
-   "status": "pending",
-   "note": ""
+   "status": "expired",
+   "note": "撮合日 2026-12-03 ≠ 下单日 2026-11-13"
   },
   {
    "id": 509,
@@ -10792,8 +10904,8 @@
    "action": "SELL",
    "sym": "GOOG",
    "reason": "账上同时拿着GOOG又看着GOOGM这张优先股壳,重复押注同一门生意没必要,先把普通股这笔浮亏的仓位清掉腾出子弹。",
-   "status": "pending",
-   "note": ""
+   "status": "expired",
+   "note": "撮合日 2026-12-03 ≠ 下单日 2026-11-13"
   },
   {
    "id": 510,
@@ -10802,8 +10914,8 @@
    "action": "BUY",
    "sym": "BAC",
    "reason": "用账面附近的价钱买美国第二大存款特许经营权,我自己就拿着,现金趴着不如换成这门能看十年的好生意。",
-   "status": "pending",
-   "note": ""
+   "status": "expired",
+   "note": "撮合日 2026-12-03 ≠ 下单日 2026-11-13"
   },
   {
    "id": 511,
@@ -10812,8 +10924,8 @@
    "action": "HOLD",
    "sym": "",
    "reason": "手里四门生意我看了多年，COST、TSM、VRSN、AAPL全是我挑不出毛病的好生意，没理由动它。",
-   "status": "pending",
-   "note": ""
+   "status": "expired",
+   "note": "撮合日 2026-12-03 ≠ 下单日 2026-11-13"
   },
   {
    "id": 512,
@@ -10822,8 +10934,8 @@
    "action": "HOLD",
    "sym": "",
    "reason": "十一个瓶颈仓已经铺满组合,四件套齐的真卡脖子我一个都不卖——LITE/KTOS/LEU这些回撤是波动不是逻辑崩,只要下游量产洪流还在涌我就拿着。",
-   "status": "pending",
-   "note": ""
+   "status": "expired",
+   "note": "撮合日 2026-12-03 ≠ 下单日 2026-11-13"
   },
   {
    "id": 513,
@@ -10832,8 +10944,8 @@
    "action": "BUY",
    "sym": "UAMY",
    "reason": "现金只剩$6490,根本不够开新仓;但记一笔:UAMY今日-6.7%被砸、西半球极少数能冶炼锑的玩家,等有现金这种错杀小盘才是我该抠的加分项——今天空仓等好价。",
-   "status": "pending",
-   "note": ""
+   "status": "expired",
+   "note": "撮合日 2026-12-03 ≠ 下单日 2026-11-13"
   },
   {
    "id": 514,
@@ -10842,8 +10954,8 @@
    "action": "SELL",
    "sym": "TENB",
    "reason": "逆风的持仓,盘前抽一下就是出逃窗口,亏7.9%趋势没转好,我不扛烂马。",
-   "status": "pending",
-   "note": ""
+   "status": "expired",
+   "note": "撮合日 2026-12-03 ≠ 下单日 2026-11-13"
   },
   {
    "id": 515,
@@ -10852,8 +10964,8 @@
    "action": "SELL",
    "sym": "VST",
    "reason": "同样电力主题我手里CEG和TLN更顺,VST亏4%相对最弱,砍掉集中到更强的马上。",
-   "status": "pending",
-   "note": ""
+   "status": "expired",
+   "note": "撮合日 2026-12-03 ≠ 下单日 2026-11-13"
   },
   {
    "id": 516,
@@ -10862,8 +10974,8 @@
    "action": "HOLD",
    "sym": "",
    "reason": "TLN/LLY/CEG/BB/SEZL/MANH都在赢钱且顺流动性,主升浪里的赢家我不动。",
-   "status": "pending",
-   "note": ""
+   "status": "expired",
+   "note": "撮合日 2026-12-03 ≠ 下单日 2026-11-13"
   },
   {
    "id": 517,
@@ -10872,8 +10984,8 @@
    "action": "SELL",
    "sym": "SUPV",
    "reason": "阿根廷主题盘前再杀-4.75%、已亏26.6%,资金在夺命出逃,死水里继续砸,不等止损先走。",
-   "status": "pending",
-   "note": ""
+   "status": "expired",
+   "note": "撮合日 2026-12-03 ≠ 下单日 2026-11-13"
   },
   {
    "id": 518,
@@ -10882,8 +10994,8 @@
    "action": "SELL",
    "sym": "LQDA",
    "reason": "事件驱动的官司情绪盘最易反转,盘前-2.62%、浮盈36%先落袋,拥挤的狂热我不贪最后一口。",
-   "status": "pending",
-   "note": ""
+   "status": "expired",
+   "note": "撮合日 2026-12-03 ≠ 下单日 2026-11-13"
   },
   {
    "id": 519,
@@ -10892,8 +11004,8 @@
    "action": "SELL",
    "sym": "HSAI",
    "reason": "物理AI拥挤度早被我标红,盘前-1.2%情绪转冷,浮盈8%该收就收,反转起来只在一根阴线。",
-   "status": "pending",
-   "note": ""
+   "status": "expired",
+   "note": "撮合日 2026-12-03 ≠ 下单日 2026-11-13"
   },
   {
    "id": 520,
@@ -10902,8 +11014,8 @@
    "action": "BUY",
    "sym": "IRTC",
    "reason": "利空出清后机构回补+空头回补,情绪从冰点往上修,盘前微跌没爆拉,正是顺一程的干净入场位。",
-   "status": "pending",
-   "note": ""
+   "status": "expired",
+   "note": "撮合日 2026-12-03 ≠ 下单日 2026-11-13"
   },
   {
    "id": 521,
@@ -10912,8 +11024,8 @@
    "action": "BUY",
    "sym": "STVN",
    "reason": "腰斩到冰点、散户不看,正是聪明钱悄悄捡GLP-1卖铲子的时候,盘前+2.88%温和不追高。",
-   "status": "pending",
-   "note": ""
+   "status": "expired",
+   "note": "撮合日 2026-12-03 ≠ 下单日 2026-11-13"
   },
   {
    "id": 522,
@@ -10922,8 +11034,8 @@
    "action": "BUY",
    "sym": "ORLA",
    "reason": "贵金属是当下资金抢着进的热赛道、情绪偏热但未全民癫狂,盘前+5.59%动能顺但需防见顶。",
-   "status": "pending",
-   "note": ""
+   "status": "expired",
+   "note": "撮合日 2026-12-03 ≠ 下单日 2026-11-13"
   },
   {
    "id": 523,
@@ -10932,8 +11044,8 @@
    "action": "HOLD",
    "sym": "",
    "reason": "我手里这八门生意——台积电、VeriSign、Alphabet、Meta、百事、Zoetis、Arch、BlackRock——都是我愿意拿十年的宽护城河,今晨普跌只是市场的情绪波动,不是生意变坏,我按兵不动。",
-   "status": "pending",
-   "note": ""
+   "status": "expired",
+   "note": "撮合日 2026-12-03 ≠ 下单日 2026-11-16"
   },
   {
    "id": 524,
@@ -10942,8 +11054,8 @@
    "action": "HOLD",
    "sym": "",
    "reason": "候选里Costco仍贵我只看不买,其余好生意没有给到足够安全边际,现金$36,360不够也不急,宁可空着等好价也不追高接最后一棒。",
-   "status": "pending",
-   "note": ""
+   "status": "expired",
+   "note": "撮合日 2026-12-03 ≠ 下单日 2026-11-16"
   },
   {
    "id": 525,
@@ -10952,8 +11064,8 @@
    "action": "HOLD",
    "sym": "",
    "reason": "COST、VRSN、AAPL都是我看了多年的好生意好文化,盘前这点波动跟我没关系,拿着就是了。",
-   "status": "pending",
-   "note": ""
+   "status": "expired",
+   "note": "撮合日 2026-12-03 ≠ 下单日 2026-11-16"
   },
   {
    "id": 526,
@@ -10962,8 +11074,8 @@
    "action": "HOLD",
    "sym": "",
    "reason": "TSM盘前跌4.76%,这生意好到极致,别人替它养客户做研发,跌下来我只会更安心,不卖。",
-   "status": "pending",
-   "note": ""
+   "status": "expired",
+   "note": "撮合日 2026-12-03 ≠ 下单日 2026-11-16"
   },
   {
    "id": 527,
@@ -10972,8 +11084,8 @@
    "action": "HOLD",
    "sym": "",
    "reason": "现金只剩4万,不够开一个像样的新仓,今天盘前整体杀跌,我不急着动,空着等好价完全合法。",
-   "status": "pending",
-   "note": ""
+   "status": "expired",
+   "note": "撮合日 2026-12-03 ≠ 下单日 2026-11-16"
   },
   {
    "id": 528,
@@ -10982,8 +11094,8 @@
    "action": "HOLD",
    "sym": "",
    "reason": "全市场盘前普跌、纳指-1.36%,我的瓶颈持仓清一色在流血,这不是瓶颈逻辑被推翻、是β在杀估值,方向性多头不因一天回撤动摇。",
-   "status": "pending",
-   "note": ""
+   "status": "expired",
+   "note": "撮合日 2026-12-03 ≠ 下单日 2026-11-16"
   },
   {
    "id": 529,
@@ -10992,8 +11104,8 @@
    "action": "BUY",
    "sym": "MIR",
    "reason": "核复兴卡脖子单点、辐射检测写进每座堆的BOM,盘前只跌-0.23%最抗跌,是今天唯一不接下跌刀的好价入场点。",
-   "status": "pending",
-   "note": ""
+   "status": "expired",
+   "note": "撮合日 2026-12-03 ≠ 下单日 2026-11-16"
   },
   {
    "id": 530,
@@ -11002,8 +11114,8 @@
    "action": "SELL",
    "sym": "TENB",
    "reason": "逆风下盘前又杀-4%,成本已亏8.6%,错了就砍,不等机械止损。",
-   "status": "pending",
-   "note": ""
+   "status": "expired",
+   "note": "撮合日 2026-12-03 ≠ 下单日 2026-11-16"
   },
   {
    "id": 531,
@@ -11012,8 +11124,8 @@
    "action": "SELL",
    "sym": "VST",
    "reason": "亏5%还在跌,电力主线今天没领涨,弱马先清,不占仓位。",
-   "status": "pending",
-   "note": ""
+   "status": "expired",
+   "note": "撮合日 2026-12-03 ≠ 下单日 2026-11-16"
   },
   {
    "id": 532,
@@ -11022,8 +11134,8 @@
    "action": "HOLD",
    "sym": "",
    "reason": "纳指-1.36%领跌,流动性今天在抽水,盘前不接任何刀,现金就是仓位。",
-   "status": "pending",
-   "note": ""
+   "status": "expired",
+   "note": "撮合日 2026-12-03 ≠ 下单日 2026-11-16"
   },
   {
    "id": 533,
@@ -11032,8 +11144,8 @@
    "action": "SELL",
    "sym": "HSAI",
    "reason": "盘前-4.32%,物理AI拥挤度早就上来了,情绪反转极快,高位获利该先落袋。",
-   "status": "pending",
-   "note": ""
+   "status": "expired",
+   "note": "撮合日 2026-12-03 ≠ 下单日 2026-11-16"
   },
   {
    "id": 534,
@@ -11042,8 +11154,8 @@
    "action": "SELL",
    "sym": "SUPV",
    "reason": "-23%深套、盘前仍阴跌,阿根廷主题这票资金早已掉头,死水拖着不如割。",
-   "status": "pending",
-   "note": ""
+   "status": "expired",
+   "note": "撮合日 2026-12-03 ≠ 下单日 2026-11-16"
   },
   {
    "id": 535,
@@ -11052,8 +11164,8 @@
    "action": "HOLD",
    "sym": "",
    "reason": "纳指盘前-1.36%、风险偏好收缩的早盘,不追任何盘前阴跌的候选,宁可握现金等回落。",
-   "status": "pending",
-   "note": ""
+   "status": "expired",
+   "note": "撮合日 2026-12-03 ≠ 下单日 2026-11-16"
   },
   {
    "id": 536,
@@ -11062,8 +11174,8 @@
    "action": "HOLD",
    "sym": "",
    "reason": "我的生意都还在赚钱,护城河没变窄,盘前这点噪音不值得我动手。",
-   "status": "pending",
-   "note": ""
+   "status": "expired",
+   "note": "撮合日 2026-12-03 ≠ 下单日 2026-11-18"
   },
   {
    "id": 537,
@@ -11072,8 +11184,8 @@
    "action": "SELL",
    "sym": "GOOG",
    "reason": "账上已有GOOG,候选里GOOGM是同一门生意套了优先股外壳,我不需要重复暴露,但搜索护城河我依然信——这单先不动,留着。",
-   "status": "pending",
-   "note": ""
+   "status": "expired",
+   "note": "撮合日 2026-12-03 ≠ 下单日 2026-11-18"
   },
   {
    "id": 538,
@@ -11082,8 +11194,8 @@
    "action": "HOLD",
    "sym": "",
    "reason": "我这四家都是看了十几年的顶级好生意,文化本分、定价权在,价格波动从来不是我卖的理由,拿住就好。",
-   "status": "pending",
-   "note": ""
+   "status": "expired",
+   "note": "撮合日 2026-12-03 ≠ 下单日 2026-11-18"
   },
   {
    "id": 539,
@@ -11092,8 +11204,8 @@
    "action": "SELL",
    "sym": "LITE",
    "reason": "亏32%已触情绪止损区,EML瓶颈逻辑没错但我在$820成本高位接了最后一棒,认错换子弹。",
-   "status": "pending",
-   "note": ""
+   "status": "expired",
+   "note": "撮合日 2026-12-03 ≠ 下单日 2026-11-18"
   },
   {
    "id": 540,
@@ -11102,8 +11214,8 @@
    "action": "SELL",
    "sym": "KTOS",
    "reason": "小涡喷瓶颈还在但盘前又-1.9%、亏近20%且无催化,军工无人机链这票我追得太贵,出。",
-   "status": "pending",
-   "note": ""
+   "status": "expired",
+   "note": "撮合日 2026-12-03 ≠ 下单日 2026-11-18"
   },
   {
    "id": 541,
@@ -11112,8 +11224,8 @@
    "action": "BUY",
    "sym": "MIR",
    "reason": "核复兴辐射检测的真·卡脖子单点,验证周期长到替不掉,盘前+4.97%但仍属未充分定价的瓶颈,方向性多头建仓。",
-   "status": "pending",
-   "note": ""
+   "status": "expired",
+   "note": "撮合日 2026-12-03 ≠ 下单日 2026-11-18"
   },
   {
    "id": 542,
@@ -11122,8 +11234,8 @@
    "action": "BUY",
    "sym": "UAMY",
    "reason": "西半球稀缺炼锑玩家,中国掐出口、军工弹药每单吃锑,今日-7%被错杀的冷门小盘正是我要的加分项。",
-   "status": "pending",
-   "note": ""
+   "status": "expired",
+   "note": "撮合日 2026-12-03 ≠ 下单日 2026-11-18"
   },
   {
    "id": 543,
@@ -11132,8 +11244,8 @@
    "action": "HOLD",
    "sym": "",
    "reason": "BLFS/PPTA/SOLS/CORZ/LEU/MP/GLW/OLED瓶颈四件套齐全,CORZ机柜瓶颈盘前+4.88%兑现中,继续攥着量产洪流的方向性多头。",
-   "status": "pending",
-   "note": ""
+   "status": "expired",
+   "note": "撮合日 2026-12-03 ≠ 下单日 2026-11-18"
   },
   {
    "id": 544,
@@ -11142,8 +11254,8 @@
    "action": "SELL",
    "sym": "TENB",
    "reason": "亏13%已破机械止损逻辑,逆风不抱,错了快砍。",
-   "status": "pending",
-   "note": ""
+   "status": "expired",
+   "note": "撮合日 2026-12-03 ≠ 下单日 2026-11-18"
   },
   {
    "id": 545,
@@ -11152,8 +11264,8 @@
    "action": "SELL",
    "sym": "VST",
    "reason": "同为电力载体却亏9%相对弱,CEG/TLN已占这条风,砍掉最弱的马。",
-   "status": "pending",
-   "note": ""
+   "status": "expired",
+   "note": "撮合日 2026-12-03 ≠ 下单日 2026-11-18"
   },
   {
    "id": 546,
@@ -11162,8 +11274,8 @@
    "action": "BUY",
    "sym": "AVGO",
    "reason": "AI资本开支是这轮最大流动性叙事,AVGO盘前再涨仍是定制ASIC最干净的高弹性载体,我骑。",
-   "status": "pending",
-   "note": ""
+   "status": "expired",
+   "note": "撮合日 2026-12-03 ≠ 下单日 2026-11-18"
   },
   {
    "id": 547,
@@ -11172,8 +11284,8 @@
    "action": "SELL",
    "sym": "SUPV",
    "reason": "盘前再杀-7.74%、已亏29%,阿根廷主题情绪反转钱在夺路而逃,死水不救,砍。",
-   "status": "pending",
-   "note": ""
+   "status": "expired",
+   "note": "撮合日 2026-12-03 ≠ 下单日 2026-11-18"
   },
   {
    "id": 548,
@@ -11182,8 +11294,8 @@
    "action": "SELL",
    "sym": "RITM",
    "reason": "亏近10%、盘前微反弹无量,息票黏性撑不住资金流出,把子弹收回。",
-   "status": "pending",
-   "note": ""
+   "status": "expired",
+   "note": "撮合日 2026-12-03 ≠ 下单日 2026-11-18"
   },
   {
    "id": 549,
@@ -11192,8 +11304,8 @@
    "action": "SELL",
    "sym": "LQDA",
    "reason": "+33%的事件驱动盈利盘,盘前转平、情绪见顶信号,事件票反转极快,落袋。",
-   "status": "pending",
-   "note": ""
+   "status": "expired",
+   "note": "撮合日 2026-12-03 ≠ 下单日 2026-11-18"
   },
   {
    "id": 550,
@@ -11202,8 +11314,8 @@
    "action": "BUY",
    "sym": "ORLA",
    "reason": "金价创高、资金正抢进贵金属,情绪偏热但未到全民癫狂,盘前+5.59%动能顺,顺势卡位。",
-   "status": "pending",
-   "note": ""
+   "status": "expired",
+   "note": "撮合日 2026-12-03 ≠ 下单日 2026-11-18"
   },
   {
    "id": 551,
@@ -11212,8 +11324,8 @@
    "action": "BUY",
    "sym": "ESLT",
    "reason": "防务是当下资金避风港、评分最高,盘前小跌反而是不追高的入场点,顺情绪持。",
-   "status": "pending",
-   "note": ""
+   "status": "expired",
+   "note": "撮合日 2026-12-03 ≠ 下单日 2026-11-18"
   },
   {
    "id": 552,
@@ -11222,8 +11334,8 @@
    "action": "HOLD",
    "sym": "",
    "reason": "HSAI物理AI热钱仍在、LQDA已卖、CUBI/FCNCA资金温和托底,先稳住。",
-   "status": "pending",
-   "note": ""
+   "status": "expired",
+   "note": "撮合日 2026-12-03 ≠ 下单日 2026-11-18"
   },
   {
    "id": 553,
@@ -11232,8 +11344,8 @@
    "action": "HOLD",
    "sym": "",
    "reason": "我满仓的都是宽护城河的生意——TSM、GOOG、META、VRSN这些,一时的账面涨跌我根本不看,十年后它们还在收过路费。",
-   "status": "pending",
-   "note": ""
+   "status": "expired",
+   "note": "撮合日 2026-12-03 ≠ 下单日 2026-11-19"
   },
   {
    "id": 554,
@@ -11242,8 +11354,8 @@
    "action": "HOLD",
    "sym": "",
    "reason": "候选里COST、AXP、NVR都是好生意,但好生意配上今天这种盘前爆拉的价,我宁可坐板凳上等,现金36万不够我追高也不急。",
-   "status": "pending",
-   "note": ""
+   "status": "expired",
+   "note": "撮合日 2026-12-03 ≠ 下单日 2026-11-19"
   },
   {
    "id": 555,
@@ -11252,8 +11364,8 @@
    "action": "HOLD",
    "sym": "",
    "reason": "四门生意我都看了很多年，COST、VRSN、AAPL本分又好，TSM制程全球第一，暂时套着不要紧，好生意拿着就是了。",
-   "status": "pending",
-   "note": ""
+   "status": "expired",
+   "note": "撮合日 2026-12-03 ≠ 下单日 2026-11-19"
   },
   {
    "id": 556,
@@ -11262,8 +11374,8 @@
    "action": "HOLD",
    "sym": "",
    "reason": "大盘盘前+2%普涨,我的瓶颈持仓LITE/CORZ/LEU/MP/GLW都在反抽,这种普涨反抽日不追高、不割肉,瓶颈逻辑没变就坐着。",
-   "status": "pending",
-   "note": ""
+   "status": "expired",
+   "note": "撮合日 2026-12-03 ≠ 下单日 2026-11-19"
   },
   {
    "id": 557,
@@ -11272,8 +11384,8 @@
    "action": "BUY",
    "sym": "STVN",
    "reason": "GLP-1上游硼硅玻璃cartridge+无菌灌装的真瓶颈,盘前-8.85%被错杀,这种逆大盘的回落正是我进场的位置,方向性做多。",
-   "status": "pending",
-   "note": ""
+   "status": "expired",
+   "note": "撮合日 2026-12-03 ≠ 下单日 2026-11-19"
   },
   {
    "id": 558,
@@ -11282,8 +11394,8 @@
    "action": "BUY",
    "sym": "WLFC",
    "reason": "全行业LEAP/GTF排队待修、备用发动机就是那个卡脖子单点,盘前-3.66%逆大盘回落,不追高、接这口便宜的。",
-   "status": "pending",
-   "note": ""
+   "status": "expired",
+   "note": "撮合日 2026-12-03 ≠ 下单日 2026-11-19"
   },
   {
    "id": 559,
@@ -11292,8 +11404,8 @@
    "action": "SELL",
    "sym": "VST",
    "reason": "骑了一路-10.4%,今天盘前反弹就是出逃窗口,错了快砍,我不跟亏损谈恋爱。",
-   "status": "pending",
-   "note": ""
+   "status": "expired",
+   "note": "撮合日 2026-12-03 ≠ 下单日 2026-11-19"
   },
   {
    "id": 560,
@@ -11302,8 +11414,8 @@
    "action": "SELL",
    "sym": "MANH",
    "reason": "没判词、没动量催化,占着仓位不如换成风口最锋利的载体。",
-   "status": "pending",
-   "note": ""
+   "status": "expired",
+   "note": "撮合日 2026-12-03 ≠ 下单日 2026-11-19"
   },
   {
    "id": 561,
@@ -11312,8 +11424,8 @@
    "action": "BUY",
    "sym": "AVGO",
    "reason": "纳指+2%领涨、AI资本开支就是这轮最大的流动性风,Broadcom定制ASIC是最干净最弹的载体,盘前+2.58%还没爆拉,我骑。",
-   "status": "pending",
-   "note": ""
+   "status": "expired",
+   "note": "撮合日 2026-12-03 ≠ 下单日 2026-11-19"
   },
   {
    "id": 562,
@@ -11322,8 +11434,8 @@
    "action": "BUY",
    "sym": "PWR",
    "reason": "电气化+AI用电这股capex直接变现,盘前+3.72%动量正点,电力主线今晨全线转强,我顺风加这匹马。",
-   "status": "pending",
-   "note": ""
+   "status": "expired",
+   "note": "撮合日 2026-12-03 ≠ 下单日 2026-11-19"
   },
   {
    "id": 563,
@@ -11332,8 +11444,8 @@
    "action": "HOLD",
    "sym": "",
    "reason": "TLN/CEG电力主线盘前齐涨、LLY肥胖龙头主升浪不动,强马继续骑。",
-   "status": "pending",
-   "note": ""
+   "status": "expired",
+   "note": "撮合日 2026-12-03 ≠ 下单日 2026-11-19"
   },
   {
    "id": 564,
@@ -11342,8 +11454,8 @@
    "action": "SELL",
    "sym": "SUPV",
    "reason": "阿根廷主题票亏31%、资金早就不顺了,盘前这点抽水是流动性出口不是回暖,情绪反转早已发生,割。",
-   "status": "pending",
-   "note": ""
+   "status": "expired",
+   "note": "撮合日 2026-12-03 ≠ 下单日 2026-11-19"
   },
   {
    "id": 565,
@@ -11352,8 +11464,8 @@
    "action": "SELL",
    "sym": "CUBI",
    "reason": "区域银行修复拥挤度抬头、盘前-1.32%资金在退,顺风转逆风,不恋战先出。",
-   "status": "pending",
-   "note": ""
+   "status": "expired",
+   "note": "撮合日 2026-12-03 ≠ 下单日 2026-11-19"
   },
   {
    "id": 566,
@@ -11362,8 +11474,8 @@
    "action": "SELL",
    "sym": "RITM",
    "reason": "股息托底的死水票,亏11.5%、盘前几乎不动,没有新资金进来情绪也不热,占着仓位不如换弹性。",
-   "status": "pending",
-   "note": ""
+   "status": "expired",
+   "note": "撮合日 2026-12-03 ≠ 下单日 2026-11-19"
   },
   {
    "id": 567,
@@ -11372,8 +11484,8 @@
    "action": "BUY",
    "sym": "GNRC",
    "reason": "飓风+AI电力叙事资金回流、盘前+4.65%没冲到涨停,拥挤度还没到人人喊单,这段情绪我顺。",
-   "status": "pending",
-   "note": ""
+   "status": "expired",
+   "note": "撮合日 2026-12-03 ≠ 下单日 2026-11-19"
   },
   {
    "id": 568,
@@ -11382,8 +11494,8 @@
    "action": "BUY",
    "sym": "SRRK",
    "reason": "Phase3阳性后机构和biotech专户在持续建仓、盘前-1.75%反而给了不追高的入场,聪明钱在里面。",
-   "status": "pending",
-   "note": ""
+   "status": "expired",
+   "note": "撮合日 2026-12-03 ≠ 下单日 2026-11-19"
   },
   {
    "id": 569,
@@ -11392,8 +11504,8 @@
    "action": "HOLD",
    "sym": "",
    "reason": "LQDA事件驱动还在赢面上盈利32%拿着、HSAI物理AI资金还在进继续顺,FCNCA机构玩物不拥挤留着。",
-   "status": "pending",
-   "note": ""
+   "status": "expired",
+   "note": "撮合日 2026-12-03 ≠ 下单日 2026-11-19"
   },
   {
    "id": 570,
@@ -11402,8 +11514,8 @@
    "action": "HOLD",
    "sym": "",
    "reason": "纳指盘前大跌是市场情绪,不是我这些生意的内在价值变化,我不为噪音动手。",
-   "status": "pending",
-   "note": ""
+   "status": "expired",
+   "note": "撮合日 2026-12-03 ≠ 下单日 2026-11-20"
   },
   {
    "id": 571,
@@ -11412,8 +11524,8 @@
    "action": "HOLD",
    "sym": "",
    "reason": "我这四门生意——Costco、台积电、VeriSign、苹果——商业模式十年都挑不出毛病,文化本分,大盘今早杀估值跟我没关系,我不动。",
-   "status": "pending",
-   "note": ""
+   "status": "expired",
+   "note": "撮合日 2026-12-03 ≠ 下单日 2026-11-20"
   },
   {
    "id": 572,
@@ -11422,8 +11534,8 @@
    "action": "HOLD",
    "sym": "",
    "reason": "纳指盘前-1.71%、满仓风险资产全线盘前杀跌,今天不是追加瓶颈的日子,所有候选都在往下砸、没一个是接刀的理由。",
-   "status": "pending",
-   "note": ""
+   "status": "expired",
+   "note": "撮合日 2026-12-03 ≠ 下单日 2026-11-20"
   },
   {
    "id": 573,
@@ -11432,8 +11544,8 @@
    "action": "SELL",
    "sym": "LITE",
    "reason": "已跌-34.8%还盘前-5.93%,光模块瓶颈逻辑我认但这仓成本$820太高、营收叙事已被机构消化,流动性收紧的盘面里它是最该止血的高位套牢票。",
-   "status": "pending",
-   "note": ""
+   "status": "expired",
+   "note": "撮合日 2026-12-03 ≠ 下单日 2026-11-20"
   },
   {
    "id": 574,
@@ -11442,8 +11554,8 @@
    "action": "SELL",
    "sym": "KTOS",
    "reason": "-23.3%且今天继续-2.5%,涡喷发动机瓶颈仍在但这不是会放量的小盘冷门、是拥挤的军工明牌,留着挡不住系统性回撤,换现金等真被错杀的入场。",
-   "status": "pending",
-   "note": ""
+   "status": "expired",
+   "note": "撮合日 2026-12-03 ≠ 下单日 2026-11-20"
   },
   {
    "id": 575,
@@ -11452,8 +11564,8 @@
    "action": "SELL",
    "sym": "VST",
    "reason": "逆流动性大潮里它-11.4%还在跌，趋势已转、持续流血，砍。",
-   "status": "pending",
-   "note": ""
+   "status": "expired",
+   "note": "撮合日 2026-12-03 ≠ 下单日 2026-11-20"
   },
   {
    "id": 576,
@@ -11462,8 +11574,8 @@
    "action": "SELL",
    "sym": "CEG",
    "reason": "同样电力主线但-7.1%且盘前再跌，宏观风向下它弹性兑现不出来，砍掉不恋战。",
-   "status": "pending",
-   "note": ""
+   "status": "expired",
+   "note": "撮合日 2026-12-03 ≠ 下单日 2026-11-20"
   },
   {
    "id": 577,
@@ -11472,8 +11584,8 @@
    "action": "SELL",
    "sym": "SEZL",
    "reason": "纳指-1.7%的风里它盘前-6.4%，高beta顺风马此刻在逆风，锁利离场。",
-   "status": "pending",
-   "note": ""
+   "status": "expired",
+   "note": "撮合日 2026-12-03 ≠ 下单日 2026-11-20"
   },
   {
    "id": 578,
@@ -11482,8 +11594,8 @@
    "action": "SELL",
    "sym": "BB",
    "reason": "短线强马已失速，盘前-3.8%趋势转弱，弱票先清。",
-   "status": "pending",
-   "note": ""
+   "status": "expired",
+   "note": "撮合日 2026-12-03 ≠ 下单日 2026-11-20"
   },
   {
    "id": 579,
@@ -11492,8 +11604,8 @@
    "action": "SELL",
    "sym": "TLN",
    "reason": "盘前-5.8%，电力叙事今晨被集体抛售，错了就快砍。",
-   "status": "pending",
-   "note": ""
+   "status": "expired",
+   "note": "撮合日 2026-12-03 ≠ 下单日 2026-11-20"
   },
   {
    "id": 580,
@@ -11502,8 +11614,8 @@
    "action": "HOLD",
    "sym": "",
    "reason": "LLY盘前翻红、肥胖症独立于AI杀跌，主升浪龙头我继续骑。",
-   "status": "pending",
-   "note": ""
+   "status": "expired",
+   "note": "撮合日 2026-12-03 ≠ 下单日 2026-11-20"
   },
   {
    "id": 581,
@@ -11512,8 +11624,8 @@
    "action": "HOLD",
    "sym": "",
    "reason": "今天逆风，纳指大跌日不加任何仓，宁可空着现金等反杀确认。",
-   "status": "pending",
-   "note": ""
+   "status": "expired",
+   "note": "撮合日 2026-12-03 ≠ 下单日 2026-11-20"
   },
   {
    "id": 582,
@@ -11522,8 +11634,8 @@
    "action": "SELL",
    "sym": "SUPV",
    "reason": "盘前再崩-10%，阿根廷主题票情绪反转来得比谁都快，资金在夺门而出，不等它触止损我先走。",
-   "status": "pending",
-   "note": ""
+   "status": "expired",
+   "note": "撮合日 2026-12-03 ≠ 下单日 2026-11-20"
   },
   {
    "id": 583,
@@ -11532,8 +11644,8 @@
    "action": "SELL",
    "sym": "HSAI",
    "reason": "物理AI拥挤度已上来、盘前-1.33%领跌，纳指重挫时这种高β最先被砍，情绪一变就是踩踏，先落袋。",
-   "status": "pending",
-   "note": ""
+   "status": "expired",
+   "note": "撮合日 2026-12-03 ≠ 下单日 2026-11-20"
   },
   {
    "id": 584,
@@ -11542,8 +11654,8 @@
    "action": "SELL",
    "sym": "LQDA",
    "reason": "+32%浮盈落在事件驱动票上，盘前转弱-1.54%，这种官司预期差一反转就打回原形，锁利离场。",
-   "status": "pending",
-   "note": ""
+   "status": "expired",
+   "note": "撮合日 2026-12-03 ≠ 下单日 2026-11-20"
   },
   {
    "id": 585,
@@ -11552,8 +11664,8 @@
    "action": "BUY",
    "sym": "PDD",
    "reason": "纳指-1.71%的恐慌日里，中概在地板上没人要却有南向和聪明钱偷捡，这种又冷又有钱进的盘正是我反向埋伏的位置。",
-   "status": "pending",
-   "note": ""
+   "status": "expired",
+   "note": "撮合日 2026-12-03 ≠ 下单日 2026-11-20"
   },
   {
    "id": 586,
@@ -11562,8 +11674,8 @@
    "action": "BUY",
    "sym": "JD",
    "reason": "情绪极度悲观、估值打到地板，盘前小跌不改冷门有钱进的格局，恐慌盘里逆向低吸死水之外的活水。",
-   "status": "pending",
-   "note": ""
+   "status": "expired",
+   "note": "撮合日 2026-12-03 ≠ 下单日 2026-11-20"
   },
   {
    "id": 587,
@@ -11572,8 +11684,8 @@
    "action": "HOLD",
    "sym": "",
    "reason": "我的持仓都是看得懂、有宽护城河的生意,盘前普涨是情绪不是基本面,我不会因为一天的K线去动十年的仓位。",
-   "status": "pending",
-   "note": ""
+   "status": "expired",
+   "note": "撮合日 2026-12-03 ≠ 下单日 2026-11-23"
   },
   {
    "id": 588,
@@ -11582,8 +11694,8 @@
    "action": "SELL",
    "sym": "TSM",
    "reason": "台积电是好生意,但我持有它更接近押注半导体周期而非真正的安全边际,盘前反弹+6.5%正好给我一个减少不在能力圈核心的仓位的机会——不过这单我仅在确有更好价位时考虑,今天先不急,收回成命继续HOLD。",
-   "status": "pending",
-   "note": ""
+   "status": "expired",
+   "note": "撮合日 2026-12-03 ≠ 下单日 2026-11-23"
   },
   {
    "id": 589,
@@ -11592,8 +11704,8 @@
    "action": "HOLD",
    "sym": "",
    "reason": "候选里AXP、BAC、CSX、CRH、NDSN今日都在下跌,但我手头现金只有3.6万,不足以建一个有意义的仓位,与其追盘前反弹不如坐在板凳上等真正的好价。",
-   "status": "pending",
-   "note": ""
+   "status": "expired",
+   "note": "撮合日 2026-12-03 ≠ 下单日 2026-11-23"
   },
   {
    "id": 590,
@@ -11602,8 +11714,8 @@
    "action": "HOLD",
    "sym": "",
    "reason": "手里COST、TSM、VRSN、AAPL都是我看了多年的顶级好生意,文化本分,拿着就行,今晨大涨更不是我追加的理由。",
-   "status": "pending",
-   "note": ""
+   "status": "expired",
+   "note": "撮合日 2026-12-03 ≠ 下单日 2026-11-23"
   },
   {
    "id": 591,
@@ -11612,8 +11724,8 @@
    "action": "HOLD",
    "sym": "",
    "reason": "候选里都是好生意,但纳指盘前+3%、ASML/CDNS/GOOG这些盘前都爆拉5%以上,我不接最后一棒,宁可空着现金等好价。",
-   "status": "pending",
-   "note": ""
+   "status": "expired",
+   "note": "撮合日 2026-12-03 ≠ 下单日 2026-11-23"
   },
   {
    "id": 592,
@@ -11622,8 +11734,8 @@
    "action": "HOLD",
    "sym": "",
    "reason": "大盘盘前集体暴力反弹(纳指+3.24%),我满手卡脖子瓶颈票今天全在修复,此刻不追盘前已拉5-7%的候选,也不在反弹第一根K线里乱卖我的真瓶颈仓位。",
-   "status": "pending",
-   "note": ""
+   "status": "expired",
+   "note": "撮合日 2026-12-03 ≠ 下单日 2026-11-23"
   },
   {
    "id": 593,
@@ -11632,8 +11744,8 @@
    "action": "SELL",
    "sym": "LITE",
    "reason": "成本$820昨收$460已腰斩-44%,800G/1.6T的EML/InP瓶颈逻辑没变但这仓位在高位单吃巨亏,借今晨+4.9%的普涨反弹砍掉这只拖累、腾现金给方向更干净的瓶颈票。",
-   "status": "pending",
-   "note": ""
+   "status": "expired",
+   "note": "撮合日 2026-12-03 ≠ 下单日 2026-11-23"
   },
   {
    "id": 594,
@@ -11642,8 +11754,8 @@
    "action": "SELL",
    "sym": "OLED",
    "reason": "磷光材料四件套仍齐,但它是全场唯一盘前逆势-6.49%的票,大盘暴涨它独跌说明有基本面坏消息在走,先出观望、不替它接盘。",
-   "status": "pending",
-   "note": ""
+   "status": "expired",
+   "note": "撮合日 2026-12-03 ≠ 下单日 2026-11-23"
   },
   {
    "id": 595,
@@ -11652,8 +11764,8 @@
    "action": "SELL",
    "sym": "VST",
    "reason": "-17.8%深套,机械止损早该砍,逆流动性的失败载体不留。",
-   "status": "pending",
-   "note": ""
+   "status": "expired",
+   "note": "撮合日 2026-12-03 ≠ 下单日 2026-11-23"
   },
   {
    "id": 596,
@@ -11662,8 +11774,8 @@
    "action": "SELL",
    "sym": "CEG",
    "reason": "-12.5%已破位,同一宏观主线我留更强的TLN,这匹马掉队了砍掉。",
-   "status": "pending",
-   "note": ""
+   "status": "expired",
+   "note": "撮合日 2026-12-03 ≠ 下单日 2026-11-23"
   },
   {
    "id": 597,
@@ -11672,8 +11784,8 @@
    "action": "SELL",
    "sym": "TENB",
    "reason": "-5.8%不涨,盘前跟风反弹但趋势没确认,不是最强的马,换手给β更大的载体。",
-   "status": "pending",
-   "note": ""
+   "status": "expired",
+   "note": "撮合日 2026-12-03 ≠ 下单日 2026-11-23"
   },
   {
    "id": 598,
@@ -11682,8 +11794,8 @@
    "action": "BUY",
    "sym": "APP",
    "reason": "纳指+3.24%大水漫灌,AI+广告的高beta纯软件载体,盘前+5.37%顺风,我骑这匹最锋利的马。",
-   "status": "pending",
-   "note": ""
+   "status": "expired",
+   "note": "撮合日 2026-12-03 ≠ 下单日 2026-11-23"
   },
   {
    "id": 599,
@@ -11692,8 +11804,8 @@
    "action": "BUY",
    "sym": "PWR",
    "reason": "电气化+AI用电最确定的大趋势,盘前+6.08%是资金直接表达,高弹性载体顺风上车。",
-   "status": "pending",
-   "note": ""
+   "status": "expired",
+   "note": "撮合日 2026-12-03 ≠ 下单日 2026-11-23"
   },
   {
    "id": 600,
@@ -11702,8 +11814,8 @@
    "action": "HOLD",
    "sym": "",
    "reason": "LLY/TLN/SEZL/MANH都在趋势里且今晨普涨风顺,继续骑。",
-   "status": "pending",
-   "note": ""
+   "status": "expired",
+   "note": "撮合日 2026-12-03 ≠ 下单日 2026-11-23"
   },
   {
    "id": 601,
@@ -11712,8 +11824,8 @@
    "action": "SELL",
    "sym": "SUPV",
    "reason": "盘前再杀-5.15%、累计-41.7%,阿根廷主题票资金撤退、情绪已经反转透了,死水止损不等它砸穿引擎线。",
-   "status": "pending",
-   "note": ""
+   "status": "expired",
+   "note": "撮合日 2026-12-03 ≠ 下单日 2026-11-23"
   },
   {
    "id": 602,
@@ -11722,8 +11834,8 @@
    "action": "SELL",
    "sym": "FCNCA",
    "reason": "盘前-3.05%逆大盘而跌,机构玩物今天没资金托底,留着占仓位不如换成有资金流的票。",
-   "status": "pending",
-   "note": ""
+   "status": "expired",
+   "note": "撮合日 2026-12-03 ≠ 下单日 2026-11-23"
   },
   {
    "id": 603,
@@ -11732,8 +11844,8 @@
    "action": "BUY",
    "sym": "ORLA",
    "reason": "贵金属是当下资金抢着进的赛道、盘前+5.59%动能顺、情绪偏热但还没全民癫狂,顺势进一枪。",
-   "status": "pending",
-   "note": ""
+   "status": "expired",
+   "note": "撮合日 2026-12-03 ≠ 下单日 2026-11-23"
   },
   {
    "id": 604,
@@ -11742,8 +11854,8 @@
    "action": "BUY",
    "sym": "UNH",
    "reason": "全市场+2.44%普涨、唯独它盘前-6.36%被砸,13F聪明钱在冰点悄悄捡megacap,这种错配正是反向埋伏位。",
-   "status": "pending",
-   "note": ""
+   "status": "expired",
+   "note": "撮合日 2026-12-03 ≠ 下单日 2026-11-23"
   },
   {
    "id": 605,
@@ -11752,8 +11864,8 @@
    "action": "HOLD",
    "sym": "",
    "reason": "HSAI盘前+3.63%资金还在往物理AI里涌,顺风持有但盯紧拥挤度随时准备跑。",
-   "status": "pending",
-   "note": ""
+   "status": "expired",
+   "note": "撮合日 2026-12-03 ≠ 下单日 2026-11-23"
   },
   {
    "id": 606,
@@ -11762,8 +11874,8 @@
    "action": "HOLD",
    "sym": "",
    "reason": "我手里全是看得懂的好生意——收费桥、保险浮存、动物雀巢，这种东西我买来是拿十年的，开盘前几个点的红绿与我无关。",
-   "status": "pending",
-   "note": ""
+   "status": "expired",
+   "note": "撮合日 2026-12-03 ≠ 下单日 2026-11-24"
   },
   {
    "id": 607,
@@ -11772,8 +11884,8 @@
    "action": "SELL",
    "sym": "GOOG",
    "reason": "不是看空这门生意,而是我同时持有GOOG又看着GOOGM候选,底层是同一家Alphabet,没理由为同一门生意付两份,我的TSM和GOOG都浮亏但护城河没变,继续拿着不动更合理——撤回此单。",
-   "status": "pending",
-   "note": ""
+   "status": "expired",
+   "note": "撮合日 2026-12-03 ≠ 下单日 2026-11-24"
   },
   {
    "id": 608,
@@ -11782,8 +11894,8 @@
    "action": "HOLD",
    "sym": "",
    "reason": "大盘盘前杀科技杀银行,AXP、BAC、CRH都在跌,但没一个跌到让我拍桌子的安全边际,好生意的公道价不等于便宜价,我宁可空着现金等更好的击球点。",
-   "status": "pending",
-   "note": ""
+   "status": "expired",
+   "note": "撮合日 2026-12-03 ≠ 下单日 2026-11-24"
   },
   {
    "id": 609,
@@ -11792,8 +11904,8 @@
    "action": "HOLD",
    "sym": "",
    "reason": "我这几家生意的商业模式和文化我看了多年,没变,大盘今天恐慌杀估值跟我无关,拿住就是了。",
-   "status": "pending",
-   "note": ""
+   "status": "expired",
+   "note": "撮合日 2026-12-03 ≠ 下单日 2026-11-24"
   },
   {
    "id": 610,
@@ -11802,8 +11914,8 @@
    "action": "BUY",
    "sym": "ASML",
    "reason": "先进制程的印钞许可证,今天恐慌砸下来-6.6%,这种顶级好生意我等的就是这种便宜,加一仓。",
-   "status": "pending",
-   "note": ""
+   "status": "expired",
+   "note": "撮合日 2026-12-03 ≠ 下单日 2026-11-24"
   },
   {
    "id": 611,
@@ -11812,8 +11924,8 @@
    "action": "HOLD",
    "sym": "",
    "reason": "盘前纳指-1.82%全线杀估值,我手里全是真瓶颈四件套的方向性多头,风险偏好退潮时不割肉也不接刀,这些卡脖子位置没被推翻,等洪流兑现。",
-   "status": "pending",
-   "note": ""
+   "status": "expired",
+   "note": "撮合日 2026-12-03 ≠ 下单日 2026-11-24"
   },
   {
    "id": 612,
@@ -11822,8 +11934,8 @@
    "action": "SELL",
    "sym": "LITE",
    "reason": "800G/1.6T的EML和InP瓶颈逻辑没错,但-43.9%加盘前再杀-4.94%,这笔已经吃干红利、趋势掉头,现金6490太薄,砍掉这刀换弹药。",
-   "status": "pending",
-   "note": ""
+   "status": "expired",
+   "note": "撮合日 2026-12-03 ≠ 下单日 2026-11-24"
   },
   {
    "id": 613,
@@ -11832,8 +11944,8 @@
    "action": "SELL",
    "sym": "VST",
    "reason": "逆流动性大潮还在亏17.8%,电力AI叙事今天被普遍杀估值,趋势已转,砍。",
-   "status": "pending",
-   "note": ""
+   "status": "expired",
+   "note": "撮合日 2026-12-03 ≠ 下单日 2026-11-24"
   },
   {
    "id": 614,
@@ -11842,8 +11954,8 @@
    "action": "SELL",
    "sym": "CEG",
    "reason": "同一条电力链,亏12.5%且盘前继续弱,风向反了,砍。",
-   "status": "pending",
-   "note": ""
+   "status": "expired",
+   "note": "撮合日 2026-12-03 ≠ 下单日 2026-11-24"
   },
   {
    "id": 615,
@@ -11852,8 +11964,8 @@
    "action": "SELL",
    "sym": "BB",
    "reason": "短线强马已经熄火,盘前-3%还跌破成本,错了快砍。",
-   "status": "pending",
-   "note": ""
+   "status": "expired",
+   "note": "撮合日 2026-12-03 ≠ 下单日 2026-11-24"
   },
   {
    "id": 616,
@@ -11862,8 +11974,8 @@
    "action": "SELL",
    "sym": "TENB",
    "reason": "软件网络安全今天逆风,持仓已亏5.8%且盘前继续走弱,不恋战。",
-   "status": "pending",
-   "note": ""
+   "status": "expired",
+   "note": "撮合日 2026-12-03 ≠ 下单日 2026-11-24"
   },
   {
    "id": 617,
@@ -11872,8 +11984,8 @@
    "action": "SELL",
    "sym": "TLN",
    "reason": "盘前+9.7%给我漂亮的出场机会,电力链整体转弱,趁反弹走人。",
-   "status": "pending",
-   "note": ""
+   "status": "expired",
+   "note": "撮合日 2026-12-03 ≠ 下单日 2026-11-24"
   },
   {
    "id": 618,
@@ -11882,8 +11994,8 @@
    "action": "HOLD",
    "sym": "",
    "reason": "肥胖症结构性主升浪的最强龙头,盘前逆市翻红,继续骑。",
-   "status": "pending",
-   "note": ""
+   "status": "expired",
+   "note": "撮合日 2026-12-03 ≠ 下单日 2026-11-24"
   },
   {
    "id": 619,
@@ -11892,8 +12004,8 @@
    "action": "HOLD",
    "sym": "",
    "reason": "仍在盈利且相对抗跌,动量未破,留着。",
-   "status": "pending",
-   "note": ""
+   "status": "expired",
+   "note": "撮合日 2026-12-03 ≠ 下单日 2026-11-24"
   },
   {
    "id": 620,
@@ -11902,8 +12014,8 @@
    "action": "HOLD",
    "sym": "",
    "reason": "小幅盈利、相对强,没理由在普跌日里乱动。",
-   "status": "pending",
-   "note": ""
+   "status": "expired",
+   "note": "撮合日 2026-12-03 ≠ 下单日 2026-11-24"
   },
   {
    "id": 621,
@@ -11912,8 +12024,8 @@
    "action": "SELL",
    "sym": "SUPV",
    "reason": "阿根廷主题浮亏41%又逢全市场risk-off日,钱在撤、这种反转快的题材票不能再扛,盘前虚弹是出货窗口。",
-   "status": "pending",
-   "note": ""
+   "status": "expired",
+   "note": "撮合日 2026-12-03 ≠ 下单日 2026-11-24"
   },
   {
    "id": 622,
@@ -11922,8 +12034,8 @@
    "action": "SELL",
    "sym": "HSAI",
    "reason": "物理AI拥挤度早已抬头,盘前又逆势-1%,情绪一旦反转这种拥挤票砸得最狠,先减掉。",
-   "status": "pending",
-   "note": ""
+   "status": "expired",
+   "note": "撮合日 2026-12-03 ≠ 下单日 2026-11-24"
   },
   {
    "id": 623,
@@ -11932,8 +12044,8 @@
    "action": "SELL",
    "sym": "CUBI",
    "reason": "区域银行修复主题拥挤度抬头,风险日里盘前+2.67%是逃命弹,顺势了结浮亏仓。",
-   "status": "pending",
-   "note": ""
+   "status": "expired",
+   "note": "撮合日 2026-12-03 ≠ 下单日 2026-11-24"
   },
   {
    "id": 624,
@@ -11942,8 +12054,8 @@
    "action": "HOLD",
    "sym": "",
    "reason": "纳指盘前-1.82%全面risk-off,聪明钱在抽离β,今天不接任何追高的刀。",
-   "status": "pending",
-   "note": ""
+   "status": "expired",
+   "note": "撮合日 2026-12-03 ≠ 下单日 2026-11-24"
   },
   {
    "id": 625,
@@ -11952,8 +12064,8 @@
    "action": "HOLD",
    "sym": "",
    "reason": "全市场盘前大跌,我手里八门生意的护城河一条没变,恐慌是别人的事,我按兵不动。",
-   "status": "pending",
-   "note": ""
+   "status": "expired",
+   "note": "撮合日 2026-12-03 ≠ 下单日 2026-11-25"
   },
   {
    "id": 626,
@@ -11962,8 +12074,8 @@
    "action": "HOLD",
    "sym": "",
    "reason": "搜索这座收费站的内在价值没动,跌21%只让它更便宜,我绝不在恐慌里卖掉伟大生意。",
-   "status": "pending",
-   "note": ""
+   "status": "expired",
+   "note": "撮合日 2026-12-03 ≠ 下单日 2026-11-25"
   },
   {
    "id": 627,
@@ -11972,8 +12084,8 @@
    "action": "HOLD",
    "sym": "",
    "reason": "全球唯一稳定量产最先进制程的代工厂,盘前再跌我也拿得住,十年眼光不看今天的K线。",
-   "status": "pending",
-   "note": ""
+   "status": "expired",
+   "note": "撮合日 2026-12-03 ≠ 下单日 2026-11-25"
   },
   {
    "id": 628,
@@ -11982,8 +12094,8 @@
    "action": "HOLD",
    "sym": "",
    "reason": "我这四门生意——Costco、台积电、VeriSign、苹果——商业模式和文化我看了十几二十年,一根大跌的K线动摇不了它们十年的存续,台积电跌我更不会卖,好生意便宜了只会让我高兴。",
-   "status": "pending",
-   "note": ""
+   "status": "expired",
+   "note": "撮合日 2026-12-03 ≠ 下单日 2026-11-25"
   },
   {
    "id": 629,
@@ -11992,8 +12104,8 @@
    "action": "HOLD",
    "sym": "",
    "reason": "盘前全市场血洗(纳指-2.88%),我的瓶颈票今晨普遍-2%到-6%,这是β恐慌不是逻辑崩坏,现金只剩$6490没子弹也不该在恐慌日追刀。",
-   "status": "pending",
-   "note": ""
+   "status": "expired",
+   "note": "撮合日 2026-12-03 ≠ 下单日 2026-11-25"
   },
   {
    "id": 630,
@@ -12002,8 +12114,8 @@
    "action": "SELL",
    "sym": "VST",
    "reason": "逆流动性大潮砸盘,-13.9%已击穿我的忍耐线,错了快砍,不等止损来救我。",
-   "status": "pending",
-   "note": ""
+   "status": "expired",
+   "note": "撮合日 2026-12-03 ≠ 下单日 2026-11-25"
   },
   {
    "id": 631,
@@ -12012,8 +12124,8 @@
    "action": "SELL",
    "sym": "CEG",
    "reason": "同一条电力主线今天被流动性抽走,-9.8%且盘前再杀,趋势转了就认,不摊不扛。",
-   "status": "pending",
-   "note": ""
+   "status": "expired",
+   "note": "撮合日 2026-12-03 ≠ 下单日 2026-11-25"
   },
   {
    "id": 632,
@@ -12022,8 +12134,8 @@
    "action": "SELL",
    "sym": "SEZL",
    "reason": "消费弹性票在风险off的日子最先被踩踏,盘前-4.6%,落袋利润别等它吐光。",
-   "status": "pending",
-   "note": ""
+   "status": "expired",
+   "note": "撮合日 2026-12-03 ≠ 下单日 2026-11-25"
   },
   {
    "id": 633,
@@ -12032,8 +12144,8 @@
    "action": "SELL",
    "sym": "BB",
    "reason": "短线强马已经熄火,盘前-3.88%逆风,我只骑活马不骑死马。",
-   "status": "pending",
-   "note": ""
+   "status": "expired",
+   "note": "撮合日 2026-12-03 ≠ 下单日 2026-11-25"
   },
   {
    "id": 634,
@@ -12042,8 +12154,8 @@
    "action": "SELL",
    "sym": "TENB",
    "reason": "突破失败盘前-3%,薄利我不恋战,现金为王留弹药。",
-   "status": "pending",
-   "note": ""
+   "status": "expired",
+   "note": "撮合日 2026-12-03 ≠ 下单日 2026-11-25"
   },
   {
    "id": 635,
@@ -12052,8 +12164,8 @@
    "action": "HOLD",
    "sym": "",
    "reason": "纳指盘前-2.88%是流动性在集体抽水,今天不逆风加仓,握住LLY这匹最硬的结构性龙头观望。",
-   "status": "pending",
-   "note": ""
+   "status": "expired",
+   "note": "撮合日 2026-12-03 ≠ 下单日 2026-11-25"
   },
   {
    "id": 636,
@@ -12062,8 +12174,8 @@
    "action": "SELL",
    "sym": "SUPV",
    "reason": "亏40%的死水主题票,阿根廷改革故事的情绪资金早撤了,钱不进了没托底,风险日砍掉。",
-   "status": "pending",
-   "note": ""
+   "status": "expired",
+   "note": "撮合日 2026-12-03 ≠ 下单日 2026-11-25"
   },
   {
    "id": 637,
@@ -12072,8 +12184,8 @@
    "action": "SELL",
    "sym": "HSAI",
    "reason": "盘前-3.86%领跌,物理AI拥挤度已顶、情绪开始反转,风险日里资金最先从这种高拥挤叙事票撤,先落袋。",
-   "status": "pending",
-   "note": ""
+   "status": "expired",
+   "note": "撮合日 2026-12-03 ≠ 下单日 2026-11-25"
   },
   {
    "id": 638,
@@ -12082,8 +12194,8 @@
    "action": "SELL",
    "sym": "LQDA",
    "reason": "+37.5%事件驱动浮盈,盘前-2.83%在风险日松动,这种官司预期差的情绪反转极快,兑现利润不恋战。",
-   "status": "pending",
-   "note": ""
+   "status": "expired",
+   "note": "撮合日 2026-12-03 ≠ 下单日 2026-11-25"
   },
   {
    "id": 639,
@@ -12092,8 +12204,8 @@
    "action": "HOLD",
    "sym": "",
    "reason": "纳指盘前-2.88%系统性杀β,情绪冰点里不接任何催化票的刀,现金为王等情绪企稳再埋伏。",
-   "status": "pending",
-   "note": ""
+   "status": "expired",
+   "note": "撮合日 2026-12-03 ≠ 下单日 2026-11-25"
   },
   {
    "id": 640,
@@ -12102,8 +12214,8 @@
    "action": "HOLD",
    "sym": "",
    "reason": "我账上这八门生意——台积电、VeriSign、Arch、黑石、谷歌、Zoetis、Meta、百事——护城河都还在,盘前那点波动不是我卖出伟大生意的理由。",
-   "status": "pending",
-   "note": ""
+   "status": "expired",
+   "note": "撮合日 2026-12-03 ≠ 下单日 2026-11-26"
   },
   {
    "id": 641,
@@ -12112,8 +12224,8 @@
    "action": "HOLD",
    "sym": "",
    "reason": "谷歌账面浮亏23%,但搜索收费站的经济性没变,价格更便宜反而让我更安心,绝不割。",
-   "status": "pending",
-   "note": ""
+   "status": "expired",
+   "note": "撮合日 2026-12-03 ≠ 下单日 2026-11-26"
   },
   {
    "id": 642,
@@ -12122,8 +12234,8 @@
    "action": "BUY",
    "sym": "BAC",
    "reason": "美国第二大存款特许经营权,盘前几乎不动、仍在账面附近,我自己就拿着,这个价我乐意加。",
-   "status": "pending",
-   "note": ""
+   "status": "expired",
+   "note": "撮合日 2026-12-03 ≠ 下单日 2026-11-26"
   },
   {
    "id": 643,
@@ -12132,8 +12244,8 @@
    "action": "HOLD",
    "sym": "",
    "reason": "四门生意我都看了十几二十年，COST、VRSN、AAPL本分又能涨价，TSM替全世界做研发养客户、模式好到极致，账面浮亏不是我卖它的理由。",
-   "status": "pending",
-   "note": ""
+   "status": "expired",
+   "note": "撮合日 2026-12-03 ≠ 下单日 2026-11-26"
   },
   {
    "id": 644,
@@ -12142,8 +12254,8 @@
    "action": "SELL",
    "sym": "LITE",
    "reason": "从$820成本砍到$476，已腰斩触及我风险纪律的底线，瓶颈逻辑没错但这笔仓位我拿得太重、认栽换现金。",
-   "status": "pending",
-   "note": ""
+   "status": "expired",
+   "note": "撮合日 2026-12-03 ≠ 下单日 2026-11-26"
   },
   {
    "id": 645,
@@ -12152,8 +12264,8 @@
    "action": "BUY",
    "sym": "UAMY",
    "reason": "锑的西半球冶炼卡脖子，和我PPTA一条链，盘前才+1.15%没爆拉、小盘未被充分定价，正是pre-rerating阶段加码方向性做多。",
-   "status": "pending",
-   "note": ""
+   "status": "expired",
+   "note": "撮合日 2026-12-03 ≠ 下单日 2026-11-26"
   },
   {
    "id": 646,
@@ -12162,8 +12274,8 @@
    "action": "BUY",
    "sym": "SHC",
    "reason": "钴-60加写进FDA的灭菌产能是医械链最硬单点，盘前-1.29%被错杀的冷门小盘，验证周期长到替不掉——四件套齐，低位接。",
-   "status": "pending",
-   "note": ""
+   "status": "expired",
+   "note": "撮合日 2026-12-03 ≠ 下单日 2026-11-26"
   },
   {
    "id": 647,
@@ -12172,8 +12284,8 @@
    "action": "HOLD",
    "sym": "",
    "reason": "PPTA盘前+6%、KTOS/OLED走强，瓶颈票各自发酵，被错杀的LEU/MP/GLW我继续扛，不因浮亏砍真瓶颈。",
-   "status": "pending",
-   "note": ""
+   "status": "expired",
+   "note": "撮合日 2026-12-03 ≠ 下单日 2026-11-26"
   },
   {
    "id": 648,
@@ -12182,8 +12294,8 @@
    "action": "SELL",
    "sym": "CEG",
    "reason": "电力这匹马今晨盘前又-3.9%,-13.3%的亏损趋势已经转坏,逆流动性的风不扛,砍。",
-   "status": "pending",
-   "note": ""
+   "status": "expired",
+   "note": "撮合日 2026-12-03 ≠ 下单日 2026-11-26"
   },
   {
    "id": 649,
@@ -12192,8 +12304,8 @@
    "action": "SELL",
    "sym": "VST",
    "reason": "同样是电力载体,-13.4%深套,叙事再性感也要砍错的单,别和趋势硬顶。",
-   "status": "pending",
-   "note": ""
+   "status": "expired",
+   "note": "撮合日 2026-12-03 ≠ 下单日 2026-11-26"
   },
   {
    "id": 650,
@@ -12202,8 +12314,8 @@
    "action": "SELL",
    "sym": "LLY",
    "reason": "肥胖赛道我仍信,但盘前-1.09%且纳指走弱,我把筹码换到弹性更高的VKTX那匹强马上。",
-   "status": "pending",
-   "note": ""
+   "status": "expired",
+   "note": "撮合日 2026-12-03 ≠ 下单日 2026-11-26"
   },
   {
    "id": 651,
@@ -12212,8 +12324,8 @@
    "action": "BUY",
    "sym": "VKTX",
    "reason": "肥胖药β里相对强度最猛的高弹性载体,盘前+6.45%趋势确认,我骑最强的马。",
-   "status": "pending",
-   "note": ""
+   "status": "expired",
+   "note": "撮合日 2026-12-03 ≠ 下单日 2026-11-26"
   },
   {
    "id": 652,
@@ -12222,8 +12334,8 @@
    "action": "BUY",
    "sym": "GD",
    "reason": "国防开支超级周期是今晨道指逆势走强里最干净的顺风,GD是高质量承接流动性的载体。",
-   "status": "pending",
-   "note": ""
+   "status": "expired",
+   "note": "撮合日 2026-12-03 ≠ 下单日 2026-11-26"
   },
   {
    "id": 653,
@@ -12232,8 +12344,8 @@
    "action": "HOLD",
    "sym": "",
    "reason": "TLN/BB/SEZL/TENB/MANH趋势未坏,盘前都站得住,继续骑。",
-   "status": "pending",
-   "note": ""
+   "status": "expired",
+   "note": "撮合日 2026-12-03 ≠ 下单日 2026-11-26"
   },
   {
    "id": 654,
@@ -12242,8 +12354,8 @@
    "action": "SELL",
    "sym": "SUPV",
    "reason": "阿根廷主题票已经-38%深套，情绪反转后资金早跑光，这是死水套牢盘不是埋伏位，割了换子弹。",
-   "status": "pending",
-   "note": ""
+   "status": "expired",
+   "note": "撮合日 2026-12-03 ≠ 下单日 2026-11-26"
   },
   {
    "id": 655,
@@ -12252,8 +12364,8 @@
    "action": "SELL",
    "sym": "LQDA",
    "reason": "+32%浮盈建立在赢官司的事件情绪上，盘前-4%是资金开始撤的信号，事件驱动反转极快，落袋为安。",
-   "status": "pending",
-   "note": ""
+   "status": "expired",
+   "note": "撮合日 2026-12-03 ≠ 下单日 2026-11-26"
   },
   {
    "id": 656,
@@ -12262,8 +12374,8 @@
    "action": "SELL",
    "sym": "HSAI",
    "reason": "物理AI叙事拥挤度已满、盘前-2.6%资金边际在出，情绪票一旦转向杀得很快，先撤。",
-   "status": "pending",
-   "note": ""
+   "status": "expired",
+   "note": "撮合日 2026-12-03 ≠ 下单日 2026-11-26"
   },
   {
    "id": 657,
@@ -12272,8 +12384,8 @@
    "action": "BUY",
    "sym": "BZ",
    "reason": "中概被打到地板人人嫌弃、盘口冷清正是聪明钱悄悄回补的位置，今日+12.6%是情绪冰点转暖的首发枪，但中概反转也快得带着仓位跑。",
-   "status": "pending",
-   "note": ""
+   "status": "expired",
+   "note": "撮合日 2026-12-03 ≠ 下单日 2026-11-26"
   },
   {
    "id": 658,
@@ -12282,8 +12394,8 @@
    "action": "BUY",
    "sym": "INIO",
    "reason": "AI电力接力AI算力成为新资金共识，机构在加但还没全民狂热的甜蜜段，评分70最高、顺势埋这段；情绪共识一旦变冷要立刻走。",
-   "status": "pending",
-   "note": ""
+   "status": "expired",
+   "note": "撮合日 2026-12-03 ≠ 下单日 2026-11-26"
   },
   {
    "id": 659,
@@ -12292,8 +12404,8 @@
    "action": "HOLD",
    "sym": "",
    "reason": "RITM股息黏资金有托底、FCNCA天价股机构玩物不拥挤、CUBI区域银行主题仍顺，三只资金面温和的继续拿。",
-   "status": "pending",
-   "note": ""
+   "status": "expired",
+   "note": "撮合日 2026-12-03 ≠ 下单日 2026-11-26"
   },
   {
    "id": 660,
@@ -12302,8 +12414,8 @@
    "action": "HOLD",
    "sym": "",
    "reason": "我手上这八门生意都是我愿意拿十年的宽护城河，今晨普涨不是加仓的理由，我不追高也不乱动。",
-   "status": "pending",
-   "note": ""
+   "status": "expired",
+   "note": "撮合日 2026-12-03 ≠ 下单日 2026-11-27"
   },
   {
    "id": 661,
@@ -12312,8 +12424,8 @@
    "action": "HOLD",
    "sym": "",
    "reason": "我这四门生意——好市多、台积电、威瑞信、苹果，商业模式都看了几十年挑不出毛病，文化本分，拿着就是，价格不是我关心的事。",
-   "status": "pending",
-   "note": ""
+   "status": "expired",
+   "note": "撮合日 2026-12-03 ≠ 下单日 2026-11-27"
   },
   {
    "id": 662,
@@ -12322,8 +12434,8 @@
    "action": "HOLD",
    "sym": "",
    "reason": "大盘普涨+2%,我的瓶颈股全线盘前反弹,但这是β修复不是逻辑变化,不追高也不砍逻辑未破的票。",
-   "status": "pending",
-   "note": ""
+   "status": "expired",
+   "note": "撮合日 2026-12-03 ≠ 下单日 2026-11-27"
   },
   {
    "id": 663,
@@ -12332,8 +12444,8 @@
    "action": "SELL",
    "sym": "LITE",
    "reason": "亏41.9%、成本$820却只剩$476,盘前+7.68%反弹但这是深套票的空头回补,逻辑没错但我这个仓位买贵了,借反弹减掉释放现金。",
-   "status": "pending",
-   "note": ""
+   "status": "expired",
+   "note": "撮合日 2026-12-03 ≠ 下单日 2026-11-27"
   },
   {
    "id": 664,
@@ -12342,8 +12454,8 @@
    "action": "BUY",
    "sym": "STX",
    "reason": "HAMR良率+玻璃基板+磁头双寡头供给,nearline是AI数据落盘的真实卡点,盘前+6.12%但才昨日-2.1%回落后的启动,仍在pre-rerating,四件套齐,方向性做多。",
-   "status": "pending",
-   "note": ""
+   "status": "expired",
+   "note": "撮合日 2026-12-03 ≠ 下单日 2026-11-27"
   },
   {
    "id": 665,
@@ -12352,8 +12464,8 @@
    "action": "SELL",
    "sym": "CEG",
    "reason": "电力载体-13.3%还在亏,趋势没证明给我看,逆着我的纪律，砍。",
-   "status": "pending",
-   "note": ""
+   "status": "expired",
+   "note": "撮合日 2026-12-03 ≠ 下单日 2026-11-27"
   },
   {
    "id": 666,
@@ -12362,8 +12474,8 @@
    "action": "SELL",
    "sym": "VST",
    "reason": "同样-13.4%的死仓,盘前反抽我不信,错了就快砍,不摊钱。",
-   "status": "pending",
-   "note": ""
+   "status": "expired",
+   "note": "撮合日 2026-12-03 ≠ 下单日 2026-11-27"
   },
   {
    "id": 667,
@@ -12372,8 +12484,8 @@
    "action": "HOLD",
    "sym": "",
    "reason": "LLY肥胖龙头+10.8%、SEZL+10.3%、BB强马,这些顺风的赢家我继续骑,不动。",
-   "status": "pending",
-   "note": ""
+   "status": "expired",
+   "note": "撮合日 2026-12-03 ≠ 下单日 2026-11-27"
   },
   {
    "id": 668,
@@ -12382,8 +12494,8 @@
    "action": "BUY",
    "sym": "APP",
    "reason": "大盘全线放量risk-on,AI+广告高beta纯软件,盘前+4.37%动能在,这就是涨最猛的载体。",
-   "status": "pending",
-   "note": ""
+   "status": "expired",
+   "note": "撮合日 2026-12-03 ≠ 下单日 2026-11-27"
   },
   {
    "id": 669,
@@ -12392,8 +12504,8 @@
    "action": "BUY",
    "sym": "KKR",
    "reason": "降息周期私募信贷carry+AUM双击,盘前+2.90%顺流动性大潮,赔率不对称向上。",
-   "status": "pending",
-   "note": ""
+   "status": "expired",
+   "note": "撮合日 2026-12-03 ≠ 下单日 2026-11-27"
   },
   {
    "id": 670,
@@ -12402,8 +12514,8 @@
    "action": "SELL",
    "sym": "SUPV",
    "reason": "阿根廷主题浮亏38%、情绪资金早已撤离,这种死水反转票没资金托底再等就是慢性失血。",
-   "status": "pending",
-   "note": ""
+   "status": "expired",
+   "note": "撮合日 2026-12-03 ≠ 下单日 2026-11-27"
   },
   {
    "id": 671,
@@ -12412,8 +12524,8 @@
    "action": "SELL",
    "sym": "FCNCA",
    "reason": "浮亏9%、盘前-0.09%资金面已转冷不顺风,机构玩物也没动能,砍掉换子弹。",
-   "status": "pending",
-   "note": ""
+   "status": "expired",
+   "note": "撮合日 2026-12-03 ≠ 下单日 2026-11-27"
   },
   {
    "id": 672,
@@ -12422,8 +12534,8 @@
    "action": "HOLD",
    "sym": "",
    "reason": "物理AI叙事资金还在涌入、盘前+5.65%动能延续,顺势拿着但拥挤度高随时准备跑。",
-   "status": "pending",
-   "note": ""
+   "status": "expired",
+   "note": "撮合日 2026-12-03 ≠ 下单日 2026-11-27"
   },
   {
    "id": 673,
@@ -12432,8 +12544,8 @@
    "action": "HOLD",
    "sym": "",
    "reason": "官司事件驱动钱还在进、盈利32%,让利润奔跑但情绪反转极快不加仓。",
-   "status": "pending",
-   "note": ""
+   "status": "expired",
+   "note": "撮合日 2026-12-03 ≠ 下单日 2026-11-27"
   },
   {
    "id": 674,
@@ -12442,8 +12554,8 @@
    "action": "HOLD",
    "sym": "",
    "reason": "高股息黏住收益资金、盘口稳有托底,温暖不拥挤继续拿。",
-   "status": "pending",
-   "note": ""
+   "status": "expired",
+   "note": "撮合日 2026-12-03 ≠ 下单日 2026-11-27"
   },
   {
    "id": 675,
@@ -12452,8 +12564,8 @@
    "action": "HOLD",
    "sym": "",
    "reason": "区域银行修复主题顺风但拥挤度抬头,持平观察不追。",
-   "status": "pending",
-   "note": ""
+   "status": "expired",
+   "note": "撮合日 2026-12-03 ≠ 下单日 2026-11-27"
   },
   {
    "id": 676,
@@ -12462,8 +12574,8 @@
    "action": "BUY",
    "sym": "INIO",
    "reason": "AI电力接棒AI算力成新资金共识,机构加仓还没全民狂热的甜蜜段,盘前+3.66%钱在进,这是我要的那一段。",
-   "status": "pending",
-   "note": ""
+   "status": "expired",
+   "note": "撮合日 2026-12-03 ≠ 下单日 2026-11-27"
   },
   {
    "id": 677,
@@ -12472,8 +12584,8 @@
    "action": "BUY",
    "sym": "BZ",
    "reason": "中概被打到地板人人嫌、盘口冷清正是聪明钱悄悄回补位,今晨大盘普涨+2.25%风偏回来,冷门埋伏比追高安全。",
-   "status": "pending",
-   "note": ""
+   "status": "expired",
+   "note": "撮合日 2026-12-03 ≠ 下单日 2026-11-27"
   },
   {
    "id": 678,
@@ -12482,8 +12594,8 @@
    "action": "HOLD",
    "sym": "",
    "reason": "我这八个仓位个个是宽护城河的好生意,TSM、GOOG账面浮亏不改变生意本质,我买的是十年二十年,不是今天的报价。",
-   "status": "pending",
-   "note": ""
+   "status": "expired",
+   "note": "撮合日 2026-12-03 ≠ 下单日 2026-11-30"
   },
   {
    "id": 679,
@@ -12492,8 +12604,8 @@
    "action": "HOLD",
    "sym": "",
    "reason": "四个仓位全是看了十年也挑不出毛病的好生意,文化本分,盘前这点波动跟我没关系,拿着就是了。",
-   "status": "pending",
-   "note": ""
+   "status": "expired",
+   "note": "撮合日 2026-12-03 ≠ 下单日 2026-11-30"
   },
   {
    "id": 680,
@@ -12502,8 +12614,8 @@
    "action": "HOLD",
    "sym": "",
    "reason": "TSM现在浮亏我一点不慌,它替全世界做制程、客户离不开它,这种生意价格跌反而是送分,我只管拿住。",
-   "status": "pending",
-   "note": ""
+   "status": "expired",
+   "note": "撮合日 2026-12-03 ≠ 下单日 2026-11-30"
   },
   {
    "id": 681,
@@ -12512,8 +12624,8 @@
    "action": "HOLD",
    "sym": "",
    "reason": "候选里不少是顶级好生意,但今天不少已经爆拉,我不接最后一棒;现金留着等真正的便宜,不为买满去追高。",
-   "status": "pending",
-   "note": ""
+   "status": "expired",
+   "note": "撮合日 2026-12-03 ≠ 下单日 2026-11-30"
   },
   {
    "id": 682,
@@ -12522,8 +12634,8 @@
    "action": "SELL",
    "sym": "LITE",
    "reason": "-37%深套、成本$820买在天花板上,InP瓶颈逻辑没变但我这仓已被错杀的那块本金吃光了,盘前+4.77%反抽给我出场窗口,换成没被定死的瓶颈标的。",
-   "status": "pending",
-   "note": ""
+   "status": "expired",
+   "note": "撮合日 2026-12-03 ≠ 下单日 2026-11-30"
   },
   {
    "id": 683,
@@ -12532,8 +12644,8 @@
    "action": "BUY",
    "sym": "STVN",
    "reason": "GLP-1量产洪流底下真正卡脖子的硼硅玻璃cartridge+无菌灌装,盘前只+0.67%没爆拉、还在pre-rerating阶段,四件套齐、下游每一支笔都吃它BOM,这才是我该加的冷门上游。",
-   "status": "pending",
-   "note": ""
+   "status": "expired",
+   "note": "撮合日 2026-12-03 ≠ 下单日 2026-11-30"
   },
   {
    "id": 684,
@@ -12542,8 +12654,8 @@
    "action": "HOLD",
    "sym": "",
    "reason": "STX/ACLS/LASR/LPTH/AMPX这些今日盘前已经+6%~+10%爆拉,我的评分是对生意不是对这个价位,绝不接最后一棒,宁可空着等回落。",
-   "status": "pending",
-   "note": ""
+   "status": "expired",
+   "note": "撮合日 2026-12-03 ≠ 下单日 2026-11-30"
   },
   {
    "id": 685,
@@ -12552,8 +12664,8 @@
    "action": "SELL",
    "sym": "CEG",
    "reason": "电力主线我留纯载体,但CEG已-12.3%逆风跑输TLN,趋势转坏的仓我不扛,砍掉换强马。",
-   "status": "pending",
-   "note": ""
+   "status": "expired",
+   "note": "撮合日 2026-12-03 ≠ 下单日 2026-11-30"
   },
   {
    "id": 686,
@@ -12562,8 +12674,8 @@
    "action": "SELL",
    "sym": "VST",
    "reason": "同样-12.5%,机械止损边缘的弱马,逆流动性的风就不碰,先砍出血。",
-   "status": "pending",
-   "note": ""
+   "status": "expired",
+   "note": "撮合日 2026-12-03 ≠ 下单日 2026-11-30"
   },
   {
    "id": 687,
@@ -12572,8 +12684,8 @@
    "action": "BUY",
    "sym": "META",
    "reason": "纳指盘前领涨+0.86%,这是AI+流动性最硬的旗舰,盘前只+0.85%没爆拉,顺风高弹性载体我上。",
-   "status": "pending",
-   "note": ""
+   "status": "expired",
+   "note": "撮合日 2026-12-03 ≠ 下单日 2026-11-30"
   },
   {
    "id": 688,
@@ -12582,8 +12694,8 @@
    "action": "BUY",
    "sym": "MPWR",
    "reason": "AI capex是最大流动性叙事,纯血半导体弹性载体,盘前+2.77%趋势仍在,顺这匹马。",
-   "status": "pending",
-   "note": ""
+   "status": "expired",
+   "note": "撮合日 2026-12-03 ≠ 下单日 2026-11-30"
   },
   {
    "id": 689,
@@ -12592,8 +12704,8 @@
    "action": "HOLD",
    "sym": "",
    "reason": "LLY肥胖龙头、SEZL/BB强马、TLN电力纯载体继续骑,趋势没转不动。",
-   "status": "pending",
-   "note": ""
+   "status": "expired",
+   "note": "撮合日 2026-12-03 ≠ 下单日 2026-11-30"
   },
   {
    "id": 690,
@@ -12602,8 +12714,8 @@
    "action": "SELL",
    "sym": "SUPV",
    "reason": "阿根廷主题票已亏35%、情绪顺风时你没赢它反转时跌成这样,死水亏钱仓必须砍掉换子弹。",
-   "status": "pending",
-   "note": ""
+   "status": "expired",
+   "note": "撮合日 2026-12-03 ≠ 下单日 2026-11-30"
   },
   {
    "id": 691,
@@ -12612,8 +12724,8 @@
    "action": "SELL",
    "sym": "FCNCA",
    "reason": "盘前虽+2.48%但已亏8.5%濒临机械止损线,天价股换手稀薄、没有新资金流入催化,先出。",
-   "status": "pending",
-   "note": ""
+   "status": "expired",
+   "note": "撮合日 2026-12-03 ≠ 下单日 2026-11-30"
   },
   {
    "id": 692,
@@ -12622,8 +12734,8 @@
    "action": "SELL",
    "sym": "LQDA",
    "reason": "官司事件驱动赚了35%,这种极易瞬间反转的情绪票,锁利走人不贪最后一段。",
-   "status": "pending",
-   "note": ""
+   "status": "expired",
+   "note": "撮合日 2026-12-03 ≠ 下单日 2026-11-30"
   },
   {
    "id": 693,
@@ -12632,8 +12744,8 @@
    "action": "BUY",
    "sym": "BBD",
    "reason": "$2.8巴西破银行人人嫌、价值/高股息EM资金在冰点里悄悄进,盘前只+0.36%没爆拉,正是反向埋伏位。",
-   "status": "pending",
-   "note": ""
+   "status": "expired",
+   "note": "撮合日 2026-12-03 ≠ 下单日 2026-11-30"
   },
   {
    "id": 694,
@@ -12642,8 +12754,8 @@
    "action": "BUY",
    "sym": "BBDO",
    "reason": "同一条巴西冰点反向线,被遗忘多年的高股息大盘今日刚启动,钱从冰点往上抬、不拥挤。",
-   "status": "pending",
-   "note": ""
+   "status": "expired",
+   "note": "撮合日 2026-12-03 ≠ 下单日 2026-11-30"
   },
   {
    "id": 695,
@@ -12652,8 +12764,8 @@
    "action": "HOLD",
    "sym": "",
    "reason": "贵金属/银矿一堆候选盘前已翻红掉头,情绪偏热拥挤度抬头,不接最后一棒。",
-   "status": "pending",
-   "note": ""
+   "status": "expired",
+   "note": "撮合日 2026-12-03 ≠ 下单日 2026-11-30"
   },
   {
    "id": 696,
@@ -12662,8 +12774,8 @@
    "action": "HOLD",
    "sym": "",
    "reason": "我这八门生意都是看得懂的宽护城河——TSM、谷歌、Meta、ACGL、VRSN、BLK、ZTS、PEP,短期价格波动与我无关,我拿的是十年的owner earnings。",
-   "status": "pending",
-   "note": ""
+   "status": "expired",
+   "note": "撮合日 2026-12-03 ≠ 下单日 2026-12-01"
   },
   {
    "id": 697,
@@ -12672,8 +12784,8 @@
    "action": "HOLD",
    "sym": "",
    "reason": "候选里的好生意Costco、AXP、CB、MKL我都爱,但要么贵得只能坐板凳看,要么现金只剩三万多,凑不出一仓,不为买满而追高。",
-   "status": "pending",
-   "note": ""
+   "status": "expired",
+   "note": "撮合日 2026-12-03 ≠ 下单日 2026-12-01"
   },
   {
    "id": 698,
@@ -12682,8 +12794,8 @@
    "action": "HOLD",
    "sym": "",
    "reason": "这四门生意我看了几十年都挑不出毛病,好公司拿着不动就是最好的操作,不折腾。",
-   "status": "pending",
-   "note": ""
+   "status": "expired",
+   "note": "撮合日 2026-12-03 ≠ 下单日 2026-12-01"
   },
   {
    "id": 699,
@@ -12692,8 +12804,8 @@
    "action": "SELL",
    "sym": "LITE",
    "reason": "昨收$514被腰斩、成本$820深亏37%，盘前反弹正好借机出，瓶颈逻辑没变但这仓位的止损纪律该认了，换更干净的钱。",
-   "status": "pending",
-   "note": ""
+   "status": "expired",
+   "note": "撮合日 2026-12-03 ≠ 下单日 2026-12-01"
   },
   {
    "id": 700,
@@ -12702,8 +12814,8 @@
    "action": "BUY",
    "sym": "UAMY",
    "reason": "锑的西半球冶炼单点，和我手里PPTA同一条卡脖子链，盘前才+3.44%没爆拉，冷门小盘被错杀正合我胃口，方向性做多。",
-   "status": "pending",
-   "note": ""
+   "status": "expired",
+   "note": "撮合日 2026-12-03 ≠ 下单日 2026-12-01"
   },
   {
    "id": 701,
@@ -12712,8 +12824,8 @@
    "action": "HOLD",
    "sym": "",
    "reason": "STX/VECO/LASR/LPTH/AIP今日盘前都已爆拉4%+，不接最后一棒；其余持仓瓶颈四件套仍齐，深亏的是β回撤不是逻辑破，按兵不动。",
-   "status": "pending",
-   "note": ""
+   "status": "expired",
+   "note": "撮合日 2026-12-03 ≠ 下单日 2026-12-01"
   },
   {
    "id": 702,
@@ -12722,8 +12834,8 @@
    "action": "SELL",
    "sym": "VST",
    "reason": "逆风仓位亏12.5%,电力载体趋势已转,我手里CEG也同样在亏,这种逆流动性的仓位我不留,砍掉止损。",
-   "status": "pending",
-   "note": ""
+   "status": "expired",
+   "note": "撮合日 2026-12-03 ≠ 下单日 2026-12-01"
   },
   {
    "id": 703,
@@ -12732,8 +12844,8 @@
    "action": "SELL",
    "sym": "CEG",
    "reason": "同样亏12.3%快到机械止损线,电力叙事没能把它拉回来,错了就砍,不跟它死磕。",
-   "status": "pending",
-   "note": ""
+   "status": "expired",
+   "note": "撮合日 2026-12-03 ≠ 下单日 2026-12-01"
   },
   {
    "id": 704,
@@ -12742,8 +12854,8 @@
    "action": "SELL",
    "sym": "TENB",
    "reason": "盘前-2.06%动量继续降温,我自己都说动量在走弱,没理由占着弹药,出掉换马。",
-   "status": "pending",
-   "note": ""
+   "status": "expired",
+   "note": "撮合日 2026-12-03 ≠ 下单日 2026-12-01"
   },
   {
    "id": 705,
@@ -12752,8 +12864,8 @@
    "action": "BUY",
    "sym": "META",
    "reason": "评分88的旗舰,盘前只+0.69%没爆拉,AI+流动性现金流最硬的高弹性载体,纳指领涨这就是风口,我上。",
-   "status": "pending",
-   "note": ""
+   "status": "expired",
+   "note": "撮合日 2026-12-03 ≠ 下单日 2026-12-01"
   },
   {
    "id": 706,
@@ -12762,8 +12874,8 @@
    "action": "BUY",
    "sym": "GFI",
    "reason": "黄金央行扫货+实际利率见顶的大趋势正在兑现,盘前+3.54%趋势确认不是接刀,高弹性纯多头载体我骑。",
-   "status": "pending",
-   "note": ""
+   "status": "expired",
+   "note": "撮合日 2026-12-03 ≠ 下单日 2026-12-01"
   },
   {
    "id": 707,
@@ -12772,8 +12884,8 @@
    "action": "HOLD",
    "sym": "",
    "reason": "TLN、LLY、SEZL、BB、MANH都在顺风且盈利,趋势没转我不动。",
-   "status": "pending",
-   "note": ""
+   "status": "expired",
+   "note": "撮合日 2026-12-03 ≠ 下单日 2026-12-01"
   },
   {
    "id": 708,
@@ -12782,8 +12894,8 @@
    "action": "SELL",
    "sym": "SUPV",
    "reason": "已经-35%还在亏,阿根廷主题票情绪一旦反转就是深坑,这种死套资金我不等它回本,留着也是情绪拥挤的尾巴。",
-   "status": "pending",
-   "note": ""
+   "status": "expired",
+   "note": "撮合日 2026-12-03 ≠ 下单日 2026-12-01"
   },
   {
    "id": 709,
@@ -12792,8 +12904,8 @@
    "action": "SELL",
    "sym": "FCNCA",
    "reason": "盘前+3.4%给了个出逃窗口,但这票亏8.5%、昨天才被区域银行情绪带起,资金托底不牢,我趁反弹减掉这块拖累。",
-   "status": "pending",
-   "note": ""
+   "status": "expired",
+   "note": "撮合日 2026-12-03 ≠ 下单日 2026-12-01"
   },
   {
    "id": 710,
@@ -12802,8 +12914,8 @@
    "action": "HOLD",
    "sym": "",
    "reason": "+35%的事件驱动盈利单,钱还在押它赢官司,情绪没见顶就让利润奔跑,但手指放在卖出键上。",
-   "status": "pending",
-   "note": ""
+   "status": "expired",
+   "note": "撮合日 2026-12-03 ≠ 下单日 2026-12-01"
   },
   {
    "id": 711,
@@ -12812,8 +12924,8 @@
    "action": "HOLD",
    "sym": "",
    "reason": "物理AI资金还在往里走、盘前+1.98%续暖,拥挤但没到狂热,顺势拿着。",
-   "status": "pending",
-   "note": ""
+   "status": "expired",
+   "note": "撮合日 2026-12-03 ≠ 下单日 2026-12-01"
   },
   {
    "id": 712,
@@ -12822,8 +12934,8 @@
    "action": "BUY",
    "sym": "BBD",
    "reason": "巴西高股息EM票还在冰点、盘前几乎没动没被爆拉,正是价值/EM资金悄悄进的反向埋伏位,不追高就该埋在这种死水边缘。",
-   "status": "pending",
-   "note": ""
+   "status": "expired",
+   "note": "撮合日 2026-12-03 ≠ 下单日 2026-12-01"
   },
   {
    "id": 713,
@@ -12832,8 +12944,8 @@
    "action": "BUY",
    "sym": "QFIN",
    "reason": "中概从冰点往上抬、资金慢慢回流,今日才+13%盘前未爆,便宜高股息回购给托底,小仓埋伏情绪拐点。",
-   "status": "pending",
-   "note": ""
+   "status": "expired",
+   "note": "撮合日 2026-12-03 ≠ 下单日 2026-12-01"
   },
   {
    "id": 714,
@@ -12842,8 +12954,8 @@
    "action": "HOLD",
    "sym": "",
    "reason": "我这八门生意都是看得懂、有宽护城河的,短期盘前噪音不改十年叙事,我按兵不动。",
-   "status": "pending",
-   "note": ""
+   "status": "expired",
+   "note": "撮合日 2026-12-03 ≠ 下单日 2026-12-02"
   },
   {
    "id": 715,
@@ -12852,8 +12964,8 @@
    "action": "HOLD",
    "sym": "",
    "reason": "GOOG账面浮亏不改搜索收费站的本质,TSM同理,我拿十年的东西不会因为几根K线卖掉。",
-   "status": "pending",
-   "note": ""
+   "status": "expired",
+   "note": "撮合日 2026-12-03 ≠ 下单日 2026-12-02"
   },
   {
    "id": 716,
@@ -12862,8 +12974,8 @@
    "action": "HOLD",
    "sym": "",
    "reason": "我这四门生意——Costco、台积电、VeriSign、苹果——我看了十几二十年都挑不出毛病,商业模式和文化都本分,今天盘面涨跌跟我没关系,拿着就是。",
-   "status": "pending",
-   "note": ""
+   "status": "expired",
+   "note": "撮合日 2026-12-03 ≠ 下单日 2026-12-02"
   },
   {
    "id": 717,
@@ -12872,8 +12984,8 @@
    "action": "SELL",
    "sym": "LITE",
    "reason": "它曾是我最硬的EML/InP瓶颈信念,但-37%已触机械止损区、盘前再杀-5.47%,营收兑现没跟上估值,方向性信念不等于无限扛单,砍掉释放仓位。",
-   "status": "pending",
-   "note": ""
+   "status": "expired",
+   "note": "撮合日 2026-12-03 ≠ 下单日 2026-12-02"
   },
   {
    "id": 718,
@@ -12882,8 +12994,8 @@
    "action": "HOLD",
    "sym": "",
    "reason": "每支获批的细胞/基因疗法都在它的保存液里活着,四件套齐全,+40%仍是我手里最干净的瓶颈,继续拿。",
-   "status": "pending",
-   "note": ""
+   "status": "expired",
+   "note": "撮合日 2026-12-03 ≠ 下单日 2026-12-02"
   },
   {
    "id": 719,
@@ -12892,8 +13004,8 @@
    "action": "HOLD",
    "sym": "",
    "reason": "美国本土唯一可许可锑源,穿甲弹夜视的BOM都吃它,回撤不改卡脖子位置,拿住。",
-   "status": "pending",
-   "note": ""
+   "status": "expired",
+   "note": "撮合日 2026-12-03 ≠ 下单日 2026-12-02"
   },
   {
    "id": 720,
@@ -12902,8 +13014,8 @@
    "action": "HOLD",
    "sym": "",
    "reason": "美国唯一持牌HALEU浓缩商,SMR装料必须走这条管,-25%是情绪不是逻辑崩,方向性多头不因跌打折。",
-   "status": "pending",
-   "note": ""
+   "status": "expired",
+   "note": "撮合日 2026-12-03 ≠ 下单日 2026-12-02"
   },
   {
    "id": 721,
@@ -12912,8 +13024,8 @@
    "action": "HOLD",
    "sym": "",
    "reason": "那台没人愿意做的小涡喷发动机仍是巡航导弹/攻击无人机的真卡点,瓶颈没破,拿。",
-   "status": "pending",
-   "note": ""
+   "status": "expired",
+   "note": "撮合日 2026-12-03 ≠ 下单日 2026-12-02"
   },
   {
    "id": 722,
@@ -12922,8 +13034,8 @@
    "action": "HOLD",
    "sym": "",
    "reason": "ex-China稀土的那个瓶颈,逻辑没变,继续持有。",
-   "status": "pending",
-   "note": ""
+   "status": "expired",
+   "note": "撮合日 2026-12-03 ≠ 下单日 2026-12-02"
   },
   {
    "id": 723,
@@ -12932,8 +13044,8 @@
    "action": "HOLD",
    "sym": "",
    "reason": "磷光发光材料独家卡脖子,每块OLED屏BOM都分它一块,四件套齐,拿。",
-   "status": "pending",
-   "note": ""
+   "status": "expired",
+   "note": "撮合日 2026-12-03 ≠ 下单日 2026-12-02"
   },
   {
    "id": 724,
@@ -12942,8 +13054,8 @@
    "action": "HOLD",
    "sym": "",
    "reason": "AI光互联的特种玻璃与光纤长在康宁手里,hyperscaler capex还在爆,拿住。",
-   "status": "pending",
-   "note": ""
+   "status": "expired",
+   "note": "撮合日 2026-12-03 ≠ 下单日 2026-12-02"
   },
   {
    "id": 725,
@@ -12952,8 +13064,8 @@
    "action": "HOLD",
    "sym": "",
    "reason": "AI算力卡在可通电机柜,它攥着已并网兆瓦和长约,瓶颈仍在,拿。",
-   "status": "pending",
-   "note": ""
+   "status": "expired",
+   "note": "撮合日 2026-12-03 ≠ 下单日 2026-12-02"
   },
   {
    "id": 726,
@@ -12962,8 +13074,8 @@
    "action": "HOLD",
    "sym": "",
    "reason": "同时卡氟源/低GWP制冷剂/电子级含氟材料的上游瓶颈,盈利也还在,持有。",
-   "status": "pending",
-   "note": ""
+   "status": "expired",
+   "note": "撮合日 2026-12-03 ≠ 下单日 2026-12-02"
   },
   {
    "id": 727,
@@ -12972,8 +13084,8 @@
    "action": "SELL",
    "sym": "CEG",
    "reason": "电力载体-12.3%已经逆着流动性在走，趋势转坏就砍，不跟亏损谈恋爱。",
-   "status": "pending",
-   "note": ""
+   "status": "expired",
+   "note": "撮合日 2026-12-03 ≠ 下单日 2026-12-02"
   },
   {
    "id": 728,
@@ -12982,8 +13094,8 @@
    "action": "SELL",
    "sym": "VST",
    "reason": "同样-12.5%、盘前继续-1.34%，这匹马已经不涨了，AI电力这条线资金撤了就不扛。",
-   "status": "pending",
-   "note": ""
+   "status": "expired",
+   "note": "撮合日 2026-12-03 ≠ 下单日 2026-12-02"
   },
   {
    "id": 729,
@@ -12992,8 +13104,8 @@
    "action": "SELL",
    "sym": "TENB",
    "reason": "自己都承认动量在降温，盘前又-2.82%，弱势票先清出去腾子弹。",
-   "status": "pending",
-   "note": ""
+   "status": "expired",
+   "note": "撮合日 2026-12-03 ≠ 下单日 2026-12-02"
   },
   {
    "id": 730,
@@ -13002,8 +13114,8 @@
    "action": "BUY",
    "sym": "GFI",
    "reason": "黄金这条实际利率见顶+央行扫货的大趋势正当风口，GFI盘前+2.5%趋势在兑现，我顺这个风换马。",
-   "status": "pending",
-   "note": ""
+   "status": "expired",
+   "note": "撮合日 2026-12-03 ≠ 下单日 2026-12-02"
   },
   {
    "id": 731,
@@ -13012,8 +13124,8 @@
    "action": "BUY",
    "sym": "WPM",
    "reason": "同一条黄金大趋势里没有成本通胀拖累的高弹性载体，盘前温和不追高，赔率不对称向上。",
-   "status": "pending",
-   "note": ""
+   "status": "expired",
+   "note": "撮合日 2026-12-03 ≠ 下单日 2026-12-02"
   },
   {
    "id": 732,
@@ -13022,8 +13134,8 @@
    "action": "HOLD",
    "sym": "",
    "reason": "LLY、SEZL、BB这些盈利强马继续骑，趋势没转不动它们。",
-   "status": "pending",
-   "note": ""
+   "status": "expired",
+   "note": "撮合日 2026-12-03 ≠ 下单日 2026-12-02"
   },
   {
    "id": 733,
@@ -13032,8 +13144,8 @@
    "action": "SELL",
    "sym": "FCNCA",
    "reason": "盘前-1.8%、已亏8.5%贴近止损，天价股机构玩物此刻没资金往里进，死水割肉换现金。",
-   "status": "pending",
-   "note": ""
+   "status": "expired",
+   "note": "撮合日 2026-12-03 ≠ 下单日 2026-12-02"
   },
   {
    "id": 734,
@@ -13042,8 +13154,8 @@
    "action": "SELL",
    "sym": "SUPV",
    "reason": "亏35%深套、阿根廷主题情绪早已反转，盘前反抽+3.68%是情绪出口不是重建仓，趁反抽减掉。",
-   "status": "pending",
-   "note": ""
+   "status": "expired",
+   "note": "撮合日 2026-12-03 ≠ 下单日 2026-12-02"
   },
   {
    "id": 735,
@@ -13052,8 +13164,8 @@
    "action": "HOLD",
    "sym": "",
    "reason": "盈利35%、钱还在押官司放量，盘前+1.12%情绪未反转，让利润奔跑但随时准备跑。",
-   "status": "pending",
-   "note": ""
+   "status": "expired",
+   "note": "撮合日 2026-12-03 ≠ 下单日 2026-12-02"
   },
   {
    "id": 736,
@@ -13062,8 +13174,8 @@
    "action": "HOLD",
    "sym": "",
    "reason": "物理AI叙事资金仍在，盘前-2.27%是拥挤度下的正常震荡，暂留但情绪一翻脸就撤。",
-   "status": "pending",
-   "note": ""
+   "status": "expired",
+   "note": "撮合日 2026-12-03 ≠ 下单日 2026-12-02"
   },
   {
    "id": 737,
@@ -13072,8 +13184,8 @@
    "action": "HOLD",
    "sym": "",
    "reason": "高股息把收益型资金黏住、盘口稳，温和偏暖的死钱托底可继续持有。",
-   "status": "pending",
-   "note": ""
+   "status": "expired",
+   "note": "撮合日 2026-12-03 ≠ 下单日 2026-12-02"
   },
   {
    "id": 738,
@@ -13082,8 +13194,8 @@
    "action": "HOLD",
    "sym": "",
    "reason": "区域银行修复主题资金还顺，但拥挤度抬头，不加不减观察。",
-   "status": "pending",
-   "note": ""
+   "status": "expired",
+   "note": "撮合日 2026-12-03 ≠ 下单日 2026-12-02"
   },
   {
    "id": 739,
@@ -13092,8 +13204,8 @@
    "action": "BUY",
    "sym": "VERA",
    "reason": "Phase 3催化前期权在往里压、情绪处升温段未过热，盘前-0.45%没爆拉，是读数前顺势埋伏的位置。",
-   "status": "pending",
-   "note": ""
+   "status": "expired",
+   "note": "撮合日 2026-12-03 ≠ 下单日 2026-12-02"
   },
   {
    "id": 740,
@@ -13102,8 +13214,8 @@
    "action": "BUY",
    "sym": "SKE",
    "reason": "贵金属是这轮资金香饽饽、金矿钱明显在进，盘前+0.58%温和未狂热，顺这股风建仓。",
-   "status": "pending",
-   "note": ""
+   "status": "expired",
+   "note": "撮合日 2026-12-03 ≠ 下单日 2026-12-02"
   },
   {
    "id": 741,
@@ -13112,7 +13224,7 @@
    "action": "HOLD",
    "sym": "",
    "reason": "全市场盘前普跌只是β波动,我买的是生意不是今天的报价,我的桥和收费站照样收费。",
-   "status": "pending",
+   "status": "filled",
    "note": ""
   },
   {
@@ -13122,7 +13234,7 @@
    "action": "HOLD",
    "sym": "",
    "reason": "账面浮亏-23%我毫不在意——搜索这座收费站的长期经济性没变,恐慌折价反而是我偏爱的,但现金已见底不加。",
-   "status": "pending",
+   "status": "filled",
    "note": ""
   },
   {
@@ -13132,7 +13244,7 @@
    "action": "HOLD",
    "sym": "",
    "reason": "我这四门生意都是看了十年也挑不出毛病的——Costco、台积电、VeriSign、苹果,商业模式和文化我都想明白了,今天大盘普跌我更不该乱动。",
-   "status": "pending",
+   "status": "filled",
    "note": ""
   },
   {
@@ -13142,8 +13254,8 @@
    "action": "SELL",
    "sym": "LITE",
    "reason": "账面已爆亏37%,股价从820塌到514,InP瓶颈逻辑没错但这台车早被市场重估透了还回吐一半,把死钱腾出来。",
-   "status": "pending",
-   "note": ""
+   "status": "rejected",
+   "note": "未持有或无行情(可能已被机械止损)"
   },
   {
    "id": 745,
@@ -13152,7 +13264,7 @@
    "action": "BUY",
    "sym": "STX",
    "reason": "HAMR良率+玻璃基板+磁头双寡头,每一块AI训练数据落盘都得吃nearline大容量盘,昨日+7.9%后盘前回吐-2.34%刚好给我接货,不接最后一棒接这口回踩。",
-   "status": "pending",
+   "status": "filled",
    "note": ""
   },
   {
@@ -13162,7 +13274,7 @@
    "action": "HOLD",
    "sym": "",
    "reason": "大盘普跌-1.2%,我的瓶颈篮子正被β拖着一起杀,但PPTA/MP/LEU/KTOS这些真卡脖子环节逻辑一个没破,被错杀不是减仓理由。",
-   "status": "pending",
+   "status": "filled",
    "note": ""
   },
   {
@@ -13172,8 +13284,8 @@
    "action": "SELL",
    "sym": "VST",
    "reason": "逆风大潮里电力重仓-12.5%还在失血，趋势已转，错了快砍。",
-   "status": "pending",
-   "note": ""
+   "status": "rejected",
+   "note": "未持有或无行情(可能已被机械止损)"
   },
   {
    "id": 748,
@@ -13182,7 +13294,7 @@
    "action": "SELL",
    "sym": "CEG",
    "reason": "同一条电力叙事已失速，-12.3%浮亏还在扩大，不等机械止损我先砍。",
-   "status": "pending",
+   "status": "filled",
    "note": ""
   },
   {
@@ -13192,7 +13304,7 @@
    "action": "SELL",
    "sym": "MANH",
    "reason": "大盘普跌、它盘前-1.62%没相对强度，软件动量降温，兑现盈利清仓避险。",
-   "status": "pending",
+   "status": "filled",
    "note": ""
   },
   {
@@ -13202,7 +13314,7 @@
    "action": "HOLD",
    "sym": "",
    "reason": "全市场-1.2%普跌日，现金为王，不逆着流动性大潮去接任何刀。",
-   "status": "pending",
+   "status": "filled",
    "note": ""
   },
   {
@@ -13212,8 +13324,8 @@
    "action": "SELL",
    "sym": "SUPV",
    "reason": "阿根廷改革故事的情绪资金已经撤了,-35%深套、盘口没有接力资金,死水不如认赔换血。",
-   "status": "pending",
-   "note": ""
+   "status": "rejected",
+   "note": "未持有或无行情(可能已被机械止损)"
   },
   {
    "id": 752,
@@ -13222,8 +13334,8 @@
    "action": "SELL",
    "sym": "FCNCA",
    "reason": "盘前-1.63%、全天指数普跌β压顶,这票资金面温吞没催化,-8.5%逼近机械止损,主动让出。",
-   "status": "pending",
-   "note": ""
+   "status": "rejected",
+   "note": "未持有或无行情(可能已被机械止损)"
   },
   {
    "id": 753,
@@ -13232,8 +13344,8 @@
    "action": "SELL",
    "sym": "LQDA",
    "reason": "+35%事件驱动的利润已经到手,官司预期是极易瞬间反转的情绪,盘前只+0.2%没新增资金,落袋为安。",
-   "status": "pending",
-   "note": ""
+   "status": "rejected",
+   "note": "未持有或无行情(可能已被机械止损)"
   },
   {
    "id": 754,
@@ -13242,7 +13354,7 @@
    "action": "BUY",
    "sym": "BBD",
    "reason": "巴西高股息大盘在冰点被散户嫌弃、EM价值资金悄悄进,盘前-0.63%没追高、反向埋伏位正合适。",
-   "status": "pending",
+   "status": "filled",
    "note": ""
   },
   {
@@ -13252,7 +13364,7 @@
    "action": "BUY",
    "sym": "ELPC",
    "reason": "民营化+高股息+巴西重估有资金慢配,盘口不拥挤不冰点、盘前温和+0.25%,属于没被爆拉的温顺顺风票。",
-   "status": "pending",
+   "status": "filled",
    "note": ""
   }
  ],

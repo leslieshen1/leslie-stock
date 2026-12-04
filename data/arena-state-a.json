@@ -13990,8 +13990,138 @@
    "reason": "复合集流体+半导体设备主线有基金重仓背书，+10.7%非一字板，顺势接力聪明钱不接散户最后一棒。",
    "status": "filled",
    "note": ""
+  },
+  {
+   "id": 524,
+   "fill_date": "2026-12-04",
+   "master": "buffett",
+   "action": "HOLD",
+   "sym": "",
+   "reason": "手里都是我看得懂的宽护城河生意，没有一门需要在今晨去动它。",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "id": 525,
+   "fill_date": "2026-12-04",
+   "master": "duan",
+   "action": "HOLD",
+   "sym": "",
+   "reason": "茅台、五粮液、福耀、迈瑞这四门生意我都看得懂,持有收息就行,价格没贵到该卖,更没有理由换股。",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "id": 526,
+   "fill_date": "2026-12-04",
+   "master": "duan",
+   "action": "HOLD",
+   "sym": "",
+   "reason": "汾酒、万华、钢联都只涨了一点点,不算贵,但我已经接近满仓,调仓得先卖掉手上的好生意,没必要为了一点点机会来回折腾。",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "id": 527,
+   "fill_date": "2026-12-04",
+   "master": "serenity",
+   "action": "HOLD",
+   "sym": "",
+   "reason": "九持仓全是真·不可替代瓶颈四件套,没一个营收掉头或内部人减持,方向性多头继续吃每台量产分的那块,不折腾。",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "id": 528,
+   "fill_date": "2026-12-04",
+   "master": "serenity",
+   "action": "BUY",
+   "sym": "688281",
+   "reason": "华秦科技隐身吸波材料近乎独家,盘前-0.2%没爆拉、还在pre-rerating的冷门小盘,军工量产跑不掉,这就是我要的全村唯一。",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "id": 529,
+   "fill_date": "2026-12-04",
+   "master": "serenity",
+   "action": "BUY",
+   "sym": "603308",
+   "reason": "应流股份航发单晶叶片热端+核电铸件,盘前+0.4%平价没追高,全村数得过来几家能浇,方向性做多量产洪流。",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "id": 530,
+   "fill_date": "2026-12-04",
+   "master": "druckenmiller",
+   "action": "HOLD",
+   "sym": "",
+   "reason": "半导体国产替代+AI互联这条政策流动性大潮还在吹，我骑的全是最强的马，没理由在风口上下马。",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "id": 531,
+   "fill_date": "2026-12-04",
+   "master": "druckenmiller",
+   "action": "SELL",
+   "sym": "688361",
+   "reason": "中科飞测-1.5%在亏钱、动量最弱，这匹马跑不动，趋势没确认就砍掉给现金腾位置。",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "id": 532,
+   "fill_date": "2026-12-04",
+   "master": "druckenmiller",
+   "action": "BUY",
+   "sym": "002049",
+   "reason": "紫光国微盘前+4.6%带量突破，军工自主可控+FPGA+AI推理三风叠加，动量刚启动不是最后一棒，顺流进。",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "id": 533,
+   "fill_date": "2026-12-04",
+   "master": "sentiment",
+   "action": "SELL",
+   "sym": "688352",
+   "reason": "抱团票却逆势-3.6%,资金在撤,先进封装的热度在它身上已经没钱接了,砍掉死水。",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "id": 534,
+   "fill_date": "2026-12-04",
+   "master": "sentiment",
+   "action": "HOLD",
+   "sym": "",
+   "reason": "隆鑫/春风/星网宇达情绪仍偏暖且有浮盈,骄成复合集流体主线还在,顺势持有不折腾。",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "id": 535,
+   "fill_date": "2026-12-04",
+   "master": "sentiment",
+   "action": "BUY",
+   "sym": "002189",
+   "reason": "中光学盘前+6.4%还没爆拉,AI眼镜是当下最能聚散户资金的故事,情绪起步段进场。",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "id": 536,
+   "fill_date": "2026-12-04",
+   "master": "sentiment",
+   "action": "BUY",
+   "sym": "688776",
+   "reason": "国光电气+6.9%温和启动,核聚变+军工三重题材散户最亢奋,资金刚点火不是末端。",
+   "status": "pending",
+   "note": ""
   }
  ],
- "next_order_id": 524,
+ "next_order_id": 537,
  "splits": []
 }

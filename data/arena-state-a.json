@@ -3,8 +3,8 @@
   "buffett": 56017.0,
   "duan": 62445.0,
   "serenity": 830.0,
-  "druckenmiller": 113957.0,
-  "sentiment": 268506.0
+  "druckenmiller": 60557.0,
+  "sentiment": 94783.0
  },
  "positions": [
   {
@@ -204,27 +204,6 @@
    "entry_date": "2026-11-26"
   },
   {
-   "master": "sentiment",
-   "sym": "603766",
-   "shares": 6900,
-   "entry": 16.0,
-   "entry_date": "2026-11-26"
-  },
-  {
-   "master": "sentiment",
-   "sym": "603129",
-   "shares": 300,
-   "entry": 312.63,
-   "entry_date": "2026-11-26"
-  },
-  {
-   "master": "sentiment",
-   "sym": "002829",
-   "shares": 9500,
-   "entry": 13.42,
-   "entry_date": "2026-12-01"
-  },
-  {
    "master": "druckenmiller",
    "sym": "688361",
    "shares": 200,
@@ -233,17 +212,52 @@
   },
   {
    "master": "sentiment",
-   "sym": "688352",
-   "shares": 7700,
-   "entry": 16.45,
-   "entry_date": "2026-12-03"
-  },
-  {
-   "master": "sentiment",
    "sym": "688392",
    "shares": 1000,
    "entry": 123.5,
    "entry_date": "2026-12-03"
+  },
+  {
+   "master": "druckenmiller",
+   "sym": "002371",
+   "shares": 100,
+   "entry": 534.0,
+   "entry_date": "2026-12-08"
+  },
+  {
+   "master": "sentiment",
+   "sym": "002925",
+   "shares": 5900,
+   "entry": 21.36,
+   "entry_date": "2026-12-08"
+  },
+  {
+   "master": "sentiment",
+   "sym": "688311",
+   "shares": 5900,
+   "entry": 21.09,
+   "entry_date": "2026-12-08"
+  },
+  {
+   "master": "sentiment",
+   "sym": "688279",
+   "shares": 700,
+   "entry": 170.35,
+   "entry_date": "2026-12-08"
+  },
+  {
+   "master": "sentiment",
+   "sym": "603766",
+   "shares": 7400,
+   "entry": 16.89,
+   "entry_date": "2026-12-08"
+  },
+  {
+   "master": "sentiment",
+   "sym": "002870",
+   "shares": 3800,
+   "entry": 32.72,
+   "entry_date": "2026-12-08"
   }
  ],
  "nav": [
@@ -2896,6 +2910,31 @@
    "master": "sentiment",
    "date": "2026-12-03",
    "nav": 854067.0
+  },
+  {
+   "master": "buffett",
+   "date": "2026-12-08",
+   "nav": 1093598.0
+  },
+  {
+   "master": "duan",
+   "date": "2026-12-08",
+   "nav": 1195439.0
+  },
+  {
+   "master": "serenity",
+   "date": "2026-12-08",
+   "nav": 639846.0
+  },
+  {
+   "master": "druckenmiller",
+   "date": "2026-12-08",
+   "nav": 540305.0
+  },
+  {
+   "master": "sentiment",
+   "date": "2026-12-08",
+   "nav": 840875.0
   }
  ],
  "trades": [
@@ -8758,6 +8797,106 @@
    "price": 123.5,
    "reason": "复合集流体+半导体设备主线有基金重仓背书，+10.7%非一字板，顺势接力聪明钱不接散户最后一棒。",
    "src": "ai"
+  },
+  {
+   "date": "2026-12-08",
+   "master": "druckenmiller",
+   "side": "BUY",
+   "sym": "002371",
+   "shares": 100,
+   "price": 534.0,
+   "reason": "出口管制+大基金三期+先进制程国产化,这是当下A股最强的政策顺风马。",
+   "src": "rule"
+  },
+  {
+   "date": "2026-12-08",
+   "master": "sentiment",
+   "side": "SELL",
+   "sym": "603766",
+   "shares": 6900,
+   "price": 16.89,
+   "reason": "持有满 6 个交易日,轮动纪律到点离场(+5.6%)",
+   "src": "rule"
+  },
+  {
+   "date": "2026-12-08",
+   "master": "sentiment",
+   "side": "SELL",
+   "sym": "603129",
+   "shares": 300,
+   "price": 317.26,
+   "reason": "持有满 6 个交易日,轮动纪律到点离场(+1.5%)",
+   "src": "rule"
+  },
+  {
+   "date": "2026-12-08",
+   "master": "sentiment",
+   "side": "SELL",
+   "sym": "002829",
+   "shares": 9500,
+   "price": 12.47,
+   "reason": "-7.1% 触止损,情绪票不恋战,反转比谁都快",
+   "src": "rule"
+  },
+  {
+   "date": "2026-12-08",
+   "master": "sentiment",
+   "side": "SELL",
+   "sym": "688352",
+   "shares": 7700,
+   "price": 14.95,
+   "reason": "-9.1% 触止损,情绪票不恋战,反转比谁都快",
+   "src": "rule"
+  },
+  {
+   "date": "2026-12-08",
+   "master": "sentiment",
+   "side": "BUY",
+   "sym": "002925",
+   "shares": 5900,
+   "price": 21.36,
+   "reason": "昨日涨停+多板+东财热股，纯粹的打板情绪资金在堆。",
+   "src": "rule"
+  },
+  {
+   "date": "2026-12-08",
+   "master": "sentiment",
+   "side": "BUY",
+   "sym": "688311",
+   "shares": 5900,
+   "price": 21.09,
+   "reason": "卫星互联网是A股反复炒的硬题材,有事件就有资金,情绪面偏暖。",
+   "src": "rule"
+  },
+  {
+   "date": "2026-12-08",
+   "master": "sentiment",
+   "side": "BUY",
+   "sym": "688279",
+   "shares": 700,
+   "price": 170.35,
+   "reason": "汽车芯片+半导体+百元股，机器人电机想象力给情绪加柴。",
+   "src": "rule"
+  },
+  {
+   "date": "2026-12-08",
+   "master": "sentiment",
+   "side": "BUY",
+   "sym": "603766",
+   "shares": 7400,
+   "price": 16.89,
+   "reason": "低空经济是阶段性热门题材，发电机/无人机概念能聚资金，情绪偏顺。",
+   "src": "rule"
+  },
+  {
+   "date": "2026-12-08",
+   "master": "sentiment",
+   "side": "BUY",
+   "sym": "002870",
+   "shares": 3800,
+   "price": 32.72,
+   "reason": "特斯拉概念 + 智能穿戴 + 新能源内饰,情绪偏暖资金活跃。",
+   "src": "rule"
   }
  ],
  "orders": [
@@ -13998,8 +14137,8 @@
    "action": "HOLD",
    "sym": "",
    "reason": "手里都是我看得懂的宽护城河生意，没有一门需要在今晨去动它。",
-   "status": "pending",
-   "note": ""
+   "status": "expired",
+   "note": "撮合日 2026-12-08 ≠ 下单日 2026-12-04"
   },
   {
    "id": 525,
@@ -14008,8 +14147,8 @@
    "action": "HOLD",
    "sym": "",
    "reason": "茅台、五粮液、福耀、迈瑞这四门生意我都看得懂,持有收息就行,价格没贵到该卖,更没有理由换股。",
-   "status": "pending",
-   "note": ""
+   "status": "expired",
+   "note": "撮合日 2026-12-08 ≠ 下单日 2026-12-04"
   },
   {
    "id": 526,
@@ -14018,8 +14157,8 @@
    "action": "HOLD",
    "sym": "",
    "reason": "汾酒、万华、钢联都只涨了一点点,不算贵,但我已经接近满仓,调仓得先卖掉手上的好生意,没必要为了一点点机会来回折腾。",
-   "status": "pending",
-   "note": ""
+   "status": "expired",
+   "note": "撮合日 2026-12-08 ≠ 下单日 2026-12-04"
   },
   {
    "id": 527,
@@ -14028,8 +14167,8 @@
    "action": "HOLD",
    "sym": "",
    "reason": "九持仓全是真·不可替代瓶颈四件套,没一个营收掉头或内部人减持,方向性多头继续吃每台量产分的那块,不折腾。",
-   "status": "pending",
-   "note": ""
+   "status": "expired",
+   "note": "撮合日 2026-12-08 ≠ 下单日 2026-12-04"
   },
   {
    "id": 528,
@@ -14038,8 +14177,8 @@
    "action": "BUY",
    "sym": "688281",
    "reason": "华秦科技隐身吸波材料近乎独家,盘前-0.2%没爆拉、还在pre-rerating的冷门小盘,军工量产跑不掉,这就是我要的全村唯一。",
-   "status": "pending",
-   "note": ""
+   "status": "expired",
+   "note": "撮合日 2026-12-08 ≠ 下单日 2026-12-04"
   },
   {
    "id": 529,
@@ -14048,8 +14187,8 @@
    "action": "BUY",
    "sym": "603308",
    "reason": "应流股份航发单晶叶片热端+核电铸件,盘前+0.4%平价没追高,全村数得过来几家能浇,方向性做多量产洪流。",
-   "status": "pending",
-   "note": ""
+   "status": "expired",
+   "note": "撮合日 2026-12-08 ≠ 下单日 2026-12-04"
   },
   {
    "id": 530,
@@ -14058,8 +14197,8 @@
    "action": "HOLD",
    "sym": "",
    "reason": "半导体国产替代+AI互联这条政策流动性大潮还在吹，我骑的全是最强的马，没理由在风口上下马。",
-   "status": "pending",
-   "note": ""
+   "status": "expired",
+   "note": "撮合日 2026-12-08 ≠ 下单日 2026-12-04"
   },
   {
    "id": 531,
@@ -14068,8 +14207,8 @@
    "action": "SELL",
    "sym": "688361",
    "reason": "中科飞测-1.5%在亏钱、动量最弱，这匹马跑不动，趋势没确认就砍掉给现金腾位置。",
-   "status": "pending",
-   "note": ""
+   "status": "expired",
+   "note": "撮合日 2026-12-08 ≠ 下单日 2026-12-04"
   },
   {
    "id": 532,
@@ -14078,8 +14217,8 @@
    "action": "BUY",
    "sym": "002049",
    "reason": "紫光国微盘前+4.6%带量突破，军工自主可控+FPGA+AI推理三风叠加，动量刚启动不是最后一棒，顺流进。",
-   "status": "pending",
-   "note": ""
+   "status": "expired",
+   "note": "撮合日 2026-12-08 ≠ 下单日 2026-12-04"
   },
   {
    "id": 533,
@@ -14088,8 +14227,8 @@
    "action": "SELL",
    "sym": "688352",
    "reason": "抱团票却逆势-3.6%,资金在撤,先进封装的热度在它身上已经没钱接了,砍掉死水。",
-   "status": "pending",
-   "note": ""
+   "status": "expired",
+   "note": "撮合日 2026-12-08 ≠ 下单日 2026-12-04"
   },
   {
    "id": 534,
@@ -14098,8 +14237,8 @@
    "action": "HOLD",
    "sym": "",
    "reason": "隆鑫/春风/星网宇达情绪仍偏暖且有浮盈,骄成复合集流体主线还在,顺势持有不折腾。",
-   "status": "pending",
-   "note": ""
+   "status": "expired",
+   "note": "撮合日 2026-12-08 ≠ 下单日 2026-12-04"
   },
   {
    "id": 535,
@@ -14108,8 +14247,8 @@
    "action": "BUY",
    "sym": "002189",
    "reason": "中光学盘前+6.4%还没爆拉,AI眼镜是当下最能聚散户资金的故事,情绪起步段进场。",
-   "status": "pending",
-   "note": ""
+   "status": "expired",
+   "note": "撮合日 2026-12-08 ≠ 下单日 2026-12-04"
   },
   {
    "id": 536,
@@ -14118,8 +14257,8 @@
    "action": "BUY",
    "sym": "688776",
    "reason": "国光电气+6.9%温和启动,核聚变+军工三重题材散户最亢奋,资金刚点火不是末端。",
-   "status": "pending",
-   "note": ""
+   "status": "expired",
+   "note": "撮合日 2026-12-08 ≠ 下单日 2026-12-04"
   },
   {
    "id": 537,
@@ -14128,8 +14267,8 @@
    "action": "HOLD",
    "sym": "",
    "reason": "手里这八门生意我都看得懂——玻璃、白酒、水电、白电、银行、教材、模具，护城河都在，我没有理由卖掉还在增值的好生意。",
-   "status": "pending",
-   "note": ""
+   "status": "expired",
+   "note": "撮合日 2026-12-08 ≠ 下单日 2026-12-07"
   },
   {
    "id": 538,
@@ -14138,8 +14277,8 @@
    "action": "HOLD",
    "sym": "",
    "reason": "候选里那些半导体、靶材、甜味剂今天都在跌，看着像便宜了，但我对这类生意的长期经济性看不透彻，本质不可预测的我宁可避开。",
-   "status": "pending",
-   "note": ""
+   "status": "expired",
+   "note": "撮合日 2026-12-08 ≠ 下单日 2026-12-07"
   },
   {
    "id": 539,
@@ -14148,8 +14287,8 @@
    "action": "HOLD",
    "sym": "",
    "reason": "现金只剩五万多，不足以建一个像样的仓位，与其凑数追一个我没有十足把握的价位，不如安静坐着。",
-   "status": "pending",
-   "note": ""
+   "status": "expired",
+   "note": "撮合日 2026-12-08 ≠ 下单日 2026-12-07"
   },
   {
    "id": 540,
@@ -14158,8 +14297,8 @@
    "action": "HOLD",
    "sym": "",
    "reason": "手里四只都是我看得懂的好生意,文化本分,拿着就行,不折腾。",
-   "status": "pending",
-   "note": ""
+   "status": "expired",
+   "note": "撮合日 2026-12-08 ≠ 下单日 2026-12-07"
   },
   {
    "id": 541,
@@ -14168,8 +14307,8 @@
    "action": "HOLD",
    "sym": "",
    "reason": "汾酒生意我喜欢,但今天盘前拉了5.5%,好生意也别追高,等回落再说。",
-   "status": "pending",
-   "note": ""
+   "status": "expired",
+   "note": "撮合日 2026-12-08 ≠ 下单日 2026-12-07"
   },
   {
    "id": 542,
@@ -14178,8 +14317,8 @@
    "action": "HOLD",
    "sym": "",
    "reason": "我这十只手里全是全村唯一的卡脖子单点,兆威中微盛科福晶都在高位,没理由在今天普跌里乱动。",
-   "status": "pending",
-   "note": ""
+   "status": "expired",
+   "note": "撮合日 2026-12-08 ≠ 下单日 2026-12-07"
   },
   {
    "id": 543,
@@ -14188,8 +14327,8 @@
    "action": "BUY",
    "sym": "002050",
    "reason": "三花是Optimus灵巧手已认证的精密阀件独苗,今日-7.1%砸下来正好让我捡,下游人形量产的钱在涌,这种回踩不接白不接。",
-   "status": "pending",
-   "note": ""
+   "status": "expired",
+   "note": "撮合日 2026-12-08 ≠ 下单日 2026-12-07"
   },
   {
    "id": 544,
@@ -14198,8 +14337,8 @@
    "action": "BUY",
    "sym": "688008",
    "reason": "澜起DDR5 MRCD/MDB全球独家、CXL三强,内存升级绕不过它,今日-5%给了我进场窗口,教科书级卡脖子我必须有仓位。",
-   "status": "pending",
-   "note": ""
+   "status": "expired",
+   "note": "撮合日 2026-12-08 ≠ 下单日 2026-12-07"
   },
   {
    "id": 545,
@@ -14208,8 +14347,8 @@
    "action": "HOLD",
    "sym": "",
    "reason": "半导体国产替代+AI算力这条政策流动性大潮还在吹，我手里全是顺风的高弹性载体，趋势没转就继续骑。",
-   "status": "pending",
-   "note": ""
+   "status": "expired",
+   "note": "撮合日 2026-12-08 ≠ 下单日 2026-12-07"
   },
   {
    "id": 546,
@@ -14218,8 +14357,8 @@
    "action": "SELL",
    "sym": "688361",
    "reason": "中科飞测已经-2.2%、动量最弱，是七匹马里跑不动的那匹，趋势没确认就先砍掉腾现金。",
-   "status": "pending",
-   "note": ""
+   "status": "expired",
+   "note": "撮合日 2026-12-08 ≠ 下单日 2026-12-07"
   },
   {
    "id": 547,
@@ -14228,8 +14367,8 @@
    "action": "BUY",
    "sym": "002049",
    "reason": "全场候选里唯一盘前翻红(+3.9%)的紫光国微，军工+FPGA+AI三风叠加还在走强，别接下跌的刀就买这匹向上的马。",
-   "status": "pending",
-   "note": ""
+   "status": "expired",
+   "note": "撮合日 2026-12-08 ≠ 下单日 2026-12-07"
   },
   {
    "id": 548,
@@ -14238,8 +14377,8 @@
    "action": "SELL",
    "sym": "688352",
    "reason": "颀中已-6.9%贴近机械止损线，抱团资金在松动、没人接盘的死水先砍，别等引擎替我砍。",
-   "status": "pending",
-   "note": ""
+   "status": "expired",
+   "note": "撮合日 2026-12-08 ≠ 下单日 2026-12-07"
   },
   {
    "id": 549,
@@ -14248,8 +14387,8 @@
    "action": "SELL",
    "sym": "002829",
    "reason": "星网宇达-3.4%，军工无人机情绪没点燃、盘口冷清，拥不拥挤都没资金进来，换仓。",
-   "status": "pending",
-   "note": ""
+   "status": "expired",
+   "note": "撮合日 2026-12-08 ≠ 下单日 2026-12-07"
   },
   {
    "id": 550,
@@ -14258,8 +14397,8 @@
    "action": "BUY",
    "sym": "688709",
    "reason": "成都华微今日+21.8%军工+半导体双题材自带人气，资金正点火、情绪刚进上升段，趋势未破接力一棒。",
-   "status": "pending",
-   "note": ""
+   "status": "expired",
+   "note": "撮合日 2026-12-08 ≠ 下单日 2026-12-07"
   },
   {
    "id": 551,
@@ -14268,8 +14407,8 @@
    "action": "BUY",
    "sym": "688776",
    "reason": "国光电气今日仅+5.9%，核聚变+半导体+军工三标签散户亢奋而价位还没透支，资金在里面还没拥挤，性价比好。",
-   "status": "pending",
-   "note": ""
+   "status": "expired",
+   "note": "撮合日 2026-12-08 ≠ 下单日 2026-12-07"
   },
   {
    "id": 552,
@@ -14278,8 +14417,8 @@
    "action": "HOLD",
    "sym": "",
    "reason": "隆鑫、春风、骄成情绪仍顺，低空与复合集流体主线资金未撤，继续拿着看盘口。",
-   "status": "pending",
-   "note": ""
+   "status": "expired",
+   "note": "撮合日 2026-12-08 ≠ 下单日 2026-12-07"
   }
  ],
  "next_order_id": 553,

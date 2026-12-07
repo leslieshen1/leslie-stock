@@ -14120,8 +14120,168 @@
    "reason": "国光电气+6.9%温和启动,核聚变+军工三重题材散户最亢奋,资金刚点火不是末端。",
    "status": "pending",
    "note": ""
+  },
+  {
+   "id": 537,
+   "fill_date": "2026-12-07",
+   "master": "buffett",
+   "action": "HOLD",
+   "sym": "",
+   "reason": "手里这八门生意我都看得懂——玻璃、白酒、水电、白电、银行、教材、模具，护城河都在，我没有理由卖掉还在增值的好生意。",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "id": 538,
+   "fill_date": "2026-12-07",
+   "master": "buffett",
+   "action": "HOLD",
+   "sym": "",
+   "reason": "候选里那些半导体、靶材、甜味剂今天都在跌，看着像便宜了，但我对这类生意的长期经济性看不透彻，本质不可预测的我宁可避开。",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "id": 539,
+   "fill_date": "2026-12-07",
+   "master": "buffett",
+   "action": "HOLD",
+   "sym": "",
+   "reason": "现金只剩五万多，不足以建一个像样的仓位，与其凑数追一个我没有十足把握的价位，不如安静坐着。",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "id": 540,
+   "fill_date": "2026-12-07",
+   "master": "duan",
+   "action": "HOLD",
+   "sym": "",
+   "reason": "手里四只都是我看得懂的好生意,文化本分,拿着就行,不折腾。",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "id": 541,
+   "fill_date": "2026-12-07",
+   "master": "duan",
+   "action": "HOLD",
+   "sym": "",
+   "reason": "汾酒生意我喜欢,但今天盘前拉了5.5%,好生意也别追高,等回落再说。",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "id": 542,
+   "fill_date": "2026-12-07",
+   "master": "serenity",
+   "action": "HOLD",
+   "sym": "",
+   "reason": "我这十只手里全是全村唯一的卡脖子单点,兆威中微盛科福晶都在高位,没理由在今天普跌里乱动。",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "id": 543,
+   "fill_date": "2026-12-07",
+   "master": "serenity",
+   "action": "BUY",
+   "sym": "002050",
+   "reason": "三花是Optimus灵巧手已认证的精密阀件独苗,今日-7.1%砸下来正好让我捡,下游人形量产的钱在涌,这种回踩不接白不接。",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "id": 544,
+   "fill_date": "2026-12-07",
+   "master": "serenity",
+   "action": "BUY",
+   "sym": "688008",
+   "reason": "澜起DDR5 MRCD/MDB全球独家、CXL三强,内存升级绕不过它,今日-5%给了我进场窗口,教科书级卡脖子我必须有仓位。",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "id": 545,
+   "fill_date": "2026-12-07",
+   "master": "druckenmiller",
+   "action": "HOLD",
+   "sym": "",
+   "reason": "半导体国产替代+AI算力这条政策流动性大潮还在吹，我手里全是顺风的高弹性载体，趋势没转就继续骑。",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "id": 546,
+   "fill_date": "2026-12-07",
+   "master": "druckenmiller",
+   "action": "SELL",
+   "sym": "688361",
+   "reason": "中科飞测已经-2.2%、动量最弱，是七匹马里跑不动的那匹，趋势没确认就先砍掉腾现金。",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "id": 547,
+   "fill_date": "2026-12-07",
+   "master": "druckenmiller",
+   "action": "BUY",
+   "sym": "002049",
+   "reason": "全场候选里唯一盘前翻红(+3.9%)的紫光国微，军工+FPGA+AI三风叠加还在走强，别接下跌的刀就买这匹向上的马。",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "id": 548,
+   "fill_date": "2026-12-07",
+   "master": "sentiment",
+   "action": "SELL",
+   "sym": "688352",
+   "reason": "颀中已-6.9%贴近机械止损线，抱团资金在松动、没人接盘的死水先砍，别等引擎替我砍。",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "id": 549,
+   "fill_date": "2026-12-07",
+   "master": "sentiment",
+   "action": "SELL",
+   "sym": "002829",
+   "reason": "星网宇达-3.4%，军工无人机情绪没点燃、盘口冷清，拥不拥挤都没资金进来，换仓。",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "id": 550,
+   "fill_date": "2026-12-07",
+   "master": "sentiment",
+   "action": "BUY",
+   "sym": "688709",
+   "reason": "成都华微今日+21.8%军工+半导体双题材自带人气，资金正点火、情绪刚进上升段，趋势未破接力一棒。",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "id": 551,
+   "fill_date": "2026-12-07",
+   "master": "sentiment",
+   "action": "BUY",
+   "sym": "688776",
+   "reason": "国光电气今日仅+5.9%，核聚变+半导体+军工三标签散户亢奋而价位还没透支，资金在里面还没拥挤，性价比好。",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "id": 552,
+   "fill_date": "2026-12-07",
+   "master": "sentiment",
+   "action": "HOLD",
+   "sym": "",
+   "reason": "隆鑫、春风、骄成情绪仍顺，低空与复合集流体主线资金未撤，继续拿着看盘口。",
+   "status": "pending",
+   "note": ""
   }
  ],
- "next_order_id": 537,
+ "next_order_id": 553,
  "splits": []
 }

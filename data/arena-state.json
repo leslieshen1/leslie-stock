@@ -13466,9 +13466,149 @@
    "reason": "BBD冰点埋伏逻辑没变、继续持有;ELPC盘前-2.30%但只是跟随大盘的小幅回吐,巴西重估资金线未断,不动。",
    "status": "pending",
    "note": ""
+  },
+  {
+   "id": 766,
+   "fill_date": "2026-12-07",
+   "master": "buffett",
+   "action": "HOLD",
+   "sym": "",
+   "reason": "我的八个仓位都是看得懂的宽护城河生意,盘前这点波动不改变它们十年后的赚钱能力,我不会因为一天的K线动它们。",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "id": 767,
+   "fill_date": "2026-12-07",
+   "master": "buffett",
+   "action": "HOLD",
+   "sym": "",
+   "reason": "手里现金只够约3.5%的仓位,候选里要么已被充分定价涨上来、要么离我心里的安全边际还差一口价,与其追高买满,不如坐着等一个蠢价出现。",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "id": 768,
+   "fill_date": "2026-12-07",
+   "master": "duan",
+   "action": "HOLD",
+   "sym": "",
+   "reason": "手里这四门生意我看了多年都挑不出毛病,COST、TSM、VRSN、AAPL都是本分的好生意,价格波动不是我该操心的事,拿住就行。",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "id": 769,
+   "fill_date": "2026-12-07",
+   "master": "serenity",
+   "action": "HOLD",
+   "sym": "",
+   "reason": "八个瓶颈持仓的卡脖子逻辑一个都没被推翻,盘前普遍小跌是β回撤不是基本面掉头,方向性多头继续攥着。",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "id": 770,
+   "fill_date": "2026-12-07",
+   "master": "serenity",
+   "action": "BUY",
+   "sym": "LEU",
+   "reason": "美国唯一持牌HALEU浓缩商,今天被砸-8.2%盘前又微跌,这种独家管道被错杀正是我要的加仓点,SMR装料洪流还没真正开闸。",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "id": 771,
+   "fill_date": "2026-12-07",
+   "master": "serenity",
+   "action": "BUY",
+   "sym": "LASR",
+   "reason": "美产合格高功率激光源就那么几家,今天-7.1%盘前再-4.74%,定向能武器BOM里抠的这块没人替得掉,回撤给机会就上。",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "id": 772,
+   "fill_date": "2026-12-07",
+   "master": "serenity",
+   "action": "BUY",
+   "sym": "STVN",
+   "reason": "GLP-1上游真瓶颈是硼硅cartridge和无菌灌装产能,今天-4.4%盘前-4.44%被错杀,冷门小盘加分,方向性做多量产洪流。",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "id": 773,
+   "fill_date": "2026-12-07",
+   "master": "druckenmiller",
+   "action": "HOLD",
+   "sym": "",
+   "reason": "纳指盘前-0.74%,流动性在抽风,这种日子我不往逆风里加仓。",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "id": 774,
+   "fill_date": "2026-12-07",
+   "master": "druckenmiller",
+   "action": "SELL",
+   "sym": "TLN",
+   "reason": "AI电力主线今晨没领涨、盘前走弱,风口不顺就先落袋+7%,这不是我要死守的位置。",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "id": 775,
+   "fill_date": "2026-12-07",
+   "master": "sentiment",
+   "action": "SELL",
+   "sym": "ELPC",
+   "reason": "盘前-2.62%继续走弱,这条巴西重估线资金没接力,温和顺风已转阴,砍掉不恋战。",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "id": 776,
+   "fill_date": "2026-12-07",
+   "master": "sentiment",
+   "action": "HOLD",
+   "sym": "",
+   "reason": "情绪冰点埋伏逻辑没破,盘前只微跌-0.8%,还没到止损价,继续趴着等EM资金回流。",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "id": 777,
+   "fill_date": "2026-12-07",
+   "master": "sentiment",
+   "action": "BUY",
+   "sym": "FTNT",
+   "reason": "一周43%急拉但盘前只+1.77%没失控,机构底仓被点燃、情绪资金转顺又没到全民狂热,顺势接一棒。",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "id": 778,
+   "fill_date": "2026-12-07",
+   "master": "sentiment",
+   "action": "BUY",
+   "sym": "DOCS",
+   "reason": "腰斩后冰点+盘前+5.77%放量抬头,聪明钱从冷门里往外推的第一下,盘子不拥挤,逆向顺势兼得。",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "id": 779,
+   "fill_date": "2026-12-07",
+   "master": "sentiment",
+   "action": "BUY",
+   "sym": "ORLA",
+   "reason": "贵金属是当下资金抢着进的最热赛道,情绪偏热但盘前+5.59%仍在趋势中,还没到全民癫狂的见顶段。",
+   "status": "pending",
+   "note": ""
   }
  ],
- "next_order_id": 766,
+ "next_order_id": 780,
  "notes": [
   {
    "date": "2026-06-12",

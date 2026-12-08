@@ -13606,9 +13606,149 @@
    "reason": "贵金属是当下资金抢着进的最热赛道,情绪偏热但盘前+5.59%仍在趋势中,还没到全民癫狂的见顶段。",
    "status": "pending",
    "note": ""
+  },
+  {
+   "id": 780,
+   "fill_date": "2026-12-08",
+   "master": "duan",
+   "action": "HOLD",
+   "sym": "",
+   "reason": "Costco 这种把省下的钱还给顾客、自己只赚会员费的生意，我看了二十年挑不出毛病，拿着不动。",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "id": 781,
+   "fill_date": "2026-12-08",
+   "master": "duan",
+   "action": "HOLD",
+   "sym": "",
+   "reason": "台积电跌了12%不代表生意变差，别人替它养客户、它只管把制程做到第一，这种极致模式我只会越跌越想拿。",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "id": 782,
+   "fill_date": "2026-12-08",
+   "master": "duan",
+   "action": "HOLD",
+   "sym": "",
+   "reason": "VeriSign 什么都不用做就能按合同涨价，接近完美的收费站，盘前涨3%也不值得我动。",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "id": 783,
+   "fill_date": "2026-12-08",
+   "master": "duan",
+   "action": "HOLD",
+   "sym": "",
+   "reason": "苹果的生态和用户体验我看懂了，18%的浮盈说明我们走在一条对的路上，不折腾。",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "id": 784,
+   "fill_date": "2026-12-08",
+   "master": "druckenmiller",
+   "action": "SELL",
+   "sym": "TLN",
+   "reason": "AI电力的逻辑没变，但价格先变坏了：盘前-4.89%，是持仓里唯一的异动；动量龙头腿先断，我不等止损位到，先砍，错了再买回来。",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "id": 785,
+   "fill_date": "2026-12-08",
+   "master": "druckenmiller",
+   "action": "SELL",
+   "sym": "SEZL",
+   "reason": "小盘动量票，靠消费信贷和动量资金撑着，盘前转弱、流动性最薄；风险偏好一旦回撤，它就是第一个被当成逃跑出口的，所以我先撤。",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "id": 786,
+   "fill_date": "2026-12-08",
+   "master": "druckenmiller",
+   "action": "BUY",
+   "sym": "META",
+   "reason": "盘前+2.07%，风正顺；AI和流动性的大趋势里，它是现金流最硬、弹性最高、还能用现金流养AI投入的旗舰，赔率不对称，我骑这个。",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "id": 787,
+   "fill_date": "2026-12-08",
+   "master": "druckenmiller",
+   "action": "BUY",
+   "sym": "AUGO",
+   "reason": "实际利率见顶、央行扫金、去美元化，黄金是这轮最干净的顺风；中型金矿股就是带杠杆的金价期权，盘前还在涨，我顺着风买。",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "id": 788,
+   "fill_date": "2026-12-08",
+   "master": "sentiment",
+   "action": "SELL",
+   "sym": "BBD",
+   "reason": "巴西高股息这条线一直没有资金进场，盘口像死水一样；散户不买、机构不推，情绪都在冰点下面，我不想陪它一起冻着，卖掉腾出资金，等真正有资金流入的地方。",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "id": 789,
+   "fill_date": "2026-12-08",
+   "master": "sentiment",
+   "action": "SELL",
+   "sym": "ELPC",
+   "reason": "民营化故事讲了半天，但盘口既没有聪明钱加仓，情绪也没从温吞状态起来，两个仓位占着资金却不产生收益，先卖出。",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "id": 790,
+   "fill_date": "2026-12-08",
+   "master": "sentiment",
+   "action": "BUY",
+   "sym": "ORLA",
+   "reason": "贵金属是眼下资金抢着进的赛道，盘前+5.59%是资金在右侧确认，情绪偏热但离全民癫狂还有距离，顺着资金流进场；不过金银主题一天翻脸也常见，我会紧盯着拥挤度。",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "id": 791,
+   "fill_date": "2026-12-08",
+   "master": "sentiment",
+   "action": "BUY",
+   "sym": "FTNT",
+   "reason": "一周43%的急拉是被资金推起来的，机构底仓因此变成顺风，但离人人疯狂的顶端还有空间，我要的是资金体量继续放大，仓位稍轻；这种拉法一旦断，反转极快。",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "id": 792,
+   "fill_date": "2026-12-08",
+   "master": "sentiment",
+   "action": "BUY",
+   "sym": "GENI",
+   "reason": "因为股价从底部抬起来、机构在加、盘子不拥挤，所以情绪刚从冷转暖这一段最肥，资金还在进场、远没到狂热；小盘票的情绪说变就变，我保持轻。",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "id": 793,
+   "fill_date": "2026-12-08",
+   "master": "sentiment",
+   "action": "HOLD",
+   "sym": "",
+   "reason": "DOCU已经在修复段高位、TYRA和DRUG盘前直接跌4-5%，继续持有或者买入都不划算，因为今天我不接最后一棒也不追高，宁可空着等回落。",
+   "status": "pending",
+   "note": ""
   }
  ],
- "next_order_id": 780,
+ "next_order_id": 794,
  "notes": [
   {
    "date": "2026-06-12",

@@ -2935,6 +2935,31 @@
    "master": "sentiment",
    "date": "2026-12-08",
    "nav": 840875.0
+  },
+  {
+   "master": "buffett",
+   "date": "2026-12-09",
+   "nav": 1083861.0
+  },
+  {
+   "master": "duan",
+   "date": "2026-12-09",
+   "nav": 1182536.0
+  },
+  {
+   "master": "serenity",
+   "date": "2026-12-09",
+   "nav": 654767.0
+  },
+  {
+   "master": "druckenmiller",
+   "date": "2026-12-09",
+   "nav": 555553.0
+  },
+  {
+   "master": "sentiment",
+   "date": "2026-12-09",
+   "nav": 856297.0
   }
  ],
  "trades": [

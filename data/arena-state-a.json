@@ -3,8 +3,8 @@
   "buffett": 56017.0,
   "duan": 62445.0,
   "serenity": 830.0,
-  "druckenmiller": 60557.0,
-  "sentiment": 94783.0
+  "druckenmiller": 50970.0,
+  "sentiment": 95950.0
  },
  "positions": [
   {
@@ -218,31 +218,10 @@
    "entry_date": "2026-12-03"
   },
   {
-   "master": "druckenmiller",
-   "sym": "002371",
-   "shares": 100,
-   "entry": 534.0,
-   "entry_date": "2026-12-08"
-  },
-  {
-   "master": "sentiment",
-   "sym": "002925",
-   "shares": 5900,
-   "entry": 21.36,
-   "entry_date": "2026-12-08"
-  },
-  {
    "master": "sentiment",
    "sym": "688311",
    "shares": 5900,
    "entry": 21.09,
-   "entry_date": "2026-12-08"
-  },
-  {
-   "master": "sentiment",
-   "sym": "688279",
-   "shares": 700,
-   "entry": 170.35,
    "entry_date": "2026-12-08"
   },
   {
@@ -258,6 +237,27 @@
    "shares": 3800,
    "entry": 32.72,
    "entry_date": "2026-12-08"
+  },
+  {
+   "master": "druckenmiller",
+   "sym": "301018",
+   "shares": 900,
+   "entry": 69.65,
+   "entry_date": "2026-12-10"
+  },
+  {
+   "master": "sentiment",
+   "sym": "688709",
+   "shares": 5400,
+   "entry": 24.05,
+   "entry_date": "2026-12-10"
+  },
+  {
+   "master": "sentiment",
+   "sym": "301596",
+   "shares": 2400,
+   "entry": 52.87,
+   "entry_date": "2026-12-10"
   }
  ],
  "nav": [
@@ -2960,6 +2960,31 @@
    "master": "sentiment",
    "date": "2026-12-09",
    "nav": 856297.0
+  },
+  {
+   "master": "buffett",
+   "date": "2026-12-10",
+   "nav": 1088903.0
+  },
+  {
+   "master": "duan",
+   "date": "2026-12-10",
+   "nav": 1187381.0
+  },
+  {
+   "master": "serenity",
+   "date": "2026-12-10",
+   "nav": 657525.0
+  },
+  {
+   "master": "druckenmiller",
+   "date": "2026-12-10",
+   "nav": 560545.0
+  },
+  {
+   "master": "sentiment",
+   "date": "2026-12-10",
+   "nav": 869312.0
   }
  ],
  "trades": [
@@ -8921,6 +8946,66 @@
    "shares": 3800,
    "price": 32.72,
    "reason": "特斯拉概念 + 智能穿戴 + 新能源内饰,情绪偏暖资金活跃。",
+   "src": "rule"
+  },
+  {
+   "date": "2026-12-10",
+   "master": "druckenmiller",
+   "side": "SELL",
+   "sym": "002371",
+   "shares": 100,
+   "price": 530.98,
+   "reason": "20 日动量翻负,趋势不在了 —— 先下车,看对了再上",
+   "src": "rule"
+  },
+  {
+   "date": "2026-12-10",
+   "master": "druckenmiller",
+   "side": "BUY",
+   "sym": "301018",
+   "shares": 900,
+   "price": 69.65,
+   "reason": "前一次的趋势逆风已经修复，价格重新回到顺风状态。",
+   "src": "rule"
+  },
+  {
+   "date": "2026-12-10",
+   "master": "sentiment",
+   "side": "SELL",
+   "sym": "002925",
+   "shares": 5900,
+   "price": 19.75,
+   "reason": "-7.5% 触止损,情绪票不恋战,反转比谁都快",
+   "src": "rule"
+  },
+  {
+   "date": "2026-12-10",
+   "master": "sentiment",
+   "side": "SELL",
+   "sym": "688279",
+   "shares": 700,
+   "price": 202.0,
+   "reason": "+18.6% 止盈落袋 —— 情绪给的钱要趁情绪还在时拿走",
+   "src": "rule"
+  },
+  {
+   "date": "2026-12-10",
+   "master": "sentiment",
+   "side": "BUY",
+   "sym": "688709",
+   "shares": 5400,
+   "price": 24.05,
+   "reason": "军工+半导体双题材常驻热搜，散户认知度高，资金愿意给溢价。",
+   "src": "rule"
+  },
+  {
+   "date": "2026-12-10",
+   "master": "sentiment",
+   "side": "BUY",
+   "sym": "301596",
+   "shares": 2400,
+   "price": 52.87,
+   "reason": "人形机器人是A股顶流题材,小盘+关节概念正中资金下怀。",
    "src": "rule"
   }
  ],

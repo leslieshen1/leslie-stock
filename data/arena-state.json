@@ -13746,9 +13746,149 @@
    "reason": "DOCU已经在修复段高位、TYRA和DRUG盘前直接跌4-5%，继续持有或者买入都不划算，因为今天我不接最后一棒也不追高，宁可空着等回落。",
    "status": "pending",
    "note": ""
+  },
+  {
+   "id": 794,
+   "fill_date": "2026-12-09",
+   "master": "buffett",
+   "action": "HOLD",
+   "sym": "",
+   "reason": "我已经满仓了八门看得懂的生意,护城河都还在,今天没有哪个价位好到让我动手或抛售。",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "id": 795,
+   "fill_date": "2026-12-09",
+   "master": "duan",
+   "action": "HOLD",
+   "sym": "",
+   "reason": "COST、VRSN、AAPL、TSM都是我看懂的十年好生意,文化本分,拿着不动才是本分。",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "id": 796,
+   "fill_date": "2026-12-09",
+   "master": "serenity",
+   "action": "SELL",
+   "sym": "CORZ",
+   "reason": "-13%逼近机械止损、盘前再跌2%,通电机柜是真瓶颈但这仓已掉头走弱,我不等引擎替我割、先出把现金腾给更硬的卡脖子。",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "id": 797,
+   "fill_date": "2026-12-09",
+   "master": "serenity",
+   "action": "BUY",
+   "sym": "LEU",
+   "reason": "美国唯一持牌HALEU浓缩商,今日-8.2%被错杀给我送回一个pre-rerating的进场点,每台SMR装料都走这条管子——四件套齐,方向性做多。",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "id": 798,
+   "fill_date": "2026-12-09",
+   "master": "serenity",
+   "action": "BUY",
+   "sym": "LASR",
+   "reason": "盘前-7.5%砸出来的冷门小盘,美产合格高功率激光源就这几家,每台定向能武器都从它BOM抠——下游军工的钱在涌,我接这把被错杀的刀。",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "id": 799,
+   "fill_date": "2026-12-09",
+   "master": "serenity",
+   "action": "HOLD",
+   "sym": "",
+   "reason": "BLFS/PPTA/MP/OLED这些真瓶颈我一股不动,红利没吃干、下游量产洪流还在涌,大盘回调不改它们不可替代的卡位。",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "id": 800,
+   "fill_date": "2026-12-09",
+   "master": "druckenmiller",
+   "action": "SELL",
+   "sym": "TENB",
+   "reason": "盘前-3.47%、动量已经熄火，趋势在转，错了快砍，不留恋。",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "id": 801,
+   "fill_date": "2026-12-09",
+   "master": "druckenmiller",
+   "action": "SELL",
+   "sym": "BB",
+   "reason": "盘前-1.44%、这种高弹性短线马一旦开始掉头就没理由硬扛，33%利润先落袋。",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "id": 802,
+   "fill_date": "2026-12-09",
+   "master": "druckenmiller",
+   "action": "HOLD",
+   "sym": "",
+   "reason": "AI电力短缺这匹马还在跑，盘前翻红，继续骑。",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "id": 803,
+   "fill_date": "2026-12-09",
+   "master": "druckenmiller",
+   "action": "HOLD",
+   "sym": "",
+   "reason": "肥胖症结构性主升浪里的最强龙头，盘前稳住，纹丝不动。",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "id": 804,
+   "fill_date": "2026-12-09",
+   "master": "druckenmiller",
+   "action": "HOLD",
+   "sym": "",
+   "reason": "盘前微跌但趋势未破，先留着观察，再弱就砍。",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "id": 805,
+   "fill_date": "2026-12-09",
+   "master": "sentiment",
+   "action": "HOLD",
+   "sym": "",
+   "reason": "盘报是四个月前的8-07旧闻,而此刻盘前纳指-0.97%标普-0.56%全线杀跌,风险偏好正在抽水,这种日子我不做多头接盘侠。",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "id": 806,
+   "fill_date": "2026-12-09",
+   "master": "sentiment",
+   "action": "HOLD",
+   "sym": "",
+   "reason": "冰点埋伏的巴西银行盘前逆势+2.06%,EM高股息资金还在悄悄进,情绪没走,我继续趴着。",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "id": 807,
+   "fill_date": "2026-12-09",
+   "master": "sentiment",
+   "action": "SELL",
+   "sym": "ELPC",
+   "reason": "盘前-4.03%领跌,巴西重估这条线今天资金在撤、情绪转冷,温和顺风变成了逆水,我先落袋避开。",
+   "status": "pending",
+   "note": ""
   }
  ],
- "next_order_id": 794,
+ "next_order_id": 808,
  "notes": [
   {
    "date": "2026-06-12",

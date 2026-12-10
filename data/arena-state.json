@@ -13886,9 +13886,149 @@
    "reason": "盘前-4.03%领跌,巴西重估这条线今天资金在撤、情绪转冷,温和顺风变成了逆水,我先落袋避开。",
    "status": "pending",
    "note": ""
+  },
+  {
+   "id": 808,
+   "fill_date": "2026-12-10",
+   "master": "buffett",
+   "action": "HOLD",
+   "sym": "",
+   "reason": "手里都是我看懂的宽护城河生意,TSM和GOOG账面亏损恰恰是市场给我机会而非卖出理由,我不会因为报价下跌就动摇对生意本身的判断。",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "id": 809,
+   "fill_date": "2026-12-10",
+   "master": "duan",
+   "action": "HOLD",
+   "sym": "",
+   "reason": "手里这四门生意都是我看了十几二十年挑不出毛病的,商业模式和文化都本分,盘前这点跌对我毫无意义,拿着就是。",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "id": 810,
+   "fill_date": "2026-12-10",
+   "master": "serenity",
+   "action": "HOLD",
+   "sym": "",
+   "reason": "大盘普跌、持仓盘前全绿转红，我的瓶颈标的没一个基本面被推翻，这种风险日不加仓也不割肉。",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "id": 811,
+   "fill_date": "2026-12-10",
+   "master": "serenity",
+   "action": "BUY",
+   "sym": "LEU",
+   "reason": "美国唯一持牌HALEU浓缩商，今日-8.2%被错杀而非逻辑破裂，SMR装料洪流还在，这种回撤正是我狙击真瓶颈的入场窗口。",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "id": 812,
+   "fill_date": "2026-12-10",
+   "master": "serenity",
+   "action": "BUY",
+   "sym": "SHC",
+   "reason": "钴-60灭菌产能写进FDA文件、每台一次性器械都要过它一刀，盘前几乎平、没爆拉，趁大盘恐慌低吸这种现金流稳的卡脖子单点。",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "id": 813,
+   "fill_date": "2026-12-10",
+   "master": "druckenmiller",
+   "action": "SELL",
+   "sym": "TLN",
+   "reason": "AI电力这匹马盘前转弱、大盘普跌逆流动性风,我错了就先砍，不等它跌回成本。",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "id": 814,
+   "fill_date": "2026-12-10",
+   "master": "druckenmiller",
+   "action": "HOLD",
+   "sym": "",
+   "reason": "肥胖症结构性大趋势不变、仓位扛得住今天的风，不动。",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "id": 815,
+   "fill_date": "2026-12-10",
+   "master": "druckenmiller",
+   "action": "HOLD",
+   "sym": "",
+   "reason": "短线强马还没破位，先留着看它能不能扛住大盘。",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "id": 816,
+   "fill_date": "2026-12-10",
+   "master": "druckenmiller",
+   "action": "HOLD",
+   "sym": "",
+   "reason": "动量还在、盘前持平,趋势没转我就不动。",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "id": 817,
+   "fill_date": "2026-12-10",
+   "master": "druckenmiller",
+   "action": "HOLD",
+   "sym": "",
+   "reason": "已经收回标准档，趋势尚在，盘前小跌不足以动手。",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "id": 818,
+   "fill_date": "2026-12-10",
+   "master": "druckenmiller",
+   "action": "HOLD",
+   "sym": "",
+   "reason": "四大指数全红、流动性今晨在逆风,不往这股风里加仓,现金是武器。",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "id": 819,
+   "fill_date": "2026-12-10",
+   "master": "sentiment",
+   "action": "HOLD",
+   "sym": "",
+   "reason": "四大指数盘前齐跌、β在往外抽,这种风险偏好退潮的早晨不是追顺势票的时候,我的埋伏仓BBD/ELPC情绪还在冰点,拿着等资金回头。",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "id": 820,
+   "fill_date": "2026-12-10",
+   "master": "sentiment",
+   "action": "HOLD",
+   "sym": "",
+   "reason": "散户嫌弃、价值和EM资金在冰点悄悄进,盘前只跌0.81%抗跌,继续埋。",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "id": 821,
+   "fill_date": "2026-12-10",
+   "master": "sentiment",
+   "action": "HOLD",
+   "sym": "",
+   "reason": "巴西重估这条线资金还在,不拥挤不冰点的温和顺风,没理由动。",
+   "status": "pending",
+   "note": ""
   }
  ],
- "next_order_id": 808,
+ "next_order_id": 822,
  "notes": [
   {
    "date": "2026-06-12",

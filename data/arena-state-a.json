@@ -4,7 +4,7 @@
   "duan": 62445.0,
   "serenity": 830.0,
   "druckenmiller": 50970.0,
-  "sentiment": 95950.0
+  "sentiment": 109035.0
  },
  "positions": [
   {
@@ -212,13 +212,6 @@
   },
   {
    "master": "sentiment",
-   "sym": "688392",
-   "shares": 1000,
-   "entry": 123.5,
-   "entry_date": "2026-12-03"
-  },
-  {
-   "master": "sentiment",
    "sym": "688311",
    "shares": 5900,
    "entry": 21.09,
@@ -258,6 +251,13 @@
    "shares": 2400,
    "entry": 52.87,
    "entry_date": "2026-12-10"
+  },
+  {
+   "master": "sentiment",
+   "sym": "300475",
+   "shares": 1100,
+   "entry": 110.65,
+   "entry_date": "2026-12-11"
   }
  ],
  "nav": [
@@ -2985,6 +2985,31 @@
    "master": "sentiment",
    "date": "2026-12-10",
    "nav": 869312.0
+  },
+  {
+   "master": "buffett",
+   "date": "2026-12-11",
+   "nav": 1092205.0
+  },
+  {
+   "master": "duan",
+   "date": "2026-12-11",
+   "nav": 1191310.0
+  },
+  {
+   "master": "serenity",
+   "date": "2026-12-11",
+   "nav": 669003.0
+  },
+  {
+   "master": "druckenmiller",
+   "date": "2026-12-11",
+   "nav": 568850.0
+  },
+  {
+   "master": "sentiment",
+   "date": "2026-12-11",
+   "nav": 871144.0
   }
  ],
  "trades": [
@@ -9006,6 +9031,26 @@
    "shares": 2400,
    "price": 52.87,
    "reason": "人形机器人是A股顶流题材,小盘+关节概念正中资金下怀。",
+   "src": "rule"
+  },
+  {
+   "date": "2026-12-11",
+   "master": "sentiment",
+   "side": "SELL",
+   "sym": "688392",
+   "shares": 1000,
+   "price": 134.8,
+   "reason": "持有满 5 个交易日,轮动纪律到点离场(+9.1%)",
+   "src": "rule"
+  },
+  {
+   "date": "2026-12-11",
+   "master": "sentiment",
+   "side": "BUY",
+   "sym": "300475",
+   "shares": 1100,
+   "price": 110.65,
+   "reason": "5日暴涨34.4%说明资金和情绪已从退潮切换回顺风。",
    "src": "rule"
   }
  ],

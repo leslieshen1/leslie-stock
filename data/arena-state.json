@@ -14026,9 +14026,159 @@
    "reason": "巴西重估这条线资金还在,不拥挤不冰点的温和顺风,没理由动。",
    "status": "pending",
    "note": ""
+  },
+  {
+   "id": 822,
+   "fill_date": "2026-12-11",
+   "master": "buffett",
+   "action": "HOLD",
+   "sym": "",
+   "reason": "手上这些都是我看得懂、愿意拿十年的生意,TSM、GOOG账面浮亏不改护城河,没理由在恐慌里卖掉优质资产。",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "id": 823,
+   "fill_date": "2026-12-11",
+   "master": "buffett",
+   "action": "BUY",
+   "sym": "GOOGM",
+   "reason": "底层就是Alphabet这门宽护城河生意,如今GOOG被市场打到成本价下方,正是为好生意付合理价的时候,我愿意加码。",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "id": 824,
+   "fill_date": "2026-12-11",
+   "master": "duan",
+   "action": "HOLD",
+   "sym": "",
+   "reason": "手里这四门生意我看了十几二十年,商业模式和文化都挑不出毛病,涨跌从来不是我卖的理由,拿着就行。",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "id": 825,
+   "fill_date": "2026-12-11",
+   "master": "serenity",
+   "action": "SELL",
+   "sym": "CORZ",
+   "reason": "-13%逼近止损、通电机柜叙事归通电机柜,但账面已伤且不是最硬四件套,先腾现金给更干净的瓶颈。",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "id": 826,
+   "fill_date": "2026-12-11",
+   "master": "serenity",
+   "action": "BUY",
+   "sym": "LEU",
+   "reason": "美国唯一持牌HALEU浓缩商,今日被错杀-8%盘前已企稳,每台SMR装料都走这条管,四件套齐,趁回撤加仓。",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "id": 827,
+   "fill_date": "2026-12-11",
+   "master": "serenity",
+   "action": "BUY",
+   "sym": "MIR",
+   "reason": "每座堆每台放疗都吃它的辐射检测BOM、验证周期长到换不掉,核复兴卡脖子单点,现价还没rerate干净。",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "id": 828,
+   "fill_date": "2026-12-11",
+   "master": "serenity",
+   "action": "HOLD",
+   "sym": "",
+   "reason": "PPTA/MP/SOLS/BLFS这些真瓶颈的回撤我不因贵不因拥挤割,方向性做多的是每台量产分一块。",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "id": 829,
+   "fill_date": "2026-12-11",
+   "master": "druckenmiller",
+   "action": "HOLD",
+   "sym": "",
+   "reason": "黄金这波央行扫货+实际利率见顶的大趋势正顺风,但盘前GFI/WPM/IAG/KGC已经集体跳涨3-4%,我不接最后一棒,等回落再上。",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "id": 830,
+   "fill_date": "2026-12-11",
+   "master": "druckenmiller",
+   "action": "BUY",
+   "sym": "META",
+   "reason": "AI+流动性主线里现金流最硬的旗舰,盘前+1.64%温和不疯,顺风不对称,我加这个β。",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "id": 831,
+   "fill_date": "2026-12-11",
+   "master": "druckenmiller",
+   "action": "SELL",
+   "sym": "BB",
+   "reason": "33%的利润已经吃到,黑莓不是宏观大趋势载体只是短线强马,动量一降我就兑现,换到真正顺风的头寸。",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "id": 832,
+   "fill_date": "2026-12-11",
+   "master": "sentiment",
+   "action": "HOLD",
+   "sym": "",
+   "reason": "BBD散户嫌弃、EM价值和股息钱在悄悄进,情绪冰点埋伏位,盘前翻红继续拿。",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "id": 833,
+   "fill_date": "2026-12-11",
+   "master": "sentiment",
+   "action": "HOLD",
+   "sym": "",
+   "reason": "ELPC民营化+高股息巴西重估这条线资金还在,盘口不拥挤,浮亏有限先放着。",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "id": 834,
+   "fill_date": "2026-12-11",
+   "master": "sentiment",
+   "action": "BUY",
+   "sym": "FINV",
+   "reason": "情绪长期趴冰点、拥挤度极低,回购分红真金白银往里送,今日才涨4.7%没过热,逆向小仓埋伏正是位置。",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "id": 835,
+   "fill_date": "2026-12-11",
+   "master": "sentiment",
+   "action": "BUY",
+   "sym": "DOCS",
+   "reason": "腰斩后情绪冰点、盘子不拥挤,盘前+2.36%聪明钱在低吸,这是进场位不是追高位。",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "id": 836,
+   "fill_date": "2026-12-11",
+   "master": "sentiment",
+   "action": "BUY",
+   "sym": "GENI",
+   "reason": "底部抬头、机构在加、不拥挤的小盘,资金边际在进、情绪偏暖远没狂热,盘前+7.21%顺势跟一程。",
+   "status": "pending",
+   "note": ""
   }
  ],
- "next_order_id": 822,
+ "next_order_id": 837,
  "notes": [
   {
    "date": "2026-06-12",

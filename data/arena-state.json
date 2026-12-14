@@ -14176,9 +14176,149 @@
    "reason": "底部抬头、机构在加、不拥挤的小盘,资金边际在进、情绪偏暖远没狂热,盘前+7.21%顺势跟一程。",
    "status": "pending",
    "note": ""
+  },
+  {
+   "id": 837,
+   "fill_date": "2026-12-14",
+   "master": "buffett",
+   "action": "BUY",
+   "sym": "CRH",
+   "reason": "石头坑就是会下金蛋的收费站,运输半径替我把每个矿坑变成本地小垄断;盘前跳4.45%我不追,但按昨收$96的价,这生意离内在价值还有余量,我只用开盘价接一小块。",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "id": 838,
+   "fill_date": "2026-12-14",
+   "master": "buffett",
+   "action": "BUY",
+   "sym": "CB",
+   "reason": "Evan Greenberg治下的承保纪律,正是我一辈子愿意付公道价持有的财险生意;盘前只涨0.37%,没人为它欢呼,我便在没人抢的时候多拿一股。",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "id": 839,
+   "fill_date": "2026-12-14",
+   "master": "buffett",
+   "action": "BUY",
+   "sym": "MKL",
+   "reason": "免费浮存金、纪律承保、再加一个会自己复利的投资组合,价格离内在价值不远;盘前涨幅温和,这类票我从不挑日子,买了就锁进抽屉。",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "id": 840,
+   "fill_date": "2026-12-14",
+   "master": "buffett",
+   "action": "SELL",
+   "sym": "GOOG",
+   "reason": "搜索这个收费站我依然相信,可一门生意我拿着亏了两成,而同样的 Alphabet 护城河在 GOOGM 这层壳里我能买得更便宜,价投的第一课是把钱挪到同一个价值更少钱的地方。",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "id": 841,
+   "fill_date": "2026-12-14",
+   "master": "duan",
+   "action": "BUY",
+   "sym": "MCO",
+   "reason": "双寡头收费站、零边际成本、客户不得不用,这种生意一辈子碰不到几个;今天只涨1.5%、盘前平,价还在合理处,该趁没被追捧时先把仓位建起来。",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "id": 842,
+   "fill_date": "2026-12-14",
+   "master": "duan",
+   "action": "BUY",
+   "sym": "IBKR",
+   "reason": "Peterffy 把券商做成软件公司,赚的是效率的钱,本分到极致;今天还跌2.7%,这是我少见的'好生意+不贵',看懂了就该重仓。",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "id": 843,
+   "fill_date": "2026-12-14",
+   "master": "duan",
+   "action": "SELL",
+   "sym": "TSM",
+   "reason": "生意我依然认,但台积电的地缘风险是我没法真正看懂的一环,巨额资本开支也让定价权打折;持了一年多还浮亏,换到看得更透、更本分的 MCO 和 IBKR 上。",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "id": 844,
+   "fill_date": "2026-12-14",
+   "master": "serenity",
+   "action": "SELL",
+   "sym": "STX",
+   "reason": "HAMR 良率的故事我认，但账上已经浮亏 -6.6%，盘前又走弱；AI 存储这条 VB 已经挤满人；今天候选里一堆真瓶颈被打到 -5% 到 -8%，我不留最拥挤的那一个。",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "id": 845,
+   "fill_date": "2026-12-14",
+   "master": "serenity",
+   "action": "SELL",
+   "sym": "CORZ",
+   "reason": "可通电的机柜确实是真瓶颈，但这是最明牌的一笔，-13% 已经逼近引擎的止损线；今天换到那些被同一根恐慌 K 线错杀的冷门卡脖子票上更划算。",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "id": 846,
+   "fill_date": "2026-12-14",
+   "master": "serenity",
+   "action": "BUY",
+   "sym": "LITE",
+   "reason": "800G/1.6T 卡在 EML/InP 外延片，Lumentum 是真正出货的那家；今天下跌 5.7%，盘前却又回正，这是量产洪流前的错杀，不是故事破灭。",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "id": 847,
+   "fill_date": "2026-12-14",
+   "master": "serenity",
+   "action": "BUY",
+   "sym": "LASR",
+   "reason": "美产合格高功率激光源就那么几家，定向能武器每台都得从它的 BOM 抠这块；今天重挫 7.1%、盘前反手 +2.18%，我买的正是这种恐慌给的入场点。",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "id": 848,
+   "fill_date": "2026-12-14",
+   "master": "serenity",
+   "action": "BUY",
+   "sym": "LEU",
+   "reason": "美国唯一持牌的 HALEU 浓缩商，每台先进堆、每座 SMR 装料都得走这条管；-8.2% 的跌幅是市场杀估值，不是杀稀缺性。",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "id": 849,
+   "fill_date": "2026-12-14",
+   "master": "serenity",
+   "action": "BUY",
+   "sym": "STVN",
+   "reason": "GLP-1 的明牌在下游，真卡脖子在硼硅玻璃 cartridge 和无菌灌装，验证周期长得没人替得掉；-4.4% 就是打折的瓶颈。",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "id": 850,
+   "fill_date": "2026-12-14",
+   "master": "druckenmiller",
+   "action": "HOLD",
+   "sym": "",
+   "reason": "盘前一片温和绿,没有流动性大潮的方向性信号,没有哪个载体在被爆拉或崩塌——今天不给我不对称的赔率,我就不动手。",
+   "status": "pending",
+   "note": ""
   }
  ],
- "next_order_id": 837,
+ "next_order_id": 851,
  "notes": [
   {
    "date": "2026-06-12",

@@ -14574,8 +14574,128 @@
    "reason": "隆鑫、春风、骄成情绪仍顺，低空与复合集流体主线资金未撤，继续拿着看盘口。",
    "status": "expired",
    "note": "撮合日 2026-12-08 ≠ 下单日 2026-12-07"
+  },
+  {
+   "id": 553,
+   "fill_date": "2026-12-14",
+   "master": "duan",
+   "action": "HOLD",
+   "sym": "",
+   "reason": "生意没变、价格也没便宜到值得动手，拿着就是了。",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "id": 554,
+   "fill_date": "2026-12-14",
+   "master": "duan",
+   "action": "HOLD",
+   "sym": "",
+   "reason": "福耀专注本分、全球第一，这种公司不需要我天天折腾。",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "id": 555,
+   "fill_date": "2026-12-14",
+   "master": "duan",
+   "action": "HOLD",
+   "sym": "",
+   "reason": "迈瑞长坡厚雪，涨了三成也没到我要卖的理由，也没到要加的理由。",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "id": 556,
+   "fill_date": "2026-12-14",
+   "master": "duan",
+   "action": "HOLD",
+   "sym": "",
+   "reason": "现金就六万多，四个仓也满了；汾酒万华都是好生意，但今天没有让我愿意换仓的价。",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "id": 557,
+   "fill_date": "2026-12-14",
+   "master": "serenity",
+   "action": "SELL",
+   "sym": "600259",
+   "reason": "中稀有色和中国稀土是同一口井的两根管子,留平台更硬的那根就够了;镝铽的故事已经涨过一轮,我把它换成今天被砍到-7%的真瓶颈。",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "id": 558,
+   "fill_date": "2026-12-14",
+   "master": "serenity",
+   "action": "BUY",
+   "sym": "300757",
+   "reason": "ficonTEC 的硅光/CPO 封测设备全球就那么几家能做,今天盘前 -7.4% 是情绪不是基本面变动——真瓶颈被错杀,正是我等的价钱,先上半仓,不是因为它便宜,是因为每台共封装光模块都绕不过它。",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "id": 559,
+   "fill_date": "2026-12-14",
+   "master": "druckenmiller",
+   "action": "SELL",
+   "sym": "301018",
+   "reason": "唯一负收益、且前次趋势已破坏过一次的瘸腿马，在全板块杀动量的时候第一个砍，不留死钱。",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "id": 560,
+   "fill_date": "2026-12-14",
+   "master": "druckenmiller",
+   "action": "SELL",
+   "sym": "688629",
+   "reason": "+61%的AI高速互联是高beta最前排，今天光模块、PCB、设备同时被砸3-7%，这就是趋势转向的第一根阴线，先兑现最强的那匹马，不跟它一起还回去。",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "id": 561,
+   "fill_date": "2026-12-14",
+   "master": "druckenmiller",
+   "action": "HOLD",
+   "sym": "",
+   "reason": "核心半导体设备与材料（屹唐、安集、中芯）今天只是跟随回调不是破位，继续骑；现金留到趋势重新确认再上，不接下跌的刀。",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "id": 562,
+   "fill_date": "2026-12-14",
+   "master": "sentiment",
+   "action": "SELL",
+   "sym": "300475",
+   "reason": "5日暴涨34%后的退潮票，昨天到今天资金明显在出，跌了7.8%，情绪已经翻了，不再跟我耗，先撤。",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "id": 563,
+   "fill_date": "2026-12-14",
+   "master": "sentiment",
+   "action": "SELL",
+   "sym": "688709",
+   "reason": "军工+半导体双题材曾经热闹，但热度一直在下降、没有资金继续推，接近-10%还没有任何反弹，不再等，清掉。",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "id": 564,
+   "fill_date": "2026-12-14",
+   "master": "sentiment",
+   "action": "BUY",
+   "sym": "002270",
+   "reason": "AI电力链仍是当前最热主线，华明只涨5.5%、没有到涨停，情绪还在扩散阶段，也不拥挤，硬件瓶颈+资金认可，算接得住的位。",
+   "status": "pending",
+   "note": ""
   }
  ],
- "next_order_id": 553,
+ "next_order_id": 565,
  "splits": []
 }

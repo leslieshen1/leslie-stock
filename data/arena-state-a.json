@@ -4,7 +4,7 @@
   "duan": 62445.0,
   "serenity": 2213.0,
   "druckenmiller": 40573.0,
-  "sentiment": 353512.0
+  "sentiment": 93024.0
  },
  "positions": [
   {
@@ -244,6 +244,20 @@
    "shares": 2800,
    "entry": 45.43,
    "entry_date": "2026-12-16"
+  },
+  {
+   "master": "sentiment",
+   "sym": "300946",
+   "shares": 3200,
+   "entry": 40.76,
+   "entry_date": "2026-12-17"
+  },
+  {
+   "master": "sentiment",
+   "sym": "601689",
+   "shares": 2400,
+   "entry": 54.19,
+   "entry_date": "2026-12-17"
   }
  ],
  "nav": [
@@ -3046,6 +3060,31 @@
    "master": "sentiment",
    "date": "2026-12-16",
    "nav": 876791.0
+  },
+  {
+   "master": "buffett",
+   "date": "2026-12-17",
+   "nav": 1112025.0
+  },
+  {
+   "master": "duan",
+   "date": "2026-12-17",
+   "nav": 1190186.0
+  },
+  {
+   "master": "serenity",
+   "date": "2026-12-17",
+   "nav": 671736.0
+  },
+  {
+   "master": "druckenmiller",
+   "date": "2026-12-17",
+   "nav": 549271.0
+  },
+  {
+   "master": "sentiment",
+   "date": "2026-12-17",
+   "nav": 877060.0
   }
  ],
  "trades": [
@@ -9248,6 +9287,26 @@
    "price": 45.43,
    "reason": "半导体小盘加游资偏好的弹性票,今天才涨4.7%还没到情绪顶点，属扩散段不是最后一棒，比那些已经贴近涨停的候选安全得多。",
    "src": "ai"
+  },
+  {
+   "date": "2026-12-17",
+   "master": "sentiment",
+   "side": "BUY",
+   "sym": "300946",
+   "shares": 3200,
+   "price": 40.76,
+   "reason": "机器人执行器 + 工业母机双热门标签,情绪热时资金愿意给溢价。",
+   "src": "rule"
+  },
+  {
+   "date": "2026-12-17",
+   "master": "sentiment",
+   "side": "BUY",
+   "sym": "601689",
+   "shares": 2400,
+   "price": 54.19,
+   "reason": "机器人执行器+特斯拉+小米,题材热但还没全民疯抢。",
+   "src": "rule"
   }
  ],
  "orders": [

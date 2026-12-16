@@ -2,9 +2,9 @@
  "cash": {
   "buffett": 56017.0,
   "duan": 62445.0,
-  "serenity": 830.0,
-  "druckenmiller": 50970.0,
-  "sentiment": 101133.0
+  "serenity": 2213.0,
+  "druckenmiller": 40573.0,
+  "sentiment": 353512.0
  },
  "positions": [
   {
@@ -113,13 +113,6 @@
    "entry_date": "2026-10-14"
   },
   {
-   "master": "druckenmiller",
-   "sym": "688506",
-   "shares": 200,
-   "entry": 253.23,
-   "entry_date": "2026-10-20"
-  },
-  {
    "master": "serenity",
    "sym": "688012",
    "shares": 200,
@@ -152,13 +145,6 @@
    "sym": "600259",
    "shares": 1100,
    "entry": 50.66,
-   "entry_date": "2026-11-19"
-  },
-  {
-   "master": "serenity",
-   "sym": "300408",
-   "shares": 800,
-   "entry": 66.88,
    "entry_date": "2026-11-19"
   },
   {
@@ -212,27 +198,6 @@
   },
   {
    "master": "sentiment",
-   "sym": "688311",
-   "shares": 5900,
-   "entry": 21.09,
-   "entry_date": "2026-12-08"
-  },
-  {
-   "master": "sentiment",
-   "sym": "603766",
-   "shares": 7400,
-   "entry": 16.89,
-   "entry_date": "2026-12-08"
-  },
-  {
-   "master": "druckenmiller",
-   "sym": "301018",
-   "shares": 900,
-   "entry": 69.65,
-   "entry_date": "2026-12-10"
-  },
-  {
-   "master": "sentiment",
    "sym": "301596",
    "shares": 2400,
    "entry": 52.87,
@@ -253,11 +218,32 @@
    "entry_date": "2026-12-15"
   },
   {
+   "master": "serenity",
+   "sym": "002050",
+   "shares": 1500,
+   "entry": 34.63,
+   "entry_date": "2026-12-16"
+  },
+  {
+   "master": "druckenmiller",
+   "sym": "301269",
+   "shares": 600,
+   "entry": 97.61,
+   "entry_date": "2026-12-16"
+  },
+  {
+   "master": "druckenmiller",
+   "sym": "002270",
+   "shares": 3000,
+   "entry": 20.61,
+   "entry_date": "2026-12-16"
+  },
+  {
    "master": "sentiment",
-   "sym": "301626",
-   "shares": 500,
-   "entry": 219.51,
-   "entry_date": "2026-12-15"
+   "sym": "688486",
+   "shares": 2800,
+   "entry": 45.43,
+   "entry_date": "2026-12-16"
   }
  ],
  "nav": [
@@ -3035,6 +3021,31 @@
    "master": "sentiment",
    "date": "2026-12-15",
    "nav": 874225.0
+  },
+  {
+   "master": "buffett",
+   "date": "2026-12-16",
+   "nav": 1113604.0
+  },
+  {
+   "master": "duan",
+   "date": "2026-12-16",
+   "nav": 1189245.0
+  },
+  {
+   "master": "serenity",
+   "date": "2026-12-16",
+   "nav": 668256.0
+  },
+  {
+   "master": "druckenmiller",
+   "date": "2026-12-16",
+   "nav": 555169.0
+  },
+  {
+   "master": "sentiment",
+   "date": "2026-12-16",
+   "nav": 876791.0
   }
  ],
  "trades": [
@@ -9137,6 +9148,106 @@
    "price": 219.51,
    "reason": "荣耀概念+AI散热+百元小盘,题材和资金高度共振。",
    "src": "rule"
+  },
+  {
+   "date": "2026-12-16",
+   "master": "serenity",
+   "side": "SELL",
+   "sym": "300408",
+   "shares": 800,
+   "price": 66.66,
+   "reason": "三环的MLCC陶瓷粉确实是隐形冠军,但它下游的洪流是温和的服务器用量增长,不是量产爆发;我宁可把这发子弹移到人形机器人那条正在放量的链上。",
+   "src": "ai"
+  },
+  {
+   "date": "2026-12-16",
+   "master": "serenity",
+   "side": "BUY",
+   "sym": "002050",
+   "shares": 1500,
+   "price": 34.63,
+   "reason": "Optimus 灵巧手已认证的精密阀件节点,全村就这一家有量产卡位,今天只涨1.3%,还在消息面没被抢完的pre-rerating位置——量产每台都要吃它的BOM,这才是我要的方向性做多。",
+   "src": "ai"
+  },
+  {
+   "date": "2026-12-16",
+   "master": "druckenmiller",
+   "side": "SELL",
+   "sym": "688506",
+   "shares": 200,
+   "price": 243.95,
+   "reason": "创新药出海不是今天流动性的风,价格-2.4%还贴着成本上方磨,趋势没劲——砍掉,把子弹换到真正在风口上的马。",
+   "src": "ai"
+  },
+  {
+   "date": "2026-12-16",
+   "master": "druckenmiller",
+   "side": "SELL",
+   "sym": "301018",
+   "shares": 900,
+   "price": 68.01,
+   "reason": "前一次逆风说修复了,现在又跌破成本,趋势没确认就是没确认——我的纪律是错了快砍,不等-10%机械止损来动手。",
+   "src": "ai"
+  },
+  {
+   "date": "2026-12-16",
+   "master": "druckenmiller",
+   "side": "BUY",
+   "sym": "301269",
+   "shares": 600,
+   "price": 97.61,
+   "reason": "新思、楷登被禁是可验证的硬催化,今天只涨0.6%等于还没被定价,买在启动前比追+3%的设备股赔率好太多。",
+   "src": "ai"
+  },
+  {
+   "date": "2026-12-16",
+   "master": "druckenmiller",
+   "side": "BUY",
+   "sym": "002270",
+   "shares": 3000,
+   "price": 20.61,
+   "reason": "AI数据中心电力+特高压+海外电网三股顺风叠一块,盘前还是绿的,这正是我要的不对称赔率——买没跑的,不买跑完的。",
+   "src": "ai"
+  },
+  {
+   "date": "2026-12-16",
+   "master": "sentiment",
+   "side": "SELL",
+   "sym": "688311",
+   "shares": 5900,
+   "price": 23.4,
+   "reason": "持有满 5 个交易日,轮动纪律到点离场(+11.0%)",
+   "src": "rule"
+  },
+  {
+   "date": "2026-12-16",
+   "master": "sentiment",
+   "side": "SELL",
+   "sym": "603766",
+   "shares": 7400,
+   "price": 17.82,
+   "reason": "持有满 5 个交易日,轮动纪律到点离场(+5.5%)",
+   "src": "rule"
+  },
+  {
+   "date": "2026-12-16",
+   "master": "sentiment",
+   "side": "SELL",
+   "sym": "301626",
+   "shares": 500,
+   "price": 219.31,
+   "reason": "全场普涨涨停它却独跌2%,这不是洗盘是资金在往外走,死水无资金就没戏,占着仓位不如腾出来。",
+   "src": "ai"
+  },
+  {
+   "date": "2026-12-16",
+   "master": "sentiment",
+   "side": "BUY",
+   "sym": "688486",
+   "shares": 2800,
+   "price": 45.43,
+   "reason": "半导体小盘加游资偏好的弹性票,今天才涨4.7%还没到情绪顶点，属扩散段不是最后一棒，比那些已经贴近涨停的候选安全得多。",
+   "src": "ai"
   }
  ],
  "orders": [
@@ -14787,7 +14898,7 @@
    "action": "HOLD",
    "sym": "",
    "reason": "茅台这种生意,拿十年我都不心慌,一天的开盘价跟我没关系,不动。",
-   "status": "pending",
+   "status": "filled",
    "note": ""
   },
   {
@@ -14797,7 +14908,7 @@
    "action": "HOLD",
    "sym": "",
    "reason": "五粮液是行业老二里的确定性,赚得慢一点但睡得着,没必要为了换仓去折腾。",
-   "status": "pending",
+   "status": "filled",
    "note": ""
   },
   {
@@ -14807,7 +14918,7 @@
    "action": "HOLD",
    "sym": "",
    "reason": "福耀专注本分、全球第一,曹德旺做事我放心,这种公司我卖出去就买不回来了。",
-   "status": "pending",
+   "status": "filled",
    "note": ""
   },
   {
@@ -14817,7 +14928,7 @@
    "action": "HOLD",
    "sym": "",
    "reason": "迈瑞长坡厚雪,看得懂的平台型生意,贵是我当年就认了的,今天不因为贵了才卖。",
-   "status": "pending",
+   "status": "filled",
    "note": ""
   },
   {
@@ -14827,7 +14938,7 @@
    "action": "SELL",
    "sym": "300408",
    "reason": "三环的MLCC陶瓷粉确实是隐形冠军,但它下游的洪流是温和的服务器用量增长,不是量产爆发;我宁可把这发子弹移到人形机器人那条正在放量的链上。",
-   "status": "pending",
+   "status": "filled",
    "note": ""
   },
   {
@@ -14837,7 +14948,7 @@
    "action": "BUY",
    "sym": "002050",
    "reason": "Optimus 灵巧手已认证的精密阀件节点,全村就这一家有量产卡位,今天只涨1.3%,还在消息面没被抢完的pre-rerating位置——量产每台都要吃它的BOM,这才是我要的方向性做多。",
-   "status": "pending",
+   "status": "filled",
    "note": ""
   },
   {
@@ -14847,7 +14958,7 @@
    "action": "HOLD",
    "sym": "",
    "reason": "兆威已经+58%,但它是Optimus灵巧手齿轮的结构件真瓶颈,我从不因为'涨过了'砍掉真瓶颈,只砍假瓶颈;剩下的仓位一个不动。",
-   "status": "pending",
+   "status": "filled",
    "note": ""
   },
   {
@@ -14857,7 +14968,7 @@
    "action": "SELL",
    "sym": "688506",
    "reason": "创新药出海不是今天流动性的风,价格-2.4%还贴着成本上方磨,趋势没劲——砍掉,把子弹换到真正在风口上的马。",
-   "status": "pending",
+   "status": "filled",
    "note": ""
   },
   {
@@ -14867,7 +14978,7 @@
    "action": "SELL",
    "sym": "301018",
    "reason": "前一次逆风说修复了,现在又跌破成本,趋势没确认就是没确认——我的纪律是错了快砍,不等-10%机械止损来动手。",
-   "status": "pending",
+   "status": "filled",
    "note": ""
   },
   {
@@ -14877,7 +14988,7 @@
    "action": "BUY",
    "sym": "301269",
    "reason": "新思、楷登被禁是可验证的硬催化,今天只涨0.6%等于还没被定价,买在启动前比追+3%的设备股赔率好太多。",
-   "status": "pending",
+   "status": "filled",
    "note": ""
   },
   {
@@ -14887,7 +14998,7 @@
    "action": "BUY",
    "sym": "002270",
    "reason": "AI数据中心电力+特高压+海外电网三股顺风叠一块,盘前还是绿的,这正是我要的不对称赔率——买没跑的,不买跑完的。",
-   "status": "pending",
+   "status": "filled",
    "note": ""
   },
   {
@@ -14897,7 +15008,7 @@
    "action": "SELL",
    "sym": "301626",
    "reason": "全场普涨涨停它却独跌2%,这不是洗盘是资金在往外走,死水无资金就没戏,占着仓位不如腾出来。",
-   "status": "pending",
+   "status": "filled",
    "note": ""
   },
   {
@@ -14907,7 +15018,7 @@
    "action": "BUY",
    "sym": "688486",
    "reason": "半导体小盘加游资偏好的弹性票,今天才涨4.7%还没到情绪顶点，属扩散段不是最后一棒，比那些已经贴近涨停的候选安全得多。",
-   "status": "pending",
+   "status": "filled",
    "note": ""
   }
  ],

@@ -14446,9 +14446,259 @@
    "reason": "BBD盘前+0.84%虽略跑输纳指,但价值/高股息资金那条线没走,冰点埋伏位继续拿;ORLA、DRUG盘前已跳空+5%以上,是接最后一棒的位置,放过。",
    "status": "pending",
    "note": ""
+  },
+  {
+   "id": 864,
+   "fill_date": "2026-12-17",
+   "master": "buffett",
+   "action": "HOLD",
+   "sym": "",
+   "reason": "八个位置已经是满的，今早又是纳指领涨2%的普涨盘，我手里每一门生意都没变坏，何必在这个时点为了行动而行动。TSM盘前跳5%更不是加仓的地方，我只在别人恐慌时才伸手。",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "id": 865,
+   "fill_date": "2026-12-17",
+   "master": "duan",
+   "action": "HOLD",
+   "sym": "",
+   "reason": "这四门生意我都看懂了，商业模式没变坏，文化也没有走偏，凭股价跌了就卖，那就不是我了。",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "id": 866,
+   "fill_date": "2026-12-17",
+   "master": "duan",
+   "action": "HOLD",
+   "sym": "",
+   "reason": "台积电今天盘前回涨5%，我买的是它十年后还是全世界最强的代工厂，成本是408还是333并不影响这门生意本身。",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "id": 867,
+   "fill_date": "2026-12-17",
+   "master": "duan",
+   "action": "HOLD",
+   "sym": "",
+   "reason": "Costco、VeriSign、苹果都是放着让我睡得着的生意，既然没看错，就不要自己找理由去动它。",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "id": 868,
+   "fill_date": "2026-12-17",
+   "master": "duan",
+   "action": "HOLD",
+   "sym": "",
+   "reason": "候选里ASML盘前大涨4.5%，我不想在它大涨时追高；不是它们不够好，是我今天没必要买，空着现金也是一种持仓。",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "id": 869,
+   "fill_date": "2026-12-17",
+   "master": "serenity",
+   "action": "BUY",
+   "sym": "LEU",
+   "reason": "美国唯一持牌 HALEU 浓缩商，每一台先进堆/SMR 装料都得从这根管子里走，而它今天盘前还跌着 0.8%，没被爆拉，正是瓶颈狙击手该接的位置——不是追高，是趁别人还没反应过来。",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "id": 870,
+   "fill_date": "2026-12-17",
+   "master": "serenity",
+   "action": "BUY",
+   "sym": "KTOS",
+   "reason": "市场去追花哨的 Valkyrie，我买的是那台没人愿意做的小涡喷发动机——巡航导弹和攻击型无人机的真实卡脖子环节，产能就在它手里；盘前 -2.95% 给了一个不接最后一棒的上车点。",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "id": 871,
+   "fill_date": "2026-12-17",
+   "master": "serenity",
+   "action": "HOLD",
+   "sym": "",
+   "reason": "盘前 +11% 是 HAMR 良率和近线大容量盘的瓶颈终于被兑现，方向性多头的第一天定价，不下车。",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "id": 872,
+   "fill_date": "2026-12-17",
+   "master": "serenity",
+   "action": "HOLD",
+   "sym": "",
+   "reason": "+6.5% 只是市场开始认数据中心光互联的玻璃与光纤瓶颈，hyperscaler capex 的钱还在往这条链上灌。",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "id": 873,
+   "fill_date": "2026-12-17",
+   "master": "serenity",
+   "action": "HOLD",
+   "sym": "",
+   "reason": "+40% 的老仓，每一支获批的细胞/基因疗法都得在它的保存液里活着，换料要重做监管验证——这种验证周期没被推翻之前，涨了也不卖。",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "id": 874,
+   "fill_date": "2026-12-17",
+   "master": "serenity",
+   "action": "HOLD",
+   "sym": "",
+   "reason": "美国本土唯一可许可的锑源，中国掐出口，每一发穿甲弹和夜视都吃它的 BOM，-13.7% 是价格不是逻辑。",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "id": 875,
+   "fill_date": "2026-12-17",
+   "master": "serenity",
+   "action": "HOLD",
+   "sym": "",
+   "reason": "ex-China 稀土唯一垂直一体化，瓶颈没变，回撤只是量产节奏在磨。",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "id": 876,
+   "fill_date": "2026-12-17",
+   "master": "serenity",
+   "action": "HOLD",
+   "sym": "",
+   "reason": "AI 算力卡在可通电的机柜上，它攥着已并网的兆瓦和长约——明牌底下才是真瓶颈。",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "id": 877,
+   "fill_date": "2026-12-17",
+   "master": "serenity",
+   "action": "HOLD",
+   "sym": "",
+   "reason": "同时卡住氟源、低 GWP 制冷剂和电子级含氟材料，上游含氟瓶颈逻辑未被推翻。",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "id": 878,
+   "fill_date": "2026-12-17",
+   "master": "serenity",
+   "action": "HOLD",
+   "sym": "",
+   "reason": "磷光发光材料的独家卡脖子点，每块 OLED 屏的 BOM 都得分它一块，四件套还齐着。",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "id": 879,
+   "fill_date": "2026-12-17",
+   "master": "druckenmiller",
+   "action": "SELL",
+   "sym": "TENB",
+   "reason": "我自己都说动量在降温了——大盘涨近2%、它盘前还翻绿,相对强度没了就是没风,资金要去骑更快的马,错了就砍。",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "id": 880,
+   "fill_date": "2026-12-17",
+   "master": "druckenmiller",
+   "action": "BUY",
+   "sym": "META",
+   "reason": "纳指盘前+1.98%,风险偏好回来了,AI+流动性这条最大的叙事里,现金流最硬、弹性最足、还能自己印钞养军备的旗舰就是它,盘前+3%是确认不是透支,我上。",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "id": 881,
+   "fill_date": "2026-12-17",
+   "master": "druckenmiller",
+   "action": "BUY",
+   "sym": "AVGO",
+   "reason": "定制ASIC是这轮AI资本开支主跑道最直接的兑现口,评分85、盘前+3%,趋势、叙事、价格三条线同向,这种不对称我骑整仓。",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "id": 882,
+   "fill_date": "2026-12-17",
+   "master": "druckenmiller",
+   "action": "BUY",
+   "sym": "APP",
+   "reason": "AI+数字广告的高beta纯软件载体,盘前+3.6%的强度说明动量资金在往里挤,我要弹性时这就是那匹马。",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "id": 883,
+   "fill_date": "2026-12-17",
+   "master": "druckenmiller",
+   "action": "HOLD",
+   "sym": "",
+   "reason": "TLN的AI电力短缺主线没变,盘前还在涨,趋势在就不动。",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "id": 884,
+   "fill_date": "2026-12-17",
+   "master": "druckenmiller",
+   "action": "HOLD",
+   "sym": "",
+   "reason": "BB浮盈42%,赢家不主动下车,趋势没拐就让它跑。",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "id": 885,
+   "fill_date": "2026-12-17",
+   "master": "druckenmiller",
+   "action": "HOLD",
+   "sym": "",
+   "reason": "SEZL业绩催化+动量共振,盘前+3.6%,留。",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "id": 886,
+   "fill_date": "2026-12-17",
+   "master": "druckenmiller",
+   "action": "HOLD",
+   "sym": "",
+   "reason": "LLY是结构性趋势没错,但今天盘前-1.2%落后大盘,我先拿着看一天,连续相对弱再砍。",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "id": 887,
+   "fill_date": "2026-12-17",
+   "master": "sentiment",
+   "action": "HOLD",
+   "sym": "",
+   "reason": "BBD 盘前+3.46%，是新兴市场资金随风险偏好回暖时的顺风；它成本$2.55、仍亏6.3%，还没到情绪从冰点转暖、资金回流确认的阶段，因此不卖，也不加。",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "id": 888,
+   "fill_date": "2026-12-17",
+   "master": "sentiment",
+   "action": "HOLD",
+   "sym": "",
+   "reason": "ELPC 盘前只+0.19%，在大盘纳指+1.98%里明显掉队，这是资金没在进；死水无资金，但也没到情绪冰点、要卖出的程度，先拿着看巴西重估这条线有没有量。",
+   "status": "pending",
+   "note": ""
   }
  ],
- "next_order_id": 864,
+ "next_order_id": 889,
  "notes": [
   {
    "date": "2026-06-12",

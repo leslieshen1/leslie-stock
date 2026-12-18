@@ -14696,9 +14696,229 @@
    "reason": "ELPC 盘前只+0.19%，在大盘纳指+1.98%里明显掉队，这是资金没在进；死水无资金，但也没到情绪冰点、要卖出的程度，先拿着看巴西重估这条线有没有量。",
    "status": "pending",
    "note": ""
+  },
+  {
+   "id": 889,
+   "fill_date": "2026-12-18",
+   "master": "buffett",
+   "action": "HOLD",
+   "sym": "",
+   "reason": "TSM 的定价权和客户黏性没有任何变化，盘前 +7% 只是市场比价，我不会因为别人喊价而卖出一门我打算持有十年的生意。",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "id": 890,
+   "fill_date": "2026-12-18",
+   "master": "buffett",
+   "action": "HOLD",
+   "sym": "",
+   "reason": "VRSN 是那座装了收费闸门的桥，盘前小跌不构成任何理由，桥上的车流和涨价条款都还在。",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "id": 891,
+   "fill_date": "2026-12-18",
+   "master": "buffett",
+   "action": "HOLD",
+   "sym": "",
+   "reason": "ACGL 的承保纪律依旧，盘前的波动改变不了浮存金的价值，我不动。",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "id": 892,
+   "fill_date": "2026-12-18",
+   "master": "buffett",
+   "action": "HOLD",
+   "sym": "",
+   "reason": "BLK 的轻资产和 AUM 滚雪球依旧，今天反正也只涨了不到一个点，没什么可做的。",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "id": 893,
+   "fill_date": "2026-12-18",
+   "master": "buffett",
+   "action": "HOLD",
+   "sym": "",
+   "reason": "GOOG 是我愿意持有二十年的收费站，浮亏是市场给它的价格标签，不是生意本身的变化——我不会在 -26% 卖出这门生意。",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "id": 894,
+   "fill_date": "2026-12-18",
+   "master": "buffett",
+   "action": "HOLD",
+   "sym": "",
+   "reason": "ZTS 在动物健康上的位置没变，兽医和宠物主人换不了处方，我拿它就像拿一辈子。",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "id": 895,
+   "fill_date": "2026-12-18",
+   "master": "buffett",
+   "action": "HOLD",
+   "sym": "",
+   "reason": "META 这台拍卖机器照常在收税，涨了我不追加，也不会为了三个多点就把它卖掉。",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "id": 896,
+   "fill_date": "2026-12-18",
+   "master": "buffett",
+   "action": "HOLD",
+   "sym": "",
+   "reason": "PEP 的货架位置还在，Frito-Lay 的生意没有变化，小幅盘前波动对我没意义。",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "id": 897,
+   "fill_date": "2026-12-18",
+   "master": "buffett",
+   "action": "HOLD",
+   "sym": "",
+   "reason": "今天整个市场开盘前就跳了 3% 到 4%，我在这种集体亢奋的报价里买任何东西都是在付蠢价；COST 在 $1013 依然是我只配坐着看的价，其余候选也普遍被这一波情绪抬高了。宁可空着现金等一个更好的出价，也不追这一根跳空。",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "id": 898,
+   "fill_date": "2026-12-18",
+   "master": "duan",
+   "action": "HOLD",
+   "sym": "",
+   "reason": "Costco 还是那个 Costco，会员费模式十年不变，今天涨 0.6% 跟我没关系，不卖。",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "id": 899,
+   "fill_date": "2026-12-18",
+   "master": "duan",
+   "action": "HOLD",
+   "sym": "",
+   "reason": "TSM 成本 408，现在 333，盘前 +7% 也不会让我动：这家公司替全世界做制程，跌下来是市场的事，生意没变，不卖也不追。",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "id": 900,
+   "fill_date": "2026-12-18",
+   "master": "duan",
+   "action": "HOLD",
+   "sym": "",
+   "reason": "VeriSign 涨 1% 跌 1% 都无所谓，合同还在自动涨价，我买的是那份合同，不是今天的报价。",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "id": 901,
+   "fill_date": "2026-12-18",
+   "master": "duan",
+   "action": "HOLD",
+   "sym": "",
+   "reason": "苹果生态没变，用户还在用，文化还是本分，盘前那点涨幅不值得我拿它换任何东西。",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "id": 902,
+   "fill_date": "2026-12-18",
+   "master": "serenity",
+   "action": "BUY",
+   "sym": "STVN",
+   "reason": "GLP-1 这波量产的明牌在礼来诺和身上，真正被卡住的是高硼硅卡式瓶和无菌灌装产能，而 STVN 就坐在这道瓶颈上；今天全市场盘前涨了四个多点，它盘前反而 -0.81%，说明市场还没把它当成反弹受益股来追，这正是我要的未被发现阶段，不必为今天的情绪多付溢价。",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "id": 903,
+   "fill_date": "2026-12-18",
+   "master": "serenity",
+   "action": "HOLD",
+   "sym": "",
+   "reason": "STX +11%、GLW +6%、SOLS +4% 是持仓的收获，不是加仓的理由；LITE +10.9%、LPTH +10.7%、LEU +7.1% 则是今天容易被情绪推高的票，一个都不追，保留 $62k 现金等回落。",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "id": 904,
+   "fill_date": "2026-12-18",
+   "master": "druckenmiller",
+   "action": "SELL",
+   "sym": "TENB",
+   "reason": "动量只剩+5.7%却还在回暖的盘面里占着仓位，趋势没坏但弹性已经掉了，把它换成今天真正领跑的高beta马，这就是机会成本。",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "id": 905,
+   "fill_date": "2026-12-18",
+   "master": "druckenmiller",
+   "action": "BUY",
+   "sym": "META",
+   "reason": "评分88的旗舰，+3.82%的盘前涨幅不算失控，是流动性大潮里现金流最硬、还能自融资金的AI载体。",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "id": 906,
+   "fill_date": "2026-12-18",
+   "master": "druckenmiller",
+   "action": "BUY",
+   "sym": "AVGO",
+   "reason": "定制ASIC这条跑道今天被资金确认，+7.87%是机构在抬轿而不是散户在追，AI资本开支是这轮最大的流动性叙事，我骑它。",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "id": 907,
+   "fill_date": "2026-12-18",
+   "master": "druckenmiller",
+   "action": "BUY",
+   "sym": "NRG",
+   "reason": "AI耗电这条曲线和TLN同一个宏观源头，+2.23%就算了，赔率还站在我这边，集中在上行斜率最陡的地方。",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "id": 908,
+   "fill_date": "2026-12-18",
+   "master": "sentiment",
+   "action": "HOLD",
+   "sym": "",
+   "reason": "BBD 还是那个没人愿意碰的巴西破银行,但今早全市场风险偏好回暖,EM 和高股息资金顺势抬了一把,盘前 +3.35% 说明钱在进不是在跑,冰点埋伏位没变,继续拿。",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "id": 909,
+   "fill_date": "2026-12-18",
+   "master": "sentiment",
+   "action": "HOLD",
+   "sym": "",
+   "reason": "ELPC 的民营化和高股息这条线,盘口依旧温和顺风,不拥挤也不狂热,今天普涨行情里它只涨 +2.24%,说明还没被热钱盯上,正好,拿着。",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "id": 910,
+   "fill_date": "2026-12-18",
+   "master": "sentiment",
+   "action": "BUY",
+   "sym": "ENTG",
+   "reason": "半导体材料这条线的资金是持续流入而不是一日游,机构持仓稳、情绪温和偏多远没到全员喊单的拥挤顶,盘前 +6.75% 只是跟上指数 β 的涨幅,不是爆拉最后一棒,这是今天唯一我愿意在开盘前动手的位置。",
+   "status": "pending",
+   "note": ""
   }
  ],
- "next_order_id": 889,
+ "next_order_id": 911,
  "notes": [
   {
    "date": "2026-06-12",

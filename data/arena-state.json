@@ -14916,9 +14916,169 @@
    "reason": "半导体材料这条线的资金是持续流入而不是一日游,机构持仓稳、情绪温和偏多远没到全员喊单的拥挤顶,盘前 +6.75% 只是跟上指数 β 的涨幅,不是爆拉最后一棒,这是今天唯一我愿意在开盘前动手的位置。",
    "status": "pending",
    "note": ""
+  },
+  {
+   "id": 911,
+   "fill_date": "2026-12-21",
+   "master": "buffett",
+   "action": "HOLD",
+   "sym": "",
+   "reason": "八仓已满，现金只留三万六；盘前全线涨1.5%，我手里的好生意没有一门跌到值得加码、也没有一门贵到该卖掉——今天最好的操作就是不操作。",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "id": 912,
+   "fill_date": "2026-12-21",
+   "master": "duan",
+   "action": "HOLD",
+   "sym": "",
+   "reason": "Costco 这种生意我买了就没打算卖,盘前涨两个点跟我没关系,不动。",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "id": 913,
+   "fill_date": "2026-12-21",
+   "master": "duan",
+   "action": "HOLD",
+   "sym": "",
+   "reason": "台积电跌了18%又怎样,它还是全世界最好的制程,好生意打折的时候是拿着不是砍。",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "id": 914,
+   "fill_date": "2026-12-21",
+   "master": "duan",
+   "action": "HOLD",
+   "sym": "",
+   "reason": "VeriSign 什么都不用做就能收钱,这种公司我一年也不会看它一眼股价,继续拿。",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "id": 915,
+   "fill_date": "2026-12-21",
+   "master": "duan",
+   "action": "HOLD",
+   "sym": "",
+   "reason": "苹果的生态和本分我看懂了,涨跌都是市场的情绪,不折腾。",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "id": 916,
+   "fill_date": "2026-12-21",
+   "master": "serenity",
+   "action": "BUY",
+   "sym": "STVN",
+   "reason": "GLP-1 放量真正卡住的是高质量硼硅玻璃卡式瓶和无菌灌装产能，这条管子扩产要过药监验证，替不掉；盘前只涨 +0.41%，没被今天的风险偏好行情拉走，是候选里唯一还在 pre-rerating、没人抢的瓶颈位，按 9.5% NAV 上整仓。",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "id": 917,
+   "fill_date": "2026-12-21",
+   "master": "serenity",
+   "action": "HOLD",
+   "sym": "",
+   "reason": "CORZ +8.24%、MP +5.75% 都是超卖反抽，LIVING 在已并网兆瓦和稀土分离产能上，不在这根 K 线里换手；PPTA -3.49% 是穿甲弹锑源的错杀，机械止损自会处理，我不手动砍。",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "id": 918,
+   "fill_date": "2026-12-21",
+   "master": "serenity",
+   "action": "HOLD",
+   "sym": "",
+   "reason": "BLFS、SOLS、OLED、GLW、STX 的卡脖子逻辑一条都没被推翻，只是估值在磨底，盘前不动就是不动——瓶颈股不需要靠交易证明信念。",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "id": 919,
+   "fill_date": "2026-12-21",
+   "master": "serenity",
+   "action": "HOLD",
+   "sym": "",
+   "reason": "候选里 AMPX +13.86%、ASPI +9.77%、LEU +7.53% 都是盘前爆拉的明牌抢筹，LEU 是好管子但今天的价是接最后一棒的位置，宁可空着等回落。",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "id": 920,
+   "fill_date": "2026-12-21",
+   "master": "druckenmiller",
+   "action": "SELL",
+   "sym": "LLY",
+   "reason": "全场风险偏好回归、纳指盘前+1.57%，它却盘前-0.75%，相对强度掉了，肥胖症这条线的动量边际已经不在我这——错了就砍，钱换到顺风最猛的载具上。",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "id": 921,
+   "fill_date": "2026-12-21",
+   "master": "druckenmiller",
+   "action": "BUY",
+   "sym": "AVGO",
+   "reason": "今天这盘交易的是利率恐惧退潮、高β重新定价，AI capex 是最大的流动性叙事，Broadcom 是定制 ASIC 主跑道上弹性最高、盘前只+0.51%还没被追高的干净载体，赔率不对称。",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "id": 922,
+   "fill_date": "2026-12-21",
+   "master": "druckenmiller",
+   "action": "BUY",
+   "sym": "META",
+   "reason": "风险偏好回来了就要买能自己印钞养 AI 军备的超级旗舰，盘前+1.23%不算爆拉，流动性最好、β最足，是我表达这波流动性顺风的首选马。",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "id": 923,
+   "fill_date": "2026-12-21",
+   "master": "druckenmiller",
+   "action": "HOLD",
+   "sym": "",
+   "reason": "TLN 盘前+5.02%继续骑 AI 电力短缺，BB、SEZL、TENB 都在盘前爆拉，趋势在就不动手，让利润跑。",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "id": 924,
+   "fill_date": "2026-12-21",
+   "master": "sentiment",
+   "action": "SELL",
+   "sym": "ELPC",
+   "reason": "盘前还在-0.95%往下滑，巴西这条线根本没有资金流入的迹象，拿着它就是浪费机会，我宁愿换成有资金流的方向。",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "id": 925,
+   "fill_date": "2026-12-21",
+   "master": "sentiment",
+   "action": "BUY",
+   "sym": "ENTG",
+   "reason": "昨天+12.2%今天盘前反而-0.94%，这是资金在消化获利盘而不是在跑路，半导体材料这条线上的机构资金还在流入，情绪只是温和偏多，没到拥挤的程度，回踩就是我的入场位。",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "id": 926,
+   "fill_date": "2026-12-21",
+   "master": "sentiment",
+   "action": "BUY",
+   "sym": "STM",
+   "reason": "车规去库存让情绪落到悲观一侧，卖方一片下调，机构也低配，盘前+1.27%说明有资金在反着买，正是冰点转向初期的埋伏位置；但这是逆向操作，一旦不对我会立刻退出。",
+   "status": "pending",
+   "note": ""
   }
  ],
- "next_order_id": 911,
+ "next_order_id": 927,
  "notes": [
   {
    "date": "2026-06-12",

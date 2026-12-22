@@ -15076,9 +15076,189 @@
    "reason": "车规去库存让情绪落到悲观一侧，卖方一片下调，机构也低配，盘前+1.27%说明有资金在反着买，正是冰点转向初期的埋伏位置；但这是逆向操作，一旦不对我会立刻退出。",
    "status": "pending",
    "note": ""
+  },
+  {
+   "id": 927,
+   "fill_date": "2026-12-22",
+   "master": "buffett",
+   "action": "HOLD",
+   "sym": "",
+   "reason": "八仓已满，钱也只剩三万多，我没有任何理由在今天盘前卖掉一座收费桥去换另一座——尤其是候选里最想买的Costco还挂着一千多美元，好生意、蠢价格，我宁可坐着。",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "id": 928,
+   "fill_date": "2026-12-22",
+   "master": "duan",
+   "action": "HOLD",
+   "sym": "",
+   "reason": "Costco 把省下的钱还给顾客、自己只赚会员费，这门生意我看了二十年也没挑出毛病，盘前跌 1% 就更不用动。",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "id": 929,
+   "fill_date": "2026-12-22",
+   "master": "duan",
+   "action": "HOLD",
+   "sym": "",
+   "reason": "台积电亏 18% 只是价格的事，不是生意的事；它替全世界做最难的活，别人还替它养客户，这种事我不看股价看十年。",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "id": 930,
+   "fill_date": "2026-12-22",
+   "master": "duan",
+   "action": "HOLD",
+   "sym": "",
+   "reason": "VeriSign 什么都不用做就能收钱，还能按合同涨价，这种生意买到了就不该想着卖。",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "id": 931,
+   "fill_date": "2026-12-22",
+   "master": "duan",
+   "action": "HOLD",
+   "sym": "",
+   "reason": "苹果的生态和用户体验本分到极致，贵一点我从来不在乎，也不会因为盘前涨 1% 就手痒。",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "id": 932,
+   "fill_date": "2026-12-22",
+   "master": "serenity",
+   "action": "SELL",
+   "sym": "CORZ",
+   "reason": "已并网兆瓦是真瓶颈，但盘前再砸 -5.35%、现价贴着成本线往下走，这明显是资金在往外撤，不是错杀反抽；先腾出现金，把子弹换成还没被重估的瓶口。",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "id": 933,
+   "fill_date": "2026-12-22",
+   "master": "serenity",
+   "action": "BUY",
+   "sym": "MIR",
+   "reason": "核复兴+放疗的检测 BOM 单点，验证周期长到没人替得掉，每座堆、每条 SMR 都要过它的探测器；盘前只 +2%，机构还没把这条冷门线推成明牌，仍处于 pre-rerating 阶段。",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "id": 934,
+   "fill_date": "2026-12-22",
+   "master": "serenity",
+   "action": "BUY",
+   "sym": "PI",
+   "reason": "RAIN RFID 端点芯片是每个被数字化量产的商品必吃的一颗 BOM，下游零售物流医药放量在即；今天盘前 -1.32% 是回踩不是崩，正好是小盘瓶颈被我捡到便宜价的位置。",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "id": 935,
+   "fill_date": "2026-12-22",
+   "master": "druckenmiller",
+   "action": "SELL",
+   "sym": "SEZL",
+   "reason": "盘前-6.42%，昨日靠动量撑起来的强马今天直接变脸，趋势已转、流动性在往外跑——错了就砍，不等它跌到机械止损。",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "id": 936,
+   "fill_date": "2026-12-22",
+   "master": "druckenmiller",
+   "action": "BUY",
+   "sym": "AVGO",
+   "reason": "AI资本开支是这轮最大的流动性叙事，盘前+2.42%不算追高，定制ASIC这条主跑道弹性最干净的载体，NVDA拥挤了，这里赔率还不对称。",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "id": 937,
+   "fill_date": "2026-12-22",
+   "master": "druckenmiller",
+   "action": "BUY",
+   "sym": "META",
+   "reason": "风险偏好回来时，资金先买能自己印钞养AI军备的超级旗舰，盘前只+1.41%，载体最硬、弹性足，正好补我砍掉SEZL空出来的仓位。",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "id": 938,
+   "fill_date": "2026-12-22",
+   "master": "druckenmiller",
+   "action": "HOLD",
+   "sym": "",
+   "reason": "TLN盘前+3.17%，AI电力短缺这条宏观主线还在加速，我骑着的马还在跑，不动。",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "id": 939,
+   "fill_date": "2026-12-22",
+   "master": "druckenmiller",
+   "action": "HOLD",
+   "sym": "",
+   "reason": "BB盘前+5.27%、浮盈42%，动量最强的一匹，让利润奔跑，等它自己转势再说。",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "id": 940,
+   "fill_date": "2026-12-22",
+   "master": "druckenmiller",
+   "action": "HOLD",
+   "sym": "",
+   "reason": "TENB盘前-2.69%、动量降温，仓位已收回标准档，先看它守不守得住，不急着加也不急着砍。",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "id": 941,
+   "fill_date": "2026-12-22",
+   "master": "druckenmiller",
+   "action": "HOLD",
+   "sym": "",
+   "reason": "VKTX盘前-27.72%，这是断头铡刀不是回调，逆流动性的刀我不接；LLY是慢趋势，盘前持平，继续骑。",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "id": 942,
+   "fill_date": "2026-12-22",
+   "master": "sentiment",
+   "action": "BUY",
+   "sym": "STM",
+   "reason": "车规芯片的情绪被库存利空压到悲观一侧,卖方集体下调、机构低配,这正是情绪冰点的反向埋伏位;昨天+9.7%只是第一根修复K线,盘前几乎没动(+0.08%),资金还没拥挤,我买的是情绪由冰点转为修复的这段,不是追高。",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "id": 943,
+   "fill_date": "2026-12-22",
+   "master": "sentiment",
+   "action": "BUY",
+   "sym": "TXG",
+   "reason": "情绪从冰点修复到顺风区间,资金关注度回来了,但还没到全网喊单的极端拥挤;盘前+2.47%温和跟涨,不是最后一棒,先上一仓,情绪一旦转头就砍。",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "id": 944,
+   "fill_date": "2026-12-22",
+   "master": "sentiment",
+   "action": "HOLD",
+   "sym": "",
+   "reason": "BBD、ELPC 都是巴西高股息和民营化线,盘前分别+1.62%、+3.27%,资金没走,只是情绪冰点还没反转;不动,让-7%机械止损替我兜底。",
+   "status": "pending",
+   "note": ""
   }
  ],
- "next_order_id": 927,
+ "next_order_id": 945,
  "notes": [
   {
    "date": "2026-06-12",

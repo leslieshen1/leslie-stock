@@ -1,10 +1,10 @@
 {
  "cash": {
-  "buffett": 56017.0,
+  "buffett": 62455.0,
   "duan": 62445.0,
-  "serenity": 2213.0,
-  "druckenmiller": 44651.0,
-  "sentiment": 81440.0
+  "serenity": 2106.0,
+  "druckenmiller": 97583.0,
+  "sentiment": 319717.0
  },
  "positions": [
   {
@@ -99,13 +99,6 @@
    "entry_date": "2026-07-20"
   },
   {
-   "master": "buffett",
-   "sym": "600690",
-   "shares": 5800,
-   "entry": 21.42,
-   "entry_date": "2026-09-01"
-  },
-  {
    "master": "serenity",
    "sym": "003021",
    "shares": 1000,
@@ -155,13 +148,6 @@
    "entry_date": "2026-11-24"
   },
   {
-   "master": "serenity",
-   "sym": "000831",
-   "shares": 1300,
-   "entry": 37.11,
-   "entry_date": "2026-11-25"
-  },
-  {
    "master": "druckenmiller",
    "sym": "688019",
    "shares": 200,
@@ -197,13 +183,6 @@
    "entry_date": "2026-12-03"
   },
   {
-   "master": "sentiment",
-   "sym": "603121",
-   "shares": 12800,
-   "entry": 10.19,
-   "entry_date": "2026-12-15"
-  },
-  {
    "master": "serenity",
    "sym": "002050",
    "shares": 1500,
@@ -212,31 +191,10 @@
   },
   {
    "master": "sentiment",
-   "sym": "688486",
-   "shares": 2800,
-   "entry": 45.43,
-   "entry_date": "2026-12-16"
-  },
-  {
-   "master": "sentiment",
    "sym": "300946",
    "shares": 3200,
    "entry": 40.76,
    "entry_date": "2026-12-17"
-  },
-  {
-   "master": "druckenmiller",
-   "sym": "002371",
-   "shares": 100,
-   "entry": 556.58,
-   "entry_date": "2026-12-18"
-  },
-  {
-   "master": "druckenmiller",
-   "sym": "688376",
-   "shares": 1200,
-   "entry": 49.69,
-   "entry_date": "2026-12-18"
   },
   {
    "master": "sentiment",
@@ -253,11 +211,32 @@
    "entry_date": "2026-12-22"
   },
   {
+   "master": "buffett",
+   "sym": "600309",
+   "shares": 1900,
+   "entry": 67.86,
+   "entry_date": "2026-12-23"
+  },
+  {
+   "master": "serenity",
+   "sym": "920394",
+   "shares": 2100,
+   "entry": 26.67,
+   "entry_date": "2026-12-23"
+  },
+  {
+   "master": "druckenmiller",
+   "sym": "300394",
+   "shares": 400,
+   "entry": 133.52,
+   "entry_date": "2026-12-23"
+  },
+  {
    "master": "sentiment",
-   "sym": "000045",
-   "shares": 13000,
-   "entry": 9.96,
-   "entry_date": "2026-12-22"
+   "sym": "603072",
+   "shares": 4300,
+   "entry": 28.71,
+   "entry_date": "2026-12-23"
   }
  ],
  "nav": [
@@ -3135,6 +3114,31 @@
    "master": "sentiment",
    "date": "2026-12-22",
    "nav": 866461.0
+  },
+  {
+   "master": "buffett",
+   "date": "2026-12-23",
+   "nav": 1121339.0
+  },
+  {
+   "master": "duan",
+   "date": "2026-12-23",
+   "nav": 1196941.0
+  },
+  {
+   "master": "serenity",
+   "date": "2026-12-23",
+   "nav": 650433.0
+  },
+  {
+   "master": "druckenmiller",
+   "date": "2026-12-23",
+   "nav": 500773.0
+  },
+  {
+   "master": "sentiment",
+   "date": "2026-12-23",
+   "nav": 825247.0
   }
  ],
  "trades": [
@@ -9457,6 +9461,116 @@
    "price": 9.96,
    "reason": "OLED/显示+国产替代+大基金故事性强，资金有抓手。",
    "src": "rule"
+  },
+  {
+   "date": "2026-12-23",
+   "master": "buffett",
+   "side": "SELL",
+   "sym": "600690",
+   "shares": 5800,
+   "price": 23.34,
+   "reason": "海尔和美的在我的组合里本来就是同一门白电生意，只留护城河更宽、现金流更硬的那个；海尔是两者中偏弱的一头，卖掉它换成更好的价格。",
+   "src": "ai"
+  },
+  {
+   "date": "2026-12-23",
+   "master": "buffett",
+   "side": "BUY",
+   "sym": "600309",
+   "shares": 1900,
+   "price": 67.86,
+   "reason": "万华是全球MDI寡头，成本曲线最底下那一档，这就是真护城河；价格在周期底部、今天还微跌，我买的是便宜的好生意，不是追涨。",
+   "src": "ai"
+  },
+  {
+   "date": "2026-12-23",
+   "master": "serenity",
+   "side": "SELL",
+   "sym": "000831",
+   "shares": 1300,
+   "price": 43.0,
+   "reason": "中重稀土这口井我只留一口——中国稀土和中稀有色是同一张牌，重复押注不叫集中，叫赌博；中稀有色纯度更高，留它，把这份钱挪去换新瓶颈。",
+   "src": "ai"
+  },
+  {
+   "date": "2026-12-23",
+   "master": "serenity",
+   "side": "BUY",
+   "sym": "920394",
+   "shares": 2100,
+   "price": 26.67,
+   "reason": "全村唯一规模化芳纶纸，对标杜邦Nomex，国防和电网都要用它，走北交所、覆盖极少、今天还跌1.5%——这才是还没被发现时的上车价，小盘加冷门正是我要的加分项。",
+   "src": "ai"
+  },
+  {
+   "date": "2026-12-23",
+   "master": "druckenmiller",
+   "side": "SELL",
+   "sym": "002371",
+   "shares": 100,
+   "price": 515.0,
+   "reason": "20 日动量翻负,趋势不在了 —— 先下车,看对了再上",
+   "src": "rule"
+  },
+  {
+   "date": "2026-12-23",
+   "master": "druckenmiller",
+   "side": "SELL",
+   "sym": "688376",
+   "shares": 1200,
+   "price": 45.7,
+   "reason": "20 日动量翻负,趋势不在了 —— 先下车,看对了再上",
+   "src": "rule"
+  },
+  {
+   "date": "2026-12-23",
+   "master": "druckenmiller",
+   "side": "BUY",
+   "sym": "300394",
+   "shares": 400,
+   "price": 133.52,
+   "reason": "AI 资本开支是当下流动性最顺的风,光模块是这股风里弹性最猛、涨得最高的载体;盘前涨 0.8%,没有爆拉,趋势状态已经修复为强顺风,把砍掉的价格挪到还在跑的马身上。",
+   "src": "ai"
+  },
+  {
+   "date": "2026-12-23",
+   "master": "sentiment",
+   "side": "SELL",
+   "sym": "603121",
+   "shares": 12800,
+   "price": 9.91,
+   "reason": "持有满 5 个交易日,轮动纪律到点离场(-2.7%)",
+   "src": "rule"
+  },
+  {
+   "date": "2026-12-23",
+   "master": "sentiment",
+   "side": "SELL",
+   "sym": "688486",
+   "shares": 2800,
+   "price": 42.24,
+   "reason": "-7.0% 触止损,情绪票不恋战,反转比谁都快",
+   "src": "rule"
+  },
+  {
+   "date": "2026-12-23",
+   "master": "sentiment",
+   "side": "SELL",
+   "sym": "000045",
+   "shares": 13000,
+   "price": 8.97,
+   "reason": "-9.9% 触止损,情绪票不恋战,反转比谁都快",
+   "src": "rule"
+  },
+  {
+   "date": "2026-12-23",
+   "master": "sentiment",
+   "side": "BUY",
+   "sym": "603072",
+   "shares": 4300,
+   "price": 28.71,
+   "reason": "稀土永磁+机器人+小金属，三重热点叠加，评分68；+5.1%还没封板，资金刚往这边涌，还没到人人拥挤的极值位置，我愿意吃这一段情绪从暖到热的溢价。",
+   "src": "ai"
   }
  ],
  "orders": [
@@ -15577,7 +15691,7 @@
    "action": "SELL",
    "sym": "600690",
    "reason": "海尔和美的在我的组合里本来就是同一门白电生意，只留护城河更宽、现金流更硬的那个；海尔是两者中偏弱的一头，卖掉它换成更好的价格。",
-   "status": "pending",
+   "status": "filled",
    "note": ""
   },
   {
@@ -15587,7 +15701,7 @@
    "action": "BUY",
    "sym": "600309",
    "reason": "万华是全球MDI寡头，成本曲线最底下那一档，这就是真护城河；价格在周期底部、今天还微跌，我买的是便宜的好生意，不是追涨。",
-   "status": "pending",
+   "status": "filled",
    "note": ""
   },
   {
@@ -15597,7 +15711,7 @@
    "action": "HOLD",
    "sym": "",
    "reason": "四个仓位都是我真正的生意，现金只剩六万，好公司不折腾就是最好的操作。",
-   "status": "pending",
+   "status": "filled",
    "note": ""
   },
   {
@@ -15607,7 +15721,7 @@
    "action": "HOLD",
    "sym": "",
    "reason": "汾酒、万华、钢联、联瑞今天都只是小跌，这不叫便宜；没有让我心动的价格，我就不出手。",
-   "status": "pending",
+   "status": "filled",
    "note": ""
   },
   {
@@ -15617,7 +15731,7 @@
    "action": "SELL",
    "sym": "000831",
    "reason": "中重稀土这口井我只留一口——中国稀土和中稀有色是同一张牌，重复押注不叫集中，叫赌博；中稀有色纯度更高，留它，把这份钱挪去换新瓶颈。",
-   "status": "pending",
+   "status": "filled",
    "note": ""
   },
   {
@@ -15627,7 +15741,7 @@
    "action": "BUY",
    "sym": "920394",
    "reason": "全村唯一规模化芳纶纸，对标杜邦Nomex，国防和电网都要用它，走北交所、覆盖极少、今天还跌1.5%——这才是还没被发现时的上车价，小盘加冷门正是我要的加分项。",
-   "status": "pending",
+   "status": "filled",
    "note": ""
   },
   {
@@ -15637,8 +15751,8 @@
    "action": "SELL",
    "sym": "688376",
    "reason": "美埃当初买的就是盘面动量这一条理由,现在亏 3.5%,动量已经破了,趋势交易里最忌讳的就是跟走弱的马较劲,错了就砍。",
-   "status": "pending",
-   "note": ""
+   "status": "rejected",
+   "note": "未持有或无行情(可能已被机械止损)"
   },
   {
    "id": 619,
@@ -15647,7 +15761,7 @@
    "action": "BUY",
    "sym": "300394",
    "reason": "AI 资本开支是当下流动性最顺的风,光模块是这股风里弹性最猛、涨得最高的载体;盘前涨 0.8%,没有爆拉,趋势状态已经修复为强顺风,把砍掉的价格挪到还在跑的马身上。",
-   "status": "pending",
+   "status": "filled",
    "note": ""
   },
   {
@@ -15657,8 +15771,8 @@
    "action": "SELL",
    "sym": "000045",
    "reason": "盘前普涨，它却仍是全账户最弱的一只，-7.9%，OLED题材资金明显在撤，最弱的先砍掉，把仓位换到有资金关注的票上。",
-   "status": "pending",
-   "note": ""
+   "status": "rejected",
+   "note": "未持有或无行情(可能已被机械止损)"
   },
   {
    "id": 621,
@@ -15667,7 +15781,7 @@
    "action": "BUY",
    "sym": "603072",
    "reason": "稀土永磁+机器人+小金属，三重热点叠加，评分68；+5.1%还没封板，资金刚往这边涌，还没到人人拥挤的极值位置，我愿意吃这一段情绪从暖到热的溢价。",
-   "status": "pending",
+   "status": "filled",
    "note": ""
   },
   {
@@ -15677,7 +15791,7 @@
    "action": "HOLD",
    "sym": "",
    "reason": "恒而达+10.4%，有利润可拿；华培动力一字板后还有资金在里面；半导体那几只虽在盘前上涨，却都没爆拉，先拿着，看开盘半小时的资金承接再说。",
-   "status": "pending",
+   "status": "filled",
    "note": ""
   }
  ],

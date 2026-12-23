@@ -15569,8 +15569,118 @@
    "reason": "华培动力 液冷盘口仍有买单，昨收 +2.3% 尚在情绪发酵段，没到出货信号前不折腾。",
    "status": "expired",
    "note": "撮合日 2026-12-22 ≠ 下单日 2026-12-21"
+  },
+  {
+   "id": 612,
+   "fill_date": "2026-12-23",
+   "master": "buffett",
+   "action": "SELL",
+   "sym": "600690",
+   "reason": "海尔和美的在我的组合里本来就是同一门白电生意，只留护城河更宽、现金流更硬的那个；海尔是两者中偏弱的一头，卖掉它换成更好的价格。",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "id": 613,
+   "fill_date": "2026-12-23",
+   "master": "buffett",
+   "action": "BUY",
+   "sym": "600309",
+   "reason": "万华是全球MDI寡头，成本曲线最底下那一档，这就是真护城河；价格在周期底部、今天还微跌，我买的是便宜的好生意，不是追涨。",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "id": 614,
+   "fill_date": "2026-12-23",
+   "master": "duan",
+   "action": "HOLD",
+   "sym": "",
+   "reason": "四个仓位都是我真正的生意，现金只剩六万，好公司不折腾就是最好的操作。",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "id": 615,
+   "fill_date": "2026-12-23",
+   "master": "duan",
+   "action": "HOLD",
+   "sym": "",
+   "reason": "汾酒、万华、钢联、联瑞今天都只是小跌，这不叫便宜；没有让我心动的价格，我就不出手。",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "id": 616,
+   "fill_date": "2026-12-23",
+   "master": "serenity",
+   "action": "SELL",
+   "sym": "000831",
+   "reason": "中重稀土这口井我只留一口——中国稀土和中稀有色是同一张牌，重复押注不叫集中，叫赌博；中稀有色纯度更高，留它，把这份钱挪去换新瓶颈。",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "id": 617,
+   "fill_date": "2026-12-23",
+   "master": "serenity",
+   "action": "BUY",
+   "sym": "920394",
+   "reason": "全村唯一规模化芳纶纸，对标杜邦Nomex，国防和电网都要用它，走北交所、覆盖极少、今天还跌1.5%——这才是还没被发现时的上车价，小盘加冷门正是我要的加分项。",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "id": 618,
+   "fill_date": "2026-12-23",
+   "master": "druckenmiller",
+   "action": "SELL",
+   "sym": "688376",
+   "reason": "美埃当初买的就是盘面动量这一条理由,现在亏 3.5%,动量已经破了,趋势交易里最忌讳的就是跟走弱的马较劲,错了就砍。",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "id": 619,
+   "fill_date": "2026-12-23",
+   "master": "druckenmiller",
+   "action": "BUY",
+   "sym": "300394",
+   "reason": "AI 资本开支是当下流动性最顺的风,光模块是这股风里弹性最猛、涨得最高的载体;盘前涨 0.8%,没有爆拉,趋势状态已经修复为强顺风,把砍掉的价格挪到还在跑的马身上。",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "id": 620,
+   "fill_date": "2026-12-23",
+   "master": "sentiment",
+   "action": "SELL",
+   "sym": "000045",
+   "reason": "盘前普涨，它却仍是全账户最弱的一只，-7.9%，OLED题材资金明显在撤，最弱的先砍掉，把仓位换到有资金关注的票上。",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "id": 621,
+   "fill_date": "2026-12-23",
+   "master": "sentiment",
+   "action": "BUY",
+   "sym": "603072",
+   "reason": "稀土永磁+机器人+小金属，三重热点叠加，评分68；+5.1%还没封板，资金刚往这边涌，还没到人人拥挤的极值位置，我愿意吃这一段情绪从暖到热的溢价。",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "id": 622,
+   "fill_date": "2026-12-23",
+   "master": "sentiment",
+   "action": "HOLD",
+   "sym": "",
+   "reason": "恒而达+10.4%，有利润可拿；华培动力一字板后还有资金在里面；半导体那几只虽在盘前上涨，却都没爆拉，先拿着，看开盘半小时的资金承接再说。",
+   "status": "pending",
+   "note": ""
   }
  ],
- "next_order_id": 612,
+ "next_order_id": 623,
  "splits": []
 }

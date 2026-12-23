@@ -15256,9 +15256,129 @@
    "reason": "BBD、ELPC 都是巴西高股息和民营化线,盘前分别+1.62%、+3.27%,资金没走,只是情绪冰点还没反转;不动,让-7%机械止损替我兜底。",
    "status": "pending",
    "note": ""
+  },
+  {
+   "id": 945,
+   "fill_date": "2026-12-23",
+   "master": "buffett",
+   "action": "HOLD",
+   "sym": "",
+   "reason": "手里八个生意护城河都还在，没一门的基本面因今天的盘前下跌而改变，我不为价格的日常波动作任何交易。",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "id": 946,
+   "fill_date": "2026-12-23",
+   "master": "duan",
+   "action": "HOLD",
+   "sym": "",
+   "reason": "TSM跌18%是价格的事,不是生意的事,台积电的生意没变,不卖。",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "id": 947,
+   "fill_date": "2026-12-23",
+   "master": "duan",
+   "action": "HOLD",
+   "sym": "",
+   "reason": "COST、VRSN、AAPL都是我看懂了才买的,盘前涨跌跟我没关系,不动。",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "id": 948,
+   "fill_date": "2026-12-23",
+   "master": "duan",
+   "action": "HOLD",
+   "sym": "",
+   "reason": "CDNS盘前跌14%我不知道原因,不知道原因就不碰,现金留着等我看懂的时候。",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "id": 949,
+   "fill_date": "2026-12-23",
+   "master": "serenity",
+   "action": "BUY",
+   "sym": "LEU",
+   "reason": "美国唯一持牌 HALEU 浓缩商，SMR 与先进堆量产洪流下这条管道无可替代；今天随大盘避险被打下去 -3.11%，不是逻辑变了，是给我的入场折价——方向性做多，不去猜模型。",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "id": 950,
+   "fill_date": "2026-12-23",
+   "master": "serenity",
+   "action": "BUY",
+   "sym": "LPTH",
+   "reason": "锗被掐、能批量供红外玻璃的就那么几家，热成像与制导量产洪流全往这里灌；$6 出头的小盘、还没 rerate，盘前 -2.79% 的错杀正是我要的冷门加分项，高波动主题票，仓位按纪律放。",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "id": 951,
+   "fill_date": "2026-12-23",
+   "master": "serenity",
+   "action": "HOLD",
+   "sym": "",
+   "reason": "MP 盘前 +13.95% 是情绪修复不是我要追的位置，稀土这张牌逻辑没变，但绝不接第一根拉升棒，让引擎的止损纪律管其它事。",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "id": 952,
+   "fill_date": "2026-12-23",
+   "master": "druckenmiller",
+   "action": "SELL",
+   "sym": "BB",
+   "reason": "盘前高beta动量票集体转弱，BB昨天还是强马今天已泄气，+42%的利润先落袋，趋势转弱就砍。",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "id": 953,
+   "fill_date": "2026-12-23",
+   "master": "druckenmiller",
+   "action": "SELL",
+   "sym": "TENB",
+   "reason": "我上次就说动量在降温，今天盘前再弱1.8%，风险偏好收缩时这种票先被当流动性出口，不留。",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "id": 954,
+   "fill_date": "2026-12-23",
+   "master": "sentiment",
+   "action": "SELL",
+   "sym": "ELPC",
+   "reason": "盘前全市场风险偏好撤退、罗素-0.75%，巴西小盘这条线本来靠的就是EM资金顺风，风一停它先被当提款机;已跌破成本7%，盘口没人接，情绪没到冰点只是没人玩，先走人别等机械止损多砸一层。",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "id": 955,
+   "fill_date": "2026-12-23",
+   "master": "sentiment",
+   "action": "HOLD",
+   "sym": "",
+   "reason": "BBD盘前只跌1.2%，比罗素抗跌，说明高股息/价值资金还在里面托着，冰点埋伏的逻辑没被破坏，不动。",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "id": 956,
+   "fill_date": "2026-12-23",
+   "master": "sentiment",
+   "action": "HOLD",
+   "sym": "",
+   "reason": "候选清一色昨天爆拉+8%到+27%、今早集体跳空-2%到-8%，这是拥挤度用缺口还债的典型盘口，热钱在撤不是在进，接这种高开阴线就是替昨天的多头当流动性出口，宁可空着等情绪出清。",
+   "status": "pending",
+   "note": ""
   }
  ],
- "next_order_id": 945,
+ "next_order_id": 957,
  "notes": [
   {
    "date": "2026-06-12",

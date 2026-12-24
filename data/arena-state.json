@@ -15376,9 +15376,139 @@
    "reason": "候选清一色昨天爆拉+8%到+27%、今早集体跳空-2%到-8%，这是拥挤度用缺口还债的典型盘口，热钱在撤不是在进，接这种高开阴线就是替昨天的多头当流动性出口，宁可空着等情绪出清。",
    "status": "pending",
    "note": ""
+  },
+  {
+   "id": 957,
+   "fill_date": "2026-12-24",
+   "master": "duan",
+   "action": "HOLD",
+   "sym": "",
+   "reason": "COST 这种把省下的钱全还给消费者的生意,二十年挑不出毛病,今天这点波动跟我没关系,拿着。",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "id": 958,
+   "fill_date": "2026-12-24",
+   "master": "duan",
+   "action": "HOLD",
+   "sym": "",
+   "reason": "TSM 账面浮亏18%只是价格的事,别人替它养研发、它把制程做到世界第一,生意没变坏,我为什么要卖。",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "id": 959,
+   "fill_date": "2026-12-24",
+   "master": "duan",
+   "action": "HOLD",
+   "sym": "",
+   "reason": "VRSN 什么都不用做就能收钱、还能合同涨价,这种接近完美的模式,涨了13%也不构成卖的理由。",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "id": 960,
+   "fill_date": "2026-12-24",
+   "master": "duan",
+   "action": "HOLD",
+   "sym": "",
+   "reason": "苹果的生态和本分文化我看懂了,贵一点从来不是问题,波动也不是。",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "id": 961,
+   "fill_date": "2026-12-24",
+   "master": "serenity",
+   "action": "BUY",
+   "sym": "KTOS",
+   "reason": "Kratos 昨天跌了3%、盘前又跌1.6%，而小型涡喷发动机这条卡脖子环节、巡航导弹和攻击型无人机都绕不开，它的产能瓶颈也并没有改变；市场因情绪性回调而卖出，我反而正好能在没人 Wish 的价位买入。",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "id": 962,
+   "fill_date": "2026-12-24",
+   "master": "serenity",
+   "action": "BUY",
+   "sym": "LEU",
+   "reason": "Kratos 之外，美国唯一持牌的 HALEU 浓缩商就是 LEU。盘前 +2.75% 算不上爆拉，市场还没有把它从核燃料的定价逻辑里挖出来；下游每一台先进堆、每一条 SMR 装料都得从这段管子走，因此按方向性做长期持有。",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "id": 963,
+   "fill_date": "2026-12-24",
+   "master": "druckenmiller",
+   "action": "SELL",
+   "sym": "SEZL",
+   "reason": "盘前-3.94%，我买它就是买动量，动量断了，我连基本面都不看；先砍掉，别等亏损拖大。",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "id": 964,
+   "fill_date": "2026-12-24",
+   "master": "druckenmiller",
+   "action": "BUY",
+   "sym": "META",
+   "reason": "盘前几乎没动，在风险偏好重新抬头时，它是AI和流动性主趋势里现金流最硬的超级旗舰，用平盘价买入，我不会追已经涨起来的价格。",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "id": 965,
+   "fill_date": "2026-12-24",
+   "master": "druckenmiller",
+   "action": "BUY",
+   "sym": "AVGO",
+   "reason": "AI资本开支是这轮最猛的流动性叙事，定制ASIC是主跑道；盘前+2.75%还没到冲顶程度，趋势顺风就买入。",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "id": 966,
+   "fill_date": "2026-12-24",
+   "master": "sentiment",
+   "action": "BUY",
+   "sym": "ENTG",
+   "reason": "半导体材料这条线是资金持续流入、并非单日情绪脉冲，机构持仓稳定、盘前只涨+1.04%，没有爆拉，情绪温和偏多且不极端；这是钱在进场、拥挤度还没到顶的位置，我顺势买入约一仓。",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "id": 967,
+   "fill_date": "2026-12-24",
+   "master": "sentiment",
+   "action": "BUY",
+   "sym": "FLEX",
+   "reason": "资金正给「代工→AI电力卖铲人」重新贴标签，叙事重定价还在被追，盘前+0.88%没有追高痕迹，这比昨天+9.2%的跟风盘舒服；买它，但情绪票反转极快，跌破承接位我立刻走。",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "id": 968,
+   "fill_date": "2026-12-24",
+   "master": "sentiment",
+   "action": "HOLD",
+   "sym": "",
+   "reason": "巴西资产情绪仍在冰点，盘前只涨+0.81%，资金既没进也没崩，埋伏位没坏，但也没到需要加码的火候，继续等。",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "id": 969,
+   "fill_date": "2026-12-24",
+   "master": "sentiment",
+   "action": "HOLD",
+   "sym": "",
+   "reason": "已到-7%机械止损线附近，交给引擎处置，我不手动干预；这类缺乏资金、行情清淡的票，拖得越久越没戏。",
+   "status": "pending",
+   "note": ""
   }
  ],
- "next_order_id": 957,
+ "next_order_id": 970,
  "notes": [
   {
    "date": "2026-06-12",

@@ -3,8 +3,8 @@
   "buffett": 62455.0,
   "duan": 62445.0,
   "serenity": 2106.0,
-  "druckenmiller": 97583.0,
-  "sentiment": 319717.0
+  "druckenmiller": 101713.0,
+  "sentiment": 438581.0
  },
  "positions": [
   {
@@ -127,13 +127,6 @@
    "entry_date": "2026-11-04"
   },
   {
-   "master": "druckenmiller",
-   "sym": "688981",
-   "shares": 500,
-   "entry": 113.45,
-   "entry_date": "2026-11-18"
-  },
-  {
    "master": "serenity",
    "sym": "600259",
    "shares": 1100,
@@ -176,13 +169,6 @@
    "entry_date": "2026-11-26"
   },
   {
-   "master": "druckenmiller",
-   "sym": "688361",
-   "shares": 200,
-   "entry": 293.36,
-   "entry_date": "2026-12-03"
-  },
-  {
    "master": "serenity",
    "sym": "002050",
    "shares": 1500,
@@ -195,13 +181,6 @@
    "shares": 3200,
    "entry": 40.76,
    "entry_date": "2026-12-17"
-  },
-  {
-   "master": "sentiment",
-   "sym": "688605",
-   "shares": 1900,
-   "entry": 65.55,
-   "entry_date": "2026-12-18"
   },
   {
    "master": "sentiment",
@@ -237,6 +216,20 @@
    "shares": 4300,
    "entry": 28.71,
    "entry_date": "2026-12-23"
+  },
+  {
+   "master": "druckenmiller",
+   "sym": "002049",
+   "shares": 1000,
+   "entry": 52.39,
+   "entry_date": "2026-12-24"
+  },
+  {
+   "master": "druckenmiller",
+   "sym": "002270",
+   "shares": 2800,
+   "entry": 20.01,
+   "entry_date": "2026-12-24"
   }
  ],
  "nav": [
@@ -3139,6 +3132,31 @@
    "master": "sentiment",
    "date": "2026-12-23",
    "nav": 825247.0
+  },
+  {
+   "master": "buffett",
+   "date": "2026-12-24",
+   "nav": 1119305.0
+  },
+  {
+   "master": "duan",
+   "date": "2026-12-24",
+   "nav": 1186860.0
+  },
+  {
+   "master": "serenity",
+   "date": "2026-12-24",
+   "nav": 660802.0
+  },
+  {
+   "master": "druckenmiller",
+   "date": "2026-12-24",
+   "nav": 496777.0
+  },
+  {
+   "master": "sentiment",
+   "date": "2026-12-24",
+   "nav": 840554.0
   }
  ],
  "trades": [
@@ -9571,6 +9589,56 @@
    "price": 28.71,
    "reason": "稀土永磁+机器人+小金属，三重热点叠加，评分68；+5.1%还没封板，资金刚往这边涌，还没到人人拥挤的极值位置，我愿意吃这一段情绪从暖到热的溢价。",
    "src": "ai"
+  },
+  {
+   "date": "2026-12-24",
+   "master": "druckenmiller",
+   "side": "SELL",
+   "sym": "688361",
+   "shares": 200,
+   "price": 278.99,
+   "reason": "国产替代的顺风我通过屹唐已经骑上最强的马，飞测这笔没走出来还往下沉，砍掉，钱挪到更强的载体上。",
+   "src": "ai"
+  },
+  {
+   "date": "2026-12-24",
+   "master": "druckenmiller",
+   "side": "SELL",
+   "sym": "688981",
+   "shares": 500,
+   "price": 113.5,
+   "reason": "中芯是国家级方向的票没错，但价格不动，流动性的大风并没有吹到它身上，留它占着仓位没有意义。",
+   "src": "ai"
+  },
+  {
+   "date": "2026-12-24",
+   "master": "druckenmiller",
+   "side": "BUY",
+   "sym": "002049",
+   "shares": 1000,
+   "price": 52.39,
+   "reason": "紫光国微三条顺风叠加，只涨2.4%还没被定价完，军工自主可控加FPGA对宏观的弹性够猛，顺风时该上马。",
+   "src": "ai"
+  },
+  {
+   "date": "2026-12-24",
+   "master": "druckenmiller",
+   "side": "BUY",
+   "sym": "002270",
+   "shares": 2800,
+   "price": 20.01,
+   "reason": "华明装备平开不追高，AI数据中心电力和特高压电网的产业趋势最硬，电力环节的瓶颈正卡在这里，从这个价位进场赔率才是不对称。",
+   "src": "ai"
+  },
+  {
+   "date": "2026-12-24",
+   "master": "sentiment",
+   "side": "SELL",
+   "sym": "688605",
+   "shares": 1900,
+   "price": 62.56,
+   "reason": "半导体设备今天没跟上机器人这一波，资金明显流向了更热的赛道；这笔已经跌了5.2%，快接近-7%止损线了，与其等机械止损打掉，不如主动认输离场，换回现金等回调。",
+   "src": "ai"
   }
  ],
  "orders": [
@@ -15801,7 +15869,7 @@
    "action": "HOLD",
    "sym": "",
    "reason": "八仓已满,现金六万,今天没有哪只跌到让我愿意换掉手里更好的生意——没到击球区,就不挥棒。",
-   "status": "pending",
+   "status": "filled",
    "note": ""
   },
   {
@@ -15811,7 +15879,7 @@
    "action": "HOLD",
    "sym": "",
    "reason": "候选里大多是跟着情绪跌下来的估值回归,生意没变、价也没便宜到离谱,我宁可继续等那个又肥又慢的球。",
-   "status": "pending",
+   "status": "filled",
    "note": ""
   },
   {
@@ -15821,7 +15889,7 @@
    "action": "HOLD",
    "sym": "",
    "reason": "茅台这生意十年后还在，价格波动跟我没关系，拿着。",
-   "status": "pending",
+   "status": "filled",
    "note": ""
   },
   {
@@ -15831,7 +15899,7 @@
    "action": "HOLD",
    "sym": "",
    "reason": "五粮液是行业老二，确定性在，不急。",
-   "status": "pending",
+   "status": "filled",
    "note": ""
   },
   {
@@ -15841,7 +15909,7 @@
    "action": "HOLD",
    "sym": "",
    "reason": "福耀专注本分、全球第一，卖它我没理由。",
-   "status": "pending",
+   "status": "filled",
    "note": ""
   },
   {
@@ -15851,7 +15919,7 @@
    "action": "HOLD",
    "sym": "",
    "reason": "迈瑞平台型器械龙头，长坡厚雪，贵一点我忍得住。",
-   "status": "pending",
+   "status": "filled",
    "note": ""
   },
   {
@@ -15861,7 +15929,7 @@
    "action": "HOLD",
    "sym": "",
    "reason": "已满 10 仓、现金仅 ¥2,106，买卖只能靠换仓；而今天猛涨的东华测试 (+6.4%)、奥来德 (+7.2%)、应流 (+4.9%)、华秦 (+3.5%) 都在冲刺固定价，只会接到最后一棒。华大九天 -3.2%、云南锗业 -6.8% 是真瓶颈的正常回调，不是崩坏，砍掉却没换更",
-   "status": "pending",
+   "status": "filled",
    "note": ""
   },
   {
@@ -15871,7 +15939,7 @@
    "action": "SELL",
    "sym": "688361",
    "reason": "国产替代的顺风我通过屹唐已经骑上最强的马，飞测这笔没走出来还往下沉，砍掉，钱挪到更强的载体上。",
-   "status": "pending",
+   "status": "filled",
    "note": ""
   },
   {
@@ -15881,7 +15949,7 @@
    "action": "SELL",
    "sym": "688981",
    "reason": "中芯是国家级方向的票没错，但价格不动，流动性的大风并没有吹到它身上，留它占着仓位没有意义。",
-   "status": "pending",
+   "status": "filled",
    "note": ""
   },
   {
@@ -15891,7 +15959,7 @@
    "action": "BUY",
    "sym": "002049",
    "reason": "紫光国微三条顺风叠加，只涨2.4%还没被定价完，军工自主可控加FPGA对宏观的弹性够猛，顺风时该上马。",
-   "status": "pending",
+   "status": "filled",
    "note": ""
   },
   {
@@ -15901,7 +15969,7 @@
    "action": "BUY",
    "sym": "002270",
    "reason": "华明装备平开不追高，AI数据中心电力和特高压电网的产业趋势最硬，电力环节的瓶颈正卡在这里，从这个价位进场赔率才是不对称。",
-   "status": "pending",
+   "status": "filled",
    "note": ""
   },
   {
@@ -15911,7 +15979,7 @@
    "action": "SELL",
    "sym": "688605",
    "reason": "半导体设备今天没跟上机器人这一波，资金明显流向了更热的赛道；这笔已经跌了5.2%，快接近-7%止损线了，与其等机械止损打掉，不如主动认输离场，换回现金等回调。",
-   "status": "pending",
+   "status": "filled",
    "note": ""
   },
   {
@@ -15921,7 +15989,7 @@
    "action": "HOLD",
    "sym": "",
    "reason": "+16%的利润，我守着不卖，机器人执行器+工业母机还是资金抱团的方向，等情绪真正转向再走；但我也清楚，这种高位情绪反转极快，一根大阴线就能吐掉一半利润。",
-   "status": "pending",
+   "status": "filled",
    "note": ""
   },
   {
@@ -15931,7 +15999,7 @@
    "action": "HOLD",
    "sym": "",
    "reason": "成本线上小幅浮盈，华为海思+信创+国产算力还有资金在做，题材没熄火就留着，不加不减。",
-   "status": "pending",
+   "status": "filled",
    "note": ""
   },
   {
@@ -15941,7 +16009,7 @@
    "action": "HOLD",
    "sym": "",
    "reason": "稀土永磁+机器人+小金属三标签还在热区，情绪没到冰点，先继续持有。",
-   "status": "pending",
+   "status": "filled",
    "note": ""
   }
  ],

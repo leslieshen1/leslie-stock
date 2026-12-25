@@ -2,9 +2,9 @@
  "cash": {
   "buffett": 62455.0,
   "duan": 62445.0,
-  "serenity": 2106.0,
-  "druckenmiller": 101713.0,
-  "sentiment": 438581.0
+  "serenity": 2262.0,
+  "druckenmiller": 98053.0,
+  "sentiment": 588535.0
  },
  "positions": [
   {
@@ -169,27 +169,6 @@
    "entry_date": "2026-11-26"
   },
   {
-   "master": "serenity",
-   "sym": "002050",
-   "shares": 1500,
-   "entry": 34.63,
-   "entry_date": "2026-12-16"
-  },
-  {
-   "master": "sentiment",
-   "sym": "300946",
-   "shares": 3200,
-   "entry": 40.76,
-   "entry_date": "2026-12-17"
-  },
-  {
-   "master": "sentiment",
-   "sym": "688258",
-   "shares": 1700,
-   "entry": 75.58,
-   "entry_date": "2026-12-22"
-  },
-  {
    "master": "buffett",
    "sym": "600309",
    "shares": 1900,
@@ -201,13 +180,6 @@
    "sym": "920394",
    "shares": 2100,
    "entry": 26.67,
-   "entry_date": "2026-12-23"
-  },
-  {
-   "master": "druckenmiller",
-   "sym": "300394",
-   "shares": 400,
-   "entry": 133.52,
    "entry_date": "2026-12-23"
   },
   {
@@ -230,6 +202,27 @@
    "shares": 2800,
    "entry": 20.01,
    "entry_date": "2026-12-24"
+  },
+  {
+   "master": "serenity",
+   "sym": "605589",
+   "shares": 2100,
+   "entry": 25.19,
+   "entry_date": "2026-12-25"
+  },
+  {
+   "master": "druckenmiller",
+   "sym": "300346",
+   "shares": 1200,
+   "entry": 44.8,
+   "entry_date": "2026-12-25"
+  },
+  {
+   "master": "sentiment",
+   "sym": "002268",
+   "shares": 4300,
+   "entry": 28.55,
+   "entry_date": "2026-12-25"
   }
  ],
  "nav": [
@@ -3157,6 +3150,31 @@
    "master": "sentiment",
    "date": "2026-12-24",
    "nav": 840554.0
+  },
+  {
+   "master": "buffett",
+   "date": "2026-12-25",
+   "nav": 1122415.0
+  },
+  {
+   "master": "duan",
+   "date": "2026-12-25",
+   "nav": 1193760.0
+  },
+  {
+   "master": "serenity",
+   "date": "2026-12-25",
+   "nav": 639162.0
+  },
+  {
+   "master": "druckenmiller",
+   "date": "2026-12-25",
+   "nav": 487725.0
+  },
+  {
+   "master": "sentiment",
+   "date": "2026-12-25",
+   "nav": 836688.0
   }
  ],
  "trades": [
@@ -9639,6 +9657,76 @@
    "price": 62.56,
    "reason": "半导体设备今天没跟上机器人这一波，资金明显流向了更热的赛道；这笔已经跌了5.2%，快接近-7%止损线了，与其等机械止损打掉，不如主动认输离场，换回现金等回调。",
    "src": "ai"
+  },
+  {
+   "date": "2026-12-25",
+   "master": "serenity",
+   "side": "SELL",
+   "sym": "002050",
+   "shares": 1500,
+   "price": 35.37,
+   "reason": "三花是Optimus链条上的拥挤明牌——执行器总成拓普也在做,它不是全村唯一;热度已被机构吃透,拿这笔钱去换真正的单点瓶颈。",
+   "src": "ai"
+  },
+  {
+   "date": "2026-12-25",
+   "master": "serenity",
+   "side": "BUY",
+   "sym": "605589",
+   "shares": 2100,
+   "price": 25.19,
+   "reason": "圣泉的M6/M8电子树脂是AI服务器PCB上数得过来的那几口井之一,今天-1.2%没人抢,正是pre-rerating的价,拿三花的钱换这口井,不追高。",
+   "src": "ai"
+  },
+  {
+   "date": "2026-12-25",
+   "master": "druckenmiller",
+   "side": "SELL",
+   "sym": "300394",
+   "shares": 400,
+   "price": 125.25,
+   "reason": "组合里唯一浮亏的一只，光通信叙事虽在，但盘前整个AI硬件链全线转弱，趋势已成过去时的马不养——错了就快砍，把钱挪去还在走的马。",
+   "src": "ai"
+  },
+  {
+   "date": "2026-12-25",
+   "master": "druckenmiller",
+   "side": "BUY",
+   "sym": "300346",
+   "shares": 1200,
+   "price": 44.8,
+   "reason": "全场候选几乎一片绿，只有稀土和半导体材料在逆势发红，南大光电+3.6%是资金亲口确认的强马；光刻胶卡脖子是政策最硬主线，还在rerate前段，用砍出来的钱骑它。",
+   "src": "ai"
+  },
+  {
+   "date": "2026-12-25",
+   "master": "sentiment",
+   "side": "SELL",
+   "sym": "300946",
+   "shares": 3200,
+   "price": 48.0,
+   "reason": "+17.8% 止盈落袋 —— 情绪给的钱要趁情绪还在时拿走",
+   "src": "rule"
+  },
+  {
+   "date": "2026-12-25",
+   "master": "sentiment",
+   "side": "SELL",
+   "sym": "688258",
+   "shares": 1700,
+   "price": 70.07,
+   "reason": "-7.3% 触止损,情绪票不恋战,反转比谁都快",
+   "src": "rule"
+  },
+  {
+   "date": "2026-12-25",
+   "master": "sentiment",
+   "side": "BUY",
+   "sym": "002268",
+   "shares": 4300,
+   "price": 28.55,
+   "reason": "电科网安只高开+3.5%，涨幅在候选里偏温和，量子+汽车芯片多标签最容易被资金点火，不是追末棒，用小仓位试错情绪资金。",
+   "src": "ai"
   }
  ],
  "orders": [
@@ -16019,7 +16107,7 @@
    "action": "HOLD",
    "sym": "",
    "reason": "这四个都是我看得懂的生意，茅台、福耀、迈瑞、五粮液都还是好生意，文化也本分，这个价位没有卖出的理由。",
-   "status": "pending",
+   "status": "filled",
    "note": ""
   },
   {
@@ -16029,7 +16117,7 @@
    "action": "HOLD",
    "sym": "",
    "reason": "联瑞跌3.2%有点意思，但已经是四仓满了，为它卖掉手里的好生意不划算，等真到了愿意重仓的价钱再说。",
-   "status": "pending",
+   "status": "filled",
    "note": ""
   },
   {
@@ -16039,7 +16127,7 @@
    "action": "SELL",
    "sym": "002050",
    "reason": "三花是Optimus链条上的拥挤明牌——执行器总成拓普也在做,它不是全村唯一;热度已被机构吃透,拿这笔钱去换真正的单点瓶颈。",
-   "status": "pending",
+   "status": "filled",
    "note": ""
   },
   {
@@ -16049,7 +16137,7 @@
    "action": "BUY",
    "sym": "605589",
    "reason": "圣泉的M6/M8电子树脂是AI服务器PCB上数得过来的那几口井之一,今天-1.2%没人抢,正是pre-rerating的价,拿三花的钱换这口井,不追高。",
-   "status": "pending",
+   "status": "filled",
    "note": ""
   },
   {
@@ -16059,7 +16147,7 @@
    "action": "SELL",
    "sym": "300394",
    "reason": "组合里唯一浮亏的一只，光通信叙事虽在，但盘前整个AI硬件链全线转弱，趋势已成过去时的马不养——错了就快砍，把钱挪去还在走的马。",
-   "status": "pending",
+   "status": "filled",
    "note": ""
   },
   {
@@ -16069,7 +16157,7 @@
    "action": "BUY",
    "sym": "300346",
    "reason": "全场候选几乎一片绿，只有稀土和半导体材料在逆势发红，南大光电+3.6%是资金亲口确认的强马；光刻胶卡脖子是政策最硬主线，还在rerate前段，用砍出来的钱骑它。",
-   "status": "pending",
+   "status": "filled",
    "note": ""
   },
   {
@@ -16079,8 +16167,8 @@
    "action": "SELL",
    "sym": "300946",
    "reason": "恒而达浮盈+20.7%，今天是全场候选股普遍高开、情绪最亢奋的早盘，机器人执行器的情绪溢价有人接；这正是我出货的位置，不赌它更高。",
-   "status": "pending",
-   "note": ""
+   "status": "rejected",
+   "note": "未持有或无行情(可能已被机械止损)"
   },
   {
    "id": 645,
@@ -16089,7 +16177,7 @@
    "action": "HOLD",
    "sym": "",
    "reason": "卓易信息-6%已在机械止损边缘，但信创资金今天全是普涨的高开，砍在情绪顶多会影响节奏，先看一眼开盘承接；真砸穿-7%就交给引擎。",
-   "status": "pending",
+   "status": "filled",
    "note": ""
   },
   {
@@ -16099,7 +16187,7 @@
    "action": "HOLD",
    "sym": "",
    "reason": "天和磁材+3.5%，稀土永磁+机器人的热度还是靠谱的，开盘已有资金愿意给溢价，不动。",
-   "status": "pending",
+   "status": "filled",
    "note": ""
   },
   {
@@ -16109,7 +16197,7 @@
    "action": "BUY",
    "sym": "002268",
    "reason": "电科网安只高开+3.5%，涨幅在候选里偏温和，量子+汽车芯片多标签最容易被资金点火，不是追末棒，用小仓位试错情绪资金。",
-   "status": "pending",
+   "status": "filled",
    "note": ""
   }
  ],

@@ -16011,8 +16011,108 @@
    "reason": "稀土永磁+机器人+小金属三标签还在热区，情绪没到冰点，先继续持有。",
    "status": "filled",
    "note": ""
+  },
+  {
+   "id": 638,
+   "fill_date": "2026-12-25",
+   "master": "duan",
+   "action": "HOLD",
+   "sym": "",
+   "reason": "这四个都是我看得懂的生意，茅台、福耀、迈瑞、五粮液都还是好生意，文化也本分，这个价位没有卖出的理由。",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "id": 639,
+   "fill_date": "2026-12-25",
+   "master": "duan",
+   "action": "HOLD",
+   "sym": "",
+   "reason": "联瑞跌3.2%有点意思，但已经是四仓满了，为它卖掉手里的好生意不划算，等真到了愿意重仓的价钱再说。",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "id": 640,
+   "fill_date": "2026-12-25",
+   "master": "serenity",
+   "action": "SELL",
+   "sym": "002050",
+   "reason": "三花是Optimus链条上的拥挤明牌——执行器总成拓普也在做,它不是全村唯一;热度已被机构吃透,拿这笔钱去换真正的单点瓶颈。",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "id": 641,
+   "fill_date": "2026-12-25",
+   "master": "serenity",
+   "action": "BUY",
+   "sym": "605589",
+   "reason": "圣泉的M6/M8电子树脂是AI服务器PCB上数得过来的那几口井之一,今天-1.2%没人抢,正是pre-rerating的价,拿三花的钱换这口井,不追高。",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "id": 642,
+   "fill_date": "2026-12-25",
+   "master": "druckenmiller",
+   "action": "SELL",
+   "sym": "300394",
+   "reason": "组合里唯一浮亏的一只，光通信叙事虽在，但盘前整个AI硬件链全线转弱，趋势已成过去时的马不养——错了就快砍，把钱挪去还在走的马。",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "id": 643,
+   "fill_date": "2026-12-25",
+   "master": "druckenmiller",
+   "action": "BUY",
+   "sym": "300346",
+   "reason": "全场候选几乎一片绿，只有稀土和半导体材料在逆势发红，南大光电+3.6%是资金亲口确认的强马；光刻胶卡脖子是政策最硬主线，还在rerate前段，用砍出来的钱骑它。",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "id": 644,
+   "fill_date": "2026-12-25",
+   "master": "sentiment",
+   "action": "SELL",
+   "sym": "300946",
+   "reason": "恒而达浮盈+20.7%，今天是全场候选股普遍高开、情绪最亢奋的早盘，机器人执行器的情绪溢价有人接；这正是我出货的位置，不赌它更高。",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "id": 645,
+   "fill_date": "2026-12-25",
+   "master": "sentiment",
+   "action": "HOLD",
+   "sym": "",
+   "reason": "卓易信息-6%已在机械止损边缘，但信创资金今天全是普涨的高开，砍在情绪顶多会影响节奏，先看一眼开盘承接；真砸穿-7%就交给引擎。",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "id": 646,
+   "fill_date": "2026-12-25",
+   "master": "sentiment",
+   "action": "HOLD",
+   "sym": "",
+   "reason": "天和磁材+3.5%，稀土永磁+机器人的热度还是靠谱的，开盘已有资金愿意给溢价，不动。",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "id": 647,
+   "fill_date": "2026-12-25",
+   "master": "sentiment",
+   "action": "BUY",
+   "sym": "002268",
+   "reason": "电科网安只高开+3.5%，涨幅在候选里偏温和，量子+汽车芯片多标签最容易被资金点火，不是追末棒，用小仓位试错情绪资金。",
+   "status": "pending",
+   "note": ""
   }
  ],
- "next_order_id": 638,
+ "next_order_id": 648,
  "splits": []
 }

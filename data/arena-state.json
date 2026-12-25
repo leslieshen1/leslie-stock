@@ -15506,9 +15506,179 @@
    "reason": "已到-7%机械止损线附近，交给引擎处置，我不手动干预；这类缺乏资金、行情清淡的票，拖得越久越没戏。",
    "status": "pending",
    "note": ""
+  },
+  {
+   "id": 970,
+   "fill_date": "2026-12-25",
+   "master": "duan",
+   "action": "HOLD",
+   "sym": "",
+   "reason": "四个仓位都是我看懂了的生意，盘前普涨，没有理由动；空仓只因没有第5个仓位，那点现金先放着，等真看懂的好生意给好价钱。",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "id": 971,
+   "fill_date": "2026-12-25",
+   "master": "serenity",
+   "action": "BUY",
+   "sym": "LEU",
+   "reason": "美国唯一持牌 HALEU 浓缩商，SMR 与先进堆装料都得从这条管子走——盘前只 +0.23%、昨收还小跌，没被追高，这是 pre-rerating 的入场位，方向性做多。",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "id": 972,
+   "fill_date": "2026-12-25",
+   "master": "serenity",
+   "action": "HOLD",
+   "sym": "",
+   "reason": "细胞/基因疗法保存液的单点，每支获批疗法都得在它里面活着，+40% 是市场刚开始给它重新贴标签，不卖。",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "id": 973,
+   "fill_date": "2026-12-25",
+   "master": "serenity",
+   "action": "HOLD",
+   "sym": "",
+   "reason": "美国本土唯一可许可锑源，穿甲弹和夜视的 BOM 绕不过去，-13.7% 是价格波动不是逻辑崩坏，逻辑没破就不动。",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "id": 974,
+   "fill_date": "2026-12-25",
+   "master": "serenity",
+   "action": "HOLD",
+   "sym": "",
+   "reason": "ex-China 重稀土+轻稀土的瓶颈没变，盘前 +3.69% 是资金回到真瓶颈上，不追也不抛。",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "id": 975,
+   "fill_date": "2026-12-25",
+   "master": "serenity",
+   "action": "HOLD",
+   "sym": "",
+   "reason": "AI 算力卡在『可通电的机柜』，已并网兆瓦和长约还在手里，市场还在拿它当数据中心股看——错杀，拿着。",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "id": 976,
+   "fill_date": "2026-12-25",
+   "master": "serenity",
+   "action": "HOLD",
+   "sym": "",
+   "reason": "氟源+低 GWP 制冷剂+电子级含氟材料的上游卡位没被替代，+17% 只是从底部爬回来，继续持。",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "id": 977,
+   "fill_date": "2026-12-25",
+   "master": "serenity",
+   "action": "HOLD",
+   "sym": "",
+   "reason": "光互联的玻璃与光纤瓶颈长在它身上，hyperscaler capex 还在涌，盘前 -1.82% 不动摇。",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "id": 978,
+   "fill_date": "2026-12-25",
+   "master": "serenity",
+   "action": "HOLD",
+   "sym": "",
+   "reason": "磷光发光材料的独家 BOM 分账点，四件套齐了，估值被压是折价不是坏消息。",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "id": 979,
+   "fill_date": "2026-12-25",
+   "master": "serenity",
+   "action": "HOLD",
+   "sym": "",
+   "reason": "HAMR 良率+玻璃基板/磁头供给受限，nearline 大容量盘是 AI 训练数据的必经关口，小亏不值得动。",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "id": 980,
+   "fill_date": "2026-12-25",
+   "master": "druckenmiller",
+   "action": "BUY",
+   "sym": "META",
+   "reason": "AI 与广告复苏是流动性主线上现金流最硬的旗舰，盘前没爆拉，趋势还在就骑。",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "id": 981,
+   "fill_date": "2026-12-25",
+   "master": "druckenmiller",
+   "action": "BUY",
+   "sym": "AVGO",
+   "reason": "定制 ASIC 是 AI 资本开支最干净的跑道，盘前小回踩给了入场点，顺风不接飞刀。",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "id": 982,
+   "fill_date": "2026-12-25",
+   "master": "druckenmiller",
+   "action": "BUY",
+   "sym": "GFI",
+   "reason": "就业转弱压低实际利率，黄金大趋势没破，GFI 是高弹性载体，盘前温和正好上车。",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "id": 983,
+   "fill_date": "2026-12-25",
+   "master": "sentiment",
+   "action": "SELL",
+   "sym": "ELPC",
+   "reason": "拿了这么久还是-7%，巴西公用事业这条线今天完全没资金进来；在风险偏好回升、资金涌向AI的盘面里，它就是没资金关注的死水。情绪上并没有回暖，只是持仓惯性，我把它卖出，换到有资金流的地方。",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "id": 984,
+   "fill_date": "2026-12-25",
+   "master": "sentiment",
+   "action": "HOLD",
+   "sym": "",
+   "reason": "盘前+0.80%，高股息与新兴市场（EM）资金这条线还在小幅吸筹，情绪冰点该有的样子没变；先不卖，但也不加仓，一旦跌破成本就不再多留。",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "id": 985,
+   "fill_date": "2026-12-25",
+   "master": "sentiment",
+   "action": "BUY",
+   "sym": "FLEX",
+   "reason": "评分66，盘前几乎没动（+0.05%），不是追已经涨到接近涨停的票；从代工转型为AI电力供应商的重定价还在被资金反复追着买，情绪顺风但没到全网喊顶，是今天为数不多我能接受的入场点。",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "id": 986,
+   "fill_date": "2026-12-25",
+   "master": "sentiment",
+   "action": "BUY",
+   "sym": "ENTG",
+   "reason": "评分64，半导体材料线机构持仓稳、资金持续流入；盘前-1.57%是高位回落而不是恐慌，板块今天领涨，我趁回调买入，比追盘前+2.48%的DELL更符合纪律。",
+   "status": "pending",
+   "note": ""
   }
  ],
- "next_order_id": 970,
+ "next_order_id": 987,
  "notes": [
   {
    "date": "2026-06-12",

@@ -16199,8 +16199,188 @@
    "reason": "电科网安只高开+3.5%，涨幅在候选里偏温和，量子+汽车芯片多标签最容易被资金点火，不是追末棒，用小仓位试错情绪资金。",
    "status": "filled",
    "note": ""
+  },
+  {
+   "id": 648,
+   "fill_date": "2026-12-28",
+   "master": "buffett",
+   "action": "HOLD",
+   "sym": "",
+   "reason": "八仓已满，每笔持仓的生意都还在我心里那杆秤上——豪迈、万华的浮亏是价格波动，不是护城河变窄，不会因为今天跌了就换手。",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "id": 649,
+   "fill_date": "2026-12-28",
+   "master": "buffett",
+   "action": "HOLD",
+   "sym": "",
+   "reason": "联瑞、富乐德、胜科这些半导体材料回撤到能看的价了，可我手里没有一笔是该为它卖掉的——换股要有明显更优的安全边际，不是拿好生意换另一门好生意。",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "id": 650,
+   "fill_date": "2026-12-28",
+   "master": "buffett",
+   "action": "HOLD",
+   "sym": "",
+   "reason": "双汇、海康、格力的护城河都真，但都不至于让我动现有仓位；宁可留着 6% 现金等真正的好球，也不为填仓位而挥棒。",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "id": 651,
+   "fill_date": "2026-12-28",
+   "master": "duan",
+   "action": "HOLD",
+   "sym": "",
+   "reason": "茅台这种生意，看得懂就拿住，涨了30%不是我卖的理由，价格贵一点也值得拿。",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "id": 652,
+   "fill_date": "2026-12-28",
+   "master": "duan",
+   "action": "HOLD",
+   "sym": "",
+   "reason": "白酒还是最好的生意之一，五粮液当行业老二也够稳，没必要为了换来换去做动作。",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "id": 653,
+   "fill_date": "2026-12-28",
+   "master": "duan",
+   "action": "HOLD",
+   "sym": "",
+   "reason": "福耀专注本分、全球第一，曹德旺这样的企业家我放心，拿着就好。",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "id": 654,
+   "fill_date": "2026-12-28",
+   "master": "duan",
+   "action": "HOLD",
+   "sym": "",
+   "reason": "迈瑞是能看懂的平台型器械龙头，长坡厚雪，涨了也不代表该下车。",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "id": 655,
+   "fill_date": "2026-12-28",
+   "master": "serenity",
+   "action": "SELL",
+   "sym": "920394",
+   "reason": "芳纶纸是真材料，但下游是电网和国防的慢钱，没有 capex 量产洪流，挤在 10 个仓位里占着 9.5% 的额度，不如腾出来换一个真正被量产洪流推着走的料。",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "id": 656,
+   "fill_date": "2026-12-28",
+   "master": "serenity",
+   "action": "BUY",
+   "sym": "002409",
+   "reason": "雅克科技今天 -4.2%，这正是我要的入场点——前驱体直供海力士三星的 HBM 和 3D NAND 层数堆叠，每堆一层就多吃一遍它的料，验证周期长得吓人，国内没有第二家能规模化顶上；这种全村唯一的料级卡脖子，凭什么因为跌 4 个点就不买？记住这是高波动主题票，愿意承受 30% 回",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "id": 657,
+   "fill_date": "2026-12-28",
+   "master": "druckenmiller",
+   "action": "SELL",
+   "sym": "002270",
+   "reason": "买入后一分钱没涨，三重顺风的故事没换来回馈，流动性正在退潮，我清掉不干活的仓位换现金。",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "id": 658,
+   "fill_date": "2026-12-28",
+   "master": "druckenmiller",
+   "action": "SELL",
+   "sym": "002049",
+   "reason": "军工自主可控的仓位在这轮下跌中毫无相对强度，说明资金不在这一边，趋势未兑现就先撤出。",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "id": 659,
+   "fill_date": "2026-12-28",
+   "master": "druckenmiller",
+   "action": "SELL",
+   "sym": "300346",
+   "reason": "成本到现在还在原地打转，半导体材料板块今天又全线走弱，我只留跑得动的马，不留理由多的马。",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "id": 660,
+   "fill_date": "2026-12-28",
+   "master": "druckenmiller",
+   "action": "SELL",
+   "sym": "002179",
+   "reason": "+2.8%的浮盈掩盖不了今天跟随整个板块下跌，三条顺风叠起来却没有alpha，先减，把现金留到流动性明朗。",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "id": 661,
+   "fill_date": "2026-12-28",
+   "master": "druckenmiller",
+   "action": "HOLD",
+   "sym": "",
+   "reason": "所有候选今天盘前都在下跌，普遍跌3%到9%，这是流动性退潮日，不是接飞刀的日子，宁可空仓等。",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "id": 662,
+   "fill_date": "2026-12-28",
+   "master": "sentiment",
+   "action": "SELL",
+   "sym": "002268",
+   "reason": "量子、汽车芯片、5G这些概念都不是今天资金主攻的方向，盘前0%一动不动，换手缩量，是死水；情绪票没有资金接力就没戏，所以清仓腾出现金去打资金真正在进的方向。",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "id": 663,
+   "fill_date": "2026-12-28",
+   "master": "sentiment",
+   "action": "BUY",
+   "sym": "600366",
+   "reason": "稀土永磁和机器人正是今天最热的题材，宁波韵升盘前只涨2.9%，还没被拉爆，同一题材里最不拥挤的跟随票，比+8%的英洛华安全，情绪周期仍在升温段。",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "id": 664,
+   "fill_date": "2026-12-28",
+   "master": "sentiment",
+   "action": "BUY",
+   "sym": "302132",
+   "reason": "军工+无人机+低空是地缘消息一点就着的常青情绪带，成飞是旗舰龙头，盘前+2.5%尚未被充分定价，资金共识票，不是接最后一棒。",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "id": 665,
+   "fill_date": "2026-12-28",
+   "master": "sentiment",
+   "action": "HOLD",
+   "sym": "",
+   "reason": "稀土永磁+机器人+小金属三个高热标签都在，成本附近有浮盈，板块人气正旺，趋势未破，不自己下车；但这是情绪票，反转极快，一旦放量炸板我就立刻走。",
+   "status": "pending",
+   "note": ""
   }
  ],
- "next_order_id": 648,
+ "next_order_id": 666,
  "splits": []
 }

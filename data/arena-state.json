@@ -15906,9 +15906,189 @@
    "reason": "AI 电力卖铲人这个新标签正被资金重定价，盘前基本平盘，没被抢跑，属于趋势延续里少有的不用追高的入场位；评分66 是我池子里最高的之一。",
    "status": "pending",
    "note": ""
+  },
+  {
+   "id": 1010,
+   "fill_date": "2026-12-29",
+   "master": "buffett",
+   "action": "HOLD",
+   "sym": "",
+   "reason": "台积电：全球唯一稳定量产最先进制程的代工厂，这条护城河没有变窄，跌14.9%只是市场先生的报价，不是我卖出的理由。",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "id": 1011,
+   "fill_date": "2026-12-29",
+   "master": "buffett",
+   "action": "HOLD",
+   "sym": "",
+   "reason": "VeriSign：收费桥上每年收过路费、合同允许涨价，生意本质没变，+19%也没到该落袋的蠢价——我只是不打算在别的票上再加价。",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "id": 1012,
+   "fill_date": "2026-12-29",
+   "master": "buffett",
+   "action": "HOLD",
+   "sym": "",
+   "reason": "Arch Capital：纪律承保、用别人的钱赚钱，浮存金还在复利，我找不到卖出的理由。",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "id": 1013,
+   "fill_date": "2026-12-29",
+   "master": "buffett",
+   "action": "HOLD",
+   "sym": "",
+   "reason": "BlackRock：AUM滚雪球、客户黏性极强、轻资产高回报，这是拿十年的仓位。",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "id": 1014,
+   "fill_date": "2026-12-29",
+   "master": "buffett",
+   "action": "HOLD",
+   "sym": "",
+   "reason": "Alphabet：搜索是收费站，广告主离不开、用户也离不开。跌19%只会让我更舍不得卖，而不是更想卖。",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "id": 1015,
+   "fill_date": "2026-12-29",
+   "master": "buffett",
+   "action": "HOLD",
+   "sym": "",
+   "reason": "Zoetis：动物界的雀巢，兽医换了就换不回来，平淡的一年不影响它值一辈子。",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "id": 1016,
+   "fill_date": "2026-12-29",
+   "master": "buffett",
+   "action": "HOLD",
+   "sym": "",
+   "reason": "Meta：全球广告主排着队往它的拍卖里塞钱，定价权在它手里，盘前跌1%与我无关。",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "id": 1017,
+   "fill_date": "2026-12-29",
+   "master": "buffett",
+   "action": "HOLD",
+   "sym": "",
+   "reason": "PepsiCo：Frito-Lay的货架连可口可乐都进不去。价格公道，我坐着不动。",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "id": 1018,
+   "fill_date": "2026-12-29",
+   "master": "duan",
+   "action": "HOLD",
+   "sym": "",
+   "reason": "Costco 会员费模式、台积电的制程垄断、VeriSign 的合同涨价、苹果的生态黏性——这四门生意我十年后还想拿着，盘前跌半个点不构成任何卖出的理由。",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "id": 1019,
+   "fill_date": "2026-12-29",
+   "master": "serenity",
+   "action": "BUY",
+   "sym": "LEU",
+   "reason": "盘前小幅走弱、跟着指数小幅回调，正好给我一个不用追高的进场点：美国唯一持牌的 HALEU 浓缩商，每一台先进堆和 SMR 装料都得从它手里过，四件套齐全，下游量产洪流还没走到头，这才是卡脖子位置。",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "id": 1020,
+   "fill_date": "2026-12-29",
+   "master": "druckenmiller",
+   "action": "SELL",
+   "sym": "SEZL",
+   "reason": "盘前-4%,动量马腿断了——我骑的是趋势,不是故事,趋势一转先砍再说,别等它把利润全吐回去。",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "id": 1021,
+   "fill_date": "2026-12-29",
+   "master": "druckenmiller",
+   "action": "HOLD",
+   "sym": "",
+   "reason": "AI电力短缺这条宏观主线没变,盘前还在飘红,风还在背上,骑住。",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "id": 1022,
+   "fill_date": "2026-12-29",
+   "master": "druckenmiller",
+   "action": "HOLD",
+   "sym": "",
+   "reason": "+61.8%的浮盈靠的是资金强度,盘前基本走平,没坏就不下车。",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "id": 1023,
+   "fill_date": "2026-12-29",
+   "master": "druckenmiller",
+   "action": "HOLD",
+   "sym": "",
+   "reason": "前期动量降温我收了仓,但今晨盘前+2.37%重新给强度,拿住看能不能续。",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "id": 1024,
+   "fill_date": "2026-12-29",
+   "master": "druckenmiller",
+   "action": "HOLD",
+   "sym": "",
+   "reason": "十年期结构性趋势的龙头,波动不归我管,趋势没掉头我就不动。",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "id": 1025,
+   "fill_date": "2026-12-29",
+   "master": "sentiment",
+   "action": "HOLD",
+   "sym": "",
+   "reason": "巴西银行股的资金还是那股默默配置、慢慢流入的状态，盘前只跌0.4%，情绪处于冰点，资金却没有撤出，没必要动。",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "id": 1026,
+   "fill_date": "2026-12-29",
+   "master": "sentiment",
+   "action": "HOLD",
+   "sym": "",
+   "reason": "盘前跌1.76%，价格温和回落，情绪没有崩，资金也没有跑，止损线还远；等真正出现资金放量流出再考虑退出。",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "id": 1027,
+   "fill_date": "2026-12-29",
+   "master": "sentiment",
+   "action": "HOLD",
+   "sym": "",
+   "reason": "候选全线盘前大幅上涨，CRML +19%、UAMY +14% 已到狂热段，指数反而下跌0.3%，资金在少数小盘里极度拥挤；这正是情绪见顶前最容易反转的位置，今天不追，宁可空着等回落。",
+   "status": "pending",
+   "note": ""
   }
  ],
- "next_order_id": 1010,
+ "next_order_id": 1028,
  "notes": [
   {
    "date": "2026-06-12",

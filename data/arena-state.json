@@ -16086,9 +16086,159 @@
    "reason": "候选全线盘前大幅上涨，CRML +19%、UAMY +14% 已到狂热段，指数反而下跌0.3%，资金在少数小盘里极度拥挤；这正是情绪见顶前最容易反转的位置，今天不追，宁可空着等回落。",
    "status": "pending",
    "note": ""
+  },
+  {
+   "id": 1028,
+   "fill_date": "2026-12-30",
+   "master": "buffett",
+   "action": "HOLD",
+   "sym": "",
+   "reason": "八个仓位已经满员,现金只剩三万多,今天盘前没有哪个价码让我愿意动手——好生意我继续拿住,不为了凑单去买东西,也不因为一条就业数据把别人手里的好资产贱卖。",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "id": 1029,
+   "fill_date": "2026-12-30",
+   "master": "duan",
+   "action": "HOLD",
+   "sym": "",
+   "reason": "这生意我看了二十年也挑不出毛病，会员费模式本分得很，涨跌两个点跟我没关系，拿着。",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "id": 1030,
+   "fill_date": "2026-12-30",
+   "master": "duan",
+   "action": "HOLD",
+   "sym": "",
+   "reason": "账面上亏16%只是价格的事，制程第一的地位没变，别人替它养研发养客户的结构没变，这种生意我不会因为跌了就卖。",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "id": 1031,
+   "fill_date": "2026-12-30",
+   "master": "duan",
+   "action": "HOLD",
+   "sym": "",
+   "reason": "合同涨价、什么都不用做就收钱，最近还涨了两成，好生意正常表现，没理由动它。",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "id": 1032,
+   "fill_date": "2026-12-30",
+   "master": "duan",
+   "action": "HOLD",
+   "sym": "",
+   "reason": "生态黏性和用户体验都还在，盘前平了一点无所谓，看懂了就拿住。",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "id": 1033,
+   "fill_date": "2026-12-30",
+   "master": "duan",
+   "action": "HOLD",
+   "sym": "",
+   "reason": "四个仓位已经满了，现金就那点零头；候选里都是好生意但也不便宜，盘前还在跌，没到我要动手的价，宁可空着也不为买满去追。",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "id": 1034,
+   "fill_date": "2026-12-30",
+   "master": "serenity",
+   "action": "BUY",
+   "sym": "LEU",
+   "reason": "美国唯一持牌 HALEU 浓缩商,先进堆和 SMR 每装一次料都得从这条管子走——盘前 -1% 是送钱价,不是坏消息,我要的是 pre-rerating 的入场点。",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "id": 1035,
+   "fill_date": "2026-12-30",
+   "master": "serenity",
+   "action": "HOLD",
+   "sym": "",
+   "reason": "其余持仓全线小跌但瓶颈逻辑一条没破,OLED/PPTA 若触及机械止损交给引擎,我不砍不断裂的卡位。",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "id": 1036,
+   "fill_date": "2026-12-30",
+   "master": "druckenmiller",
+   "action": "BUY",
+   "sym": "XE",
+   "reason": "纳指盘前 -0.58% 全场杀估值,它却逆势 +2.54%——AI 要电、政策要核,风还在往这边吹,而且 $10 出头的价位意味着弹性最大、还没被机构定价完,这正是我要的载体。",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "id": 1037,
+   "fill_date": "2026-12-30",
+   "master": "druckenmiller",
+   "action": "BUY",
+   "sym": "CEG",
+   "reason": "同一条流动性大趋势里更干净的电力龙头,盘前 +1.37% 逆势走强,不追已经跑疯的科技股,只加顺风那头还在涨的马。",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "id": 1038,
+   "fill_date": "2026-12-30",
+   "master": "druckenmiller",
+   "action": "HOLD",
+   "sym": "",
+   "reason": "其余持仓趋势没坏,不动。",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "id": 1039,
+   "fill_date": "2026-12-30",
+   "master": "sentiment",
+   "action": "HOLD",
+   "sym": "",
+   "reason": "BBD 盘前 -0.40%，仍在冰点区的横盘；高股息和新兴市场配置资金还没走，我在等情绪真正修复的那一刻，不急着动。",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "id": 1040,
+   "fill_date": "2026-12-30",
+   "master": "sentiment",
+   "action": "HOLD",
+   "sym": "",
+   "reason": "ELPC 盘前 +0.57%，逆着大盘走强，巴西重估这条线的资金还在温和流入，顺势继续持有。",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "id": 1041,
+   "fill_date": "2026-12-30",
+   "master": "sentiment",
+   "action": "HOLD",
+   "sym": "",
+   "reason": "CRML 盘前 +19%、ALOY +5.7%：稀土情绪已经不在建仓段，价格正在朝着狂热推进；我不能去接最后一棒，即使评分高也不追。",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "id": 1042,
+   "fill_date": "2026-12-30",
+   "master": "sentiment",
+   "action": "HOLD",
+   "sym": "",
+   "reason": "ORLA +5.6%、INSW +6.1%、ECO +4.4% 都是跳空高开；指数盘前普跌，它们反而逆势爆拉，说明拥挤度在快速累积，情绪反转会极快，我宁可空仓等回落。",
+   "status": "pending",
+   "note": ""
   }
  ],
- "next_order_id": 1028,
+ "next_order_id": 1043,
  "notes": [
   {
    "date": "2026-06-12",

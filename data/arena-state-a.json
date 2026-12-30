@@ -16489,8 +16489,148 @@
    "reason": "稀土永磁+机器人+小金属三个高热标签都在，成本附近有浮盈，板块人气正旺，趋势未破，不自己下车；但这是情绪票，反转极快，一旦放量炸板我就立刻走。",
    "status": "expired",
    "note": "撮合日 2026-12-29 ≠ 下单日 2026-12-28"
+  },
+  {
+   "id": 666,
+   "fill_date": "2026-12-30",
+   "master": "buffett",
+   "action": "HOLD",
+   "sym": "",
+   "reason": "八仓已满，现金只剩六万多；今天跌的这几只再好，也不值得我卖掉手里更懂的生意去换——为一次日内回撤调仓，那是交易，不是投资。",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "id": 667,
+   "fill_date": "2026-12-30",
+   "master": "buffett",
+   "action": "HOLD",
+   "sym": "",
+   "reason": "万华这股我按成本价拿着，MDI 的全球寡头地位没变；平盘不涨不跌，不构成任何行动的借口。",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "id": 668,
+   "fill_date": "2026-12-30",
+   "master": "buffett",
+   "action": "HOLD",
+   "sym": "",
+   "reason": "豪迈浮亏 5%，可隐形冠军的份额和客户黏性还在；我买的是生意，不是报价单，跌了不等于错了。",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "id": 669,
+   "fill_date": "2026-12-30",
+   "master": "duan",
+   "action": "HOLD",
+   "sym": "",
+   "reason": "茅台、五粮液、福耀、迈瑞都是我拿得住的生意，价格涨了反而更该坐得住，不折腾。",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "id": 670,
+   "fill_date": "2026-12-30",
+   "master": "duan",
+   "action": "HOLD",
+   "sym": "",
+   "reason": "汾酒、万华都看得懂，可账户只剩六万多现金，买不起整仓；为了买满去动好仓位，那就是犯蠢。",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "id": 671,
+   "fill_date": "2026-12-30",
+   "master": "duan",
+   "action": "HOLD",
+   "sym": "",
+   "reason": "上海钢联、联瑞新材今天在跌，跌不代表便宜；没看懂到愿意重仓的份上，就不接。",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "id": 672,
+   "fill_date": "2026-12-30",
+   "master": "serenity",
+   "action": "SELL",
+   "sym": "002428",
+   "reason": "云南锗业讲的是 InP 衬底的故事，可它真正的主业还是锗；InP 只是这块主业务里的一小块，纯度不够，-12.7% 也证明市场根本没把它当那个唯一标的来定价。我换成更纯的瓶颈。",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "id": 673,
+   "fill_date": "2026-12-30",
+   "master": "serenity",
+   "action": "BUY",
+   "sym": "300408",
+   "reason": "三环是材料层的硬命中——MLCC 陶瓷粉大陆唯一规模化自供、光纤插芯全球份额第一，这两块都离不开它，今天 -3.8% 不是追高，是把不够纯的筹码换成分得清成色的瓶颈。",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "id": 674,
+   "fill_date": "2026-12-30",
+   "master": "druckenmiller",
+   "action": "SELL",
+   "sym": "002270",
+   "reason": "华明装备是我这堆票里唯一不涨不跌、资金不认的，光是占着仓位不干活就是负赔率；趁没伤先腾出现金，纪律就是换掉不工作的马。",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "id": 675,
+   "fill_date": "2026-12-30",
+   "master": "druckenmiller",
+   "action": "BUY",
+   "sym": "001280",
+   "reason": "中国铀业盘前零涨幅——没被追、没被抢筹，但核电复兴+AI数据中心吃电+全球铀供给缺口这三条宏观顺风是真瓶颈、真卡口；流动性的风往电力上游吹，这是表达该判断最猛且尚未 rerating 的载体，赔率不对称，上。",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "id": 676,
+   "fill_date": "2026-12-30",
+   "master": "sentiment",
+   "action": "SELL",
+   "sym": "300946",
+   "reason": "机器人执行器小盘里拥挤度最高、我账户上最弱的一环，情绪一旦退潮这类票最先没人接，先断掉。",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "id": 677,
+   "fill_date": "2026-12-30",
+   "master": "sentiment",
+   "action": "SELL",
+   "sym": "301626",
+   "reason": "百元小盘流动性薄，荣耀概念已不新鲜，资金一转场就没承接，-3.3%的浮亏没必要硬扛。",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "id": 678,
+   "fill_date": "2026-12-30",
+   "master": "sentiment",
+   "action": "BUY",
+   "sym": "000568",
+   "reason": "白酒情绪正在冰点，今晨+2%是资金试探性回流的迹象，拥挤度最低，我觉得冰点后的第一根阳线值得小仓埋伏。",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "id": 679,
+   "fill_date": "2026-12-30",
+   "master": "sentiment",
+   "action": "HOLD",
+   "sym": "",
+   "reason": "其余持仓不动：稀土永磁和电科网安还在热，航亚、至纯先给它们一次机会。",
+   "status": "pending",
+   "note": ""
   }
  ],
- "next_order_id": 666,
+ "next_order_id": 680,
  "splits": []
 }

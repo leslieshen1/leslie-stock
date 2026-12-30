@@ -2,9 +2,9 @@
  "cash": {
   "buffett": 62455.0,
   "duan": 62445.0,
-  "serenity": 2262.0,
-  "druckenmiller": 44917.0,
-  "sentiment": 93767.0
+  "serenity": 8405.0,
+  "druckenmiller": 46977.0,
+  "sentiment": 201768.0
  },
  "positions": [
   {
@@ -89,13 +89,6 @@
    "sym": "301269",
    "shares": 700,
    "entry": 94.03,
-   "entry_date": "2026-07-20"
-  },
-  {
-   "master": "serenity",
-   "sym": "002428",
-   "shares": 1000,
-   "entry": 67.58,
    "entry_date": "2026-07-20"
   },
   {
@@ -197,13 +190,6 @@
    "entry_date": "2026-12-24"
   },
   {
-   "master": "druckenmiller",
-   "sym": "002270",
-   "shares": 2800,
-   "entry": 20.01,
-   "entry_date": "2026-12-24"
-  },
-  {
    "master": "serenity",
    "sym": "605589",
    "shares": 2100,
@@ -233,13 +219,6 @@
   },
   {
    "master": "sentiment",
-   "sym": "300946",
-   "shares": 2400,
-   "entry": 51.97,
-   "entry_date": "2026-12-29"
-  },
-  {
-   "master": "sentiment",
    "sym": "603690",
    "shares": 6600,
    "entry": 18.9,
@@ -253,11 +232,25 @@
    "entry_date": "2026-12-29"
   },
   {
+   "master": "serenity",
+   "sym": "300408",
+   "shares": 900,
+   "entry": 59.63,
+   "entry_date": "2026-12-30"
+  },
+  {
+   "master": "druckenmiller",
+   "sym": "001280",
+   "shares": 1100,
+   "entry": 48.96,
+   "entry_date": "2026-12-30"
+  },
+  {
    "master": "sentiment",
-   "sym": "301626",
-   "shares": 600,
-   "entry": 198.6,
-   "entry_date": "2026-12-29"
+   "sym": "000568",
+   "shares": 1300,
+   "entry": 93.35,
+   "entry_date": "2026-12-30"
   }
  ],
  "nav": [
@@ -3235,6 +3228,31 @@
    "master": "sentiment",
    "date": "2026-12-29",
    "nav": 843611.0
+  },
+  {
+   "master": "buffett",
+   "date": "2026-12-30",
+   "nav": 1139614.0
+  },
+  {
+   "master": "duan",
+   "date": "2026-12-30",
+   "nav": 1222695.0
+  },
+  {
+   "master": "serenity",
+   "date": "2026-12-30",
+   "nav": 626305.0
+  },
+  {
+   "master": "druckenmiller",
+   "date": "2026-12-30",
+   "nav": 500099.0
+  },
+  {
+   "master": "sentiment",
+   "date": "2026-12-30",
+   "nav": 824786.0
   }
  ],
  "trades": [
@@ -9837,6 +9855,76 @@
    "price": 198.6,
    "reason": "荣耀概念+AI散热+百元小盘,题材和资金高度共振。",
    "src": "rule"
+  },
+  {
+   "date": "2026-12-30",
+   "master": "serenity",
+   "side": "SELL",
+   "sym": "002428",
+   "shares": 1000,
+   "price": 59.81,
+   "reason": "云南锗业讲的是 InP 衬底的故事，可它真正的主业还是锗；InP 只是这块主业务里的一小块，纯度不够，-12.7% 也证明市场根本没把它当那个唯一标的来定价。我换成更纯的瓶颈。",
+   "src": "ai"
+  },
+  {
+   "date": "2026-12-30",
+   "master": "serenity",
+   "side": "BUY",
+   "sym": "300408",
+   "shares": 900,
+   "price": 59.63,
+   "reason": "三环是材料层的硬命中——MLCC 陶瓷粉大陆唯一规模化自供、光纤插芯全球份额第一，这两块都离不开它，今天 -3.8% 不是追高，是把不够纯的筹码换成分得清成色的瓶颈。",
+   "src": "ai"
+  },
+  {
+   "date": "2026-12-30",
+   "master": "druckenmiller",
+   "side": "SELL",
+   "sym": "002270",
+   "shares": 2800,
+   "price": 19.97,
+   "reason": "华明装备是我这堆票里唯一不涨不跌、资金不认的，光是占着仓位不干活就是负赔率；趁没伤先腾出现金，纪律就是换掉不工作的马。",
+   "src": "ai"
+  },
+  {
+   "date": "2026-12-30",
+   "master": "druckenmiller",
+   "side": "BUY",
+   "sym": "001280",
+   "shares": 1100,
+   "price": 48.96,
+   "reason": "中国铀业盘前零涨幅——没被追、没被抢筹，但核电复兴+AI数据中心吃电+全球铀供给缺口这三条宏观顺风是真瓶颈、真卡口；流动性的风往电力上游吹，这是表达该判断最猛且尚未 rerating 的载体，赔率不对称，上。",
+   "src": "ai"
+  },
+  {
+   "date": "2026-12-30",
+   "master": "sentiment",
+   "side": "SELL",
+   "sym": "300946",
+   "shares": 2400,
+   "price": 46.97,
+   "reason": "-9.6% 触止损,情绪票不恋战,反转比谁都快",
+   "src": "rule"
+  },
+  {
+   "date": "2026-12-30",
+   "master": "sentiment",
+   "side": "SELL",
+   "sym": "301626",
+   "shares": 600,
+   "price": 194.38,
+   "reason": "百元小盘流动性薄，荣耀概念已不新鲜，资金一转场就没承接，-3.3%的浮亏没必要硬扛。",
+   "src": "ai"
+  },
+  {
+   "date": "2026-12-30",
+   "master": "sentiment",
+   "side": "BUY",
+   "sym": "000568",
+   "shares": 1300,
+   "price": 93.35,
+   "reason": "白酒情绪正在冰点，今晨+2%是资金试探性回流的迹象，拥挤度最低，我觉得冰点后的第一根阳线值得小仓埋伏。",
+   "src": "ai"
   }
  ],
  "orders": [
@@ -16497,7 +16585,7 @@
    "action": "HOLD",
    "sym": "",
    "reason": "八仓已满，现金只剩六万多；今天跌的这几只再好，也不值得我卖掉手里更懂的生意去换——为一次日内回撤调仓，那是交易，不是投资。",
-   "status": "pending",
+   "status": "filled",
    "note": ""
   },
   {
@@ -16507,7 +16595,7 @@
    "action": "HOLD",
    "sym": "",
    "reason": "万华这股我按成本价拿着，MDI 的全球寡头地位没变；平盘不涨不跌，不构成任何行动的借口。",
-   "status": "pending",
+   "status": "filled",
    "note": ""
   },
   {
@@ -16517,7 +16605,7 @@
    "action": "HOLD",
    "sym": "",
    "reason": "豪迈浮亏 5%，可隐形冠军的份额和客户黏性还在；我买的是生意，不是报价单，跌了不等于错了。",
-   "status": "pending",
+   "status": "filled",
    "note": ""
   },
   {
@@ -16527,7 +16615,7 @@
    "action": "HOLD",
    "sym": "",
    "reason": "茅台、五粮液、福耀、迈瑞都是我拿得住的生意，价格涨了反而更该坐得住，不折腾。",
-   "status": "pending",
+   "status": "filled",
    "note": ""
   },
   {
@@ -16537,7 +16625,7 @@
    "action": "HOLD",
    "sym": "",
    "reason": "汾酒、万华都看得懂，可账户只剩六万多现金，买不起整仓；为了买满去动好仓位，那就是犯蠢。",
-   "status": "pending",
+   "status": "filled",
    "note": ""
   },
   {
@@ -16547,7 +16635,7 @@
    "action": "HOLD",
    "sym": "",
    "reason": "上海钢联、联瑞新材今天在跌，跌不代表便宜；没看懂到愿意重仓的份上，就不接。",
-   "status": "pending",
+   "status": "filled",
    "note": ""
   },
   {
@@ -16557,7 +16645,7 @@
    "action": "SELL",
    "sym": "002428",
    "reason": "云南锗业讲的是 InP 衬底的故事，可它真正的主业还是锗；InP 只是这块主业务里的一小块，纯度不够，-12.7% 也证明市场根本没把它当那个唯一标的来定价。我换成更纯的瓶颈。",
-   "status": "pending",
+   "status": "filled",
    "note": ""
   },
   {
@@ -16567,7 +16655,7 @@
    "action": "BUY",
    "sym": "300408",
    "reason": "三环是材料层的硬命中——MLCC 陶瓷粉大陆唯一规模化自供、光纤插芯全球份额第一，这两块都离不开它，今天 -3.8% 不是追高，是把不够纯的筹码换成分得清成色的瓶颈。",
-   "status": "pending",
+   "status": "filled",
    "note": ""
   },
   {
@@ -16577,7 +16665,7 @@
    "action": "SELL",
    "sym": "002270",
    "reason": "华明装备是我这堆票里唯一不涨不跌、资金不认的，光是占着仓位不干活就是负赔率；趁没伤先腾出现金，纪律就是换掉不工作的马。",
-   "status": "pending",
+   "status": "filled",
    "note": ""
   },
   {
@@ -16587,7 +16675,7 @@
    "action": "BUY",
    "sym": "001280",
    "reason": "中国铀业盘前零涨幅——没被追、没被抢筹，但核电复兴+AI数据中心吃电+全球铀供给缺口这三条宏观顺风是真瓶颈、真卡口；流动性的风往电力上游吹，这是表达该判断最猛且尚未 rerating 的载体，赔率不对称，上。",
-   "status": "pending",
+   "status": "filled",
    "note": ""
   },
   {
@@ -16597,8 +16685,8 @@
    "action": "SELL",
    "sym": "300946",
    "reason": "机器人执行器小盘里拥挤度最高、我账户上最弱的一环，情绪一旦退潮这类票最先没人接，先断掉。",
-   "status": "pending",
-   "note": ""
+   "status": "rejected",
+   "note": "未持有或无行情(可能已被机械止损)"
   },
   {
    "id": 677,
@@ -16607,7 +16695,7 @@
    "action": "SELL",
    "sym": "301626",
    "reason": "百元小盘流动性薄，荣耀概念已不新鲜，资金一转场就没承接，-3.3%的浮亏没必要硬扛。",
-   "status": "pending",
+   "status": "filled",
    "note": ""
   },
   {
@@ -16617,7 +16705,7 @@
    "action": "BUY",
    "sym": "000568",
    "reason": "白酒情绪正在冰点，今晨+2%是资金试探性回流的迹象，拥挤度最低，我觉得冰点后的第一根阳线值得小仓埋伏。",
-   "status": "pending",
+   "status": "filled",
    "note": ""
   },
   {
@@ -16627,7 +16715,7 @@
    "action": "HOLD",
    "sym": "",
    "reason": "其余持仓不动：稀土永磁和电科网安还在热，航亚、至纯先给它们一次机会。",
-   "status": "pending",
+   "status": "filled",
    "note": ""
   }
  ],

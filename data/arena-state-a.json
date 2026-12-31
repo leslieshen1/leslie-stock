@@ -16717,8 +16717,138 @@
    "reason": "其余持仓不动：稀土永磁和电科网安还在热，航亚、至纯先给它们一次机会。",
    "status": "filled",
    "note": ""
+  },
+  {
+   "id": 680,
+   "fill_date": "2026-12-31",
+   "master": "buffett",
+   "action": "HOLD",
+   "sym": "",
+   "reason": "八个仓位已占满，现金只有六万出头，远不够一个完整仓位；候选里今日普遍小幅上涨，没有哪一只便宜到值得我卖掉手上更好的生意去换，宁可空着现金等好价。",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "id": 681,
+   "fill_date": "2026-12-31",
+   "master": "duan",
+   "action": "HOLD",
+   "sym": "",
+   "reason": "茅台、五粮液、福耀、迈瑞这四家我都看得懂，做了十年生意也不差，文化也还本分；既然已经拿着，就不会为了换一家好公司去卖另一家好公司。万华化学是好公司，盘前也只涨 0.4%，价位不算高，可四仓已经满了，手上的现金开不出新的一仓，那就不折腾，等价格回到让我心里舒服的位置再说。",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "id": 682,
+   "fill_date": "2026-12-31",
+   "master": "serenity",
+   "action": "HOLD",
+   "sym": "",
+   "reason": "满仓十只瓶颈股、现金只剩八千块,连一仓9.5%的钱都凑不出;要凑就得砍掉一个真瓶颈去换另一个——这不是配置,是瞎折腾,我不干。",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "id": 683,
+   "fill_date": "2026-12-31",
+   "master": "serenity",
+   "action": "HOLD",
+   "sym": "",
+   "reason": "东华测试今天+15.1%、奥来德+4.9%、三花+3.4%全是情绪爆拉,评分84也不是让我去接最后一棒的理由;中国稀土-0.1%、云南锗业+1.6%还在平位,但没钱买就是买不了,不追。",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "id": 684,
+   "fill_date": "2026-12-31",
+   "master": "serenity",
+   "action": "HOLD",
+   "sym": "",
+   "reason": "兆威+59%、盛科+35%,涨上去了我也不减:真卡脖子被市场认出来不是卖出理由,我这套框架里没有'贵了就换手'这一条。",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "id": 685,
+   "fill_date": "2026-12-31",
+   "master": "druckenmiller",
+   "action": "SELL",
+   "sym": "001280",
+   "reason": "铀的故事讲得再大,盘面不给面子就是不给面子——持仓里最弱的一匹马,赚1.3%还没跑出趋势,砍掉换更强的。",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "id": 686,
+   "fill_date": "2026-12-31",
+   "master": "druckenmiller",
+   "action": "BUY",
+   "sym": "002979",
+   "reason": "机器人和AI算力是此刻流动性最猛的浪头,雷赛是这条线上弹性最足的载体,+4.1%说明资金已经站队,顺风骑上去,错了就砍。",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "id": 687,
+   "fill_date": "2026-12-31",
+   "master": "sentiment",
+   "action": "SELL",
+   "sym": "000568",
+   "reason": "白酒就是死水——没资金、没催化、没预期差,冰点埋伏守了一整天也没等到北向回流,情绪资金全扑在信创算力上,这笔钱挪去有量的地方。",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "id": 688,
+   "fill_date": "2026-12-31",
+   "master": "sentiment",
+   "action": "BUY",
+   "sym": "600845",
+   "reason": "信创算力+液冷+腾讯云三重加柴,+8%不算接最后一棒,宝信这种中盘股有机构带量的资金共识,还没到拥挤毁灭的程度。",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "id": 689,
+   "fill_date": "2026-12-31",
+   "master": "sentiment",
+   "action": "HOLD",
+   "sym": "",
+   "reason": "稀土永磁加机器人还是高热区,资金还在场,小赚不必急着丢。",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "id": 690,
+   "fill_date": "2026-12-31",
+   "master": "sentiment",
+   "action": "HOLD",
+   "sym": "",
+   "reason": "+14.5%的盈利仓位,量子+车芯的多概念让资金容易点火,趋势没破就先坐车,但情绪反转极快,随时准备跑。",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "id": 691,
+   "fill_date": "2026-12-31",
+   "master": "sentiment",
+   "action": "HOLD",
+   "sym": "",
+   "reason": "-4.6%已经贴着机械止损线,三标签的故事还在但资金没给量,守住不动,跌破就交给引擎。",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "id": 692,
+   "fill_date": "2026-12-31",
+   "master": "sentiment",
+   "action": "HOLD",
+   "sym": "",
+   "reason": "军工和商业航发是机构长线偏好,情绪稳、没人挤,不折腾。",
+   "status": "pending",
+   "note": ""
   }
  ],
- "next_order_id": 680,
+ "next_order_id": 693,
  "splits": []
 }

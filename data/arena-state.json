@@ -16236,9 +16236,119 @@
    "reason": "ORLA +5.6%、INSW +6.1%、ECO +4.4% 都是跳空高开；指数盘前普跌，它们反而逆势爆拉，说明拥挤度在快速累积，情绪反转会极快，我宁可空仓等回落。",
    "status": "pending",
    "note": ""
+  },
+  {
+   "id": 1043,
+   "fill_date": "2026-12-31",
+   "master": "buffett",
+   "action": "HOLD",
+   "sym": "",
+   "reason": "今天盘前只是利率恐惧退潮带来的β反弹，不是哪门生意变了内在价值。八仓已满，现金只够意思一下，没有哪只跌到我会拍桌子的价格——好生意照拿，不追涨，不为了买满而买。",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "id": 1044,
+   "fill_date": "2026-12-31",
+   "master": "duan",
+   "action": "HOLD",
+   "sym": "",
+   "reason": "Costco 这生意我看了二十年也没挑出毛病，会员费模式本分到极致，7%的浮盈波动跟我没关系，拿着。",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "id": 1045,
+   "fill_date": "2026-12-31",
+   "master": "duan",
+   "action": "HOLD",
+   "sym": "",
+   "reason": "台积电跌16%只是市场在给它定价情绪，不是生意变坏了——全世界最先进的制程还是它做，别人替它养客户，这种公司我不会因为账面浮亏就卖。",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "id": 1046,
+   "fill_date": "2026-12-31",
+   "master": "duan",
+   "action": "HOLD",
+   "sym": "",
+   "reason": "VeriSign 是那种什么都不用做、合同到期还能涨价的收费站，22%浮盈我一分不想动。",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "id": 1047,
+   "fill_date": "2026-12-31",
+   "master": "duan",
+   "action": "HOLD",
+   "sym": "",
+   "reason": "苹果生态和用户本分我看懂了，盘前跌1%跟我判断这门生意毫无关系，不为波动做交易。",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "id": 1048,
+   "fill_date": "2026-12-31",
+   "master": "serenity",
+   "action": "BUY",
+   "sym": "LEU",
+   "reason": "全市场都在被砸,它跟着跌1.8%不是逻辑坏了,是美国唯一持牌HALEU浓缩商这个单点没人能替代,先进堆和SMR的装料洪流还没开始兑现,此刻还是pre-rerating的价钱,我按9.5%NAV建仓。",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "id": 1049,
+   "fill_date": "2026-12-31",
+   "master": "druckenmiller",
+   "action": "SELL",
+   "sym": "BB",
+   "reason": "盘前+11.66%的跳空就是流动性送给你的出场机会：一只已经赚了79%的动量股，在全市场-0.9%、罗素-1.55%的日子里逆势冲高，我不等它回落，直接把整仓卖给追高的人。",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "id": 1050,
+   "fill_date": "2026-12-31",
+   "master": "druckenmiller",
+   "action": "SELL",
+   "sym": "TENB",
+   "reason": "+39.7%的利润加上盘前+4.65%的逆势拉升，正是好价钱；近5日动量本来就在降温，趋势的边际在变坏，顺势兑现，而不是守着它等大盘把我拖下水。",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "id": 1051,
+   "fill_date": "2026-12-31",
+   "master": "druckenmiller",
+   "action": "HOLD",
+   "sym": "",
+   "reason": "TLN、LLY、SEZL今天都在小跌，但AI电力短缺和肥胖症这两条宏观主趋势没有变化，止损还没触发，也没有理由砍掉仓位——只要大方向还在，就不和它作对。",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "id": 1052,
+   "fill_date": "2026-12-31",
+   "master": "sentiment",
+   "action": "HOLD",
+   "sym": "",
+   "reason": "巴西价值、高股息这条线本身不拥挤，也没有情绪极值；盘前-0.27%属于被大盘拖累的正常回撤。筹码结构没有被破坏，恐慌盘没有出现，我拿住等资金重新回流。",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "id": 1053,
+   "fill_date": "2026-12-31",
+   "master": "sentiment",
+   "action": "HOLD",
+   "sym": "",
+   "reason": "盘前-0.66%是跟着罗素-1.55%跌的，本身没有资金出逃的痕迹；情绪温和顺风，还没变成单边行情，不急着在没有资金流证据时砍掉。",
+   "status": "pending",
+   "note": ""
   }
  ],
- "next_order_id": 1043,
+ "next_order_id": 1054,
  "notes": [
   {
    "date": "2026-06-12",

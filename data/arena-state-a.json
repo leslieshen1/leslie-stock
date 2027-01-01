@@ -16918,8 +16918,208 @@
    "reason": "军工和商业航发是机构长线偏好,情绪稳、没人挤,不折腾。",
    "status": "filled",
    "note": ""
+  },
+  {
+   "id": 693,
+   "fill_date": "2027-01-01",
+   "master": "buffett",
+   "action": "HOLD",
+   "sym": "",
+   "reason": "全球汽车玻璃霸主，护城河没变，+21.5% 的浮盈不代表生意变坏，继续拿着。",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "id": 694,
+   "fill_date": "2027-01-01",
+   "master": "buffett",
+   "action": "HOLD",
+   "sym": "",
+   "reason": "高端白酒是教科书级的宽护城河，77 块的价格仍在合理区间，不卖也不追。",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "id": 695,
+   "fill_date": "2027-01-01",
+   "master": "buffett",
+   "action": "HOLD",
+   "sym": "",
+   "reason": "近乎永续的水电资产，现金流像债券，这种生意我从不因为几块钱波动去折腾。",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "id": 696,
+   "fill_date": "2027-01-01",
+   "master": "buffett",
+   "action": "HOLD",
+   "sym": "",
+   "reason": "白电龙头，现金流强、分红稳，19.5% 浮盈不构成卖出的理由。",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "id": 697,
+   "fill_date": "2027-01-01",
+   "master": "buffett",
+   "action": "HOLD",
+   "sym": "",
+   "reason": "零售银行里少有的真护城河，低成本负债还在，继续持有。",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "id": 698,
+   "fill_date": "2027-01-01",
+   "master": "buffett",
+   "action": "HOLD",
+   "sym": "",
+   "reason": "教材专营牌照 + 区域垄断 + 净现金，好生意配好价，没有更好的去处就不动。",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "id": 699,
+   "fill_date": "2027-01-01",
+   "master": "buffett",
+   "action": "HOLD",
+   "sym": "",
+   "reason": "轮胎模具隐形冠军，份额和客户黏性是真的，-1.4% 只是噪音。",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "id": 700,
+   "fill_date": "2027-01-01",
+   "master": "buffett",
+   "action": "HOLD",
+   "sym": "",
+   "reason": "MDI 全球寡头、成本曲线最低端，价格没到该卖的地步。",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "id": 701,
+   "fill_date": "2027-01-01",
+   "master": "buffett",
+   "action": "HOLD",
+   "sym": "",
+   "reason": "候选里联瑞新材、派林生物的价格确实回到了能看的区间，但我手上八个好生意没一个变坏，现金只有六万多，卖掉一个好生意去买另一个好生意不是我的做法——宁可空着现金等真正的蠢价。",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "id": 702,
+   "fill_date": "2027-01-01",
+   "master": "duan",
+   "action": "HOLD",
+   "sym": "",
+   "reason": "四个持仓都是我看得懂的好生意,没到该卖的时候;手上现金六万多,连一手茅台都不够,想加仓也没弹药。",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "id": 703,
+   "fill_date": "2027-01-01",
+   "master": "duan",
+   "action": "HOLD",
+   "sym": "",
+   "reason": "钢联、万华、汾酒、联瑞的评分都是80,但今天都是平开,没有任何一个便宜到让我愿意卖掉好公司去换——好生意不便宜就不动手。",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "id": 704,
+   "fill_date": "2027-01-01",
+   "master": "serenity",
+   "action": "SELL",
+   "sym": "300408",
+   "reason": "三环的陶瓷粉是真本事，但于我的框架偏材料层广度，缺单点死结；MLCC 扩产周期一来供给端一摊开，就不再是全村唯一。",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "id": 705,
+   "fill_date": "2027-01-01",
+   "master": "serenity",
+   "action": "SELL",
+   "sym": "605589",
+   "reason": "圣泉的电子树脂逻辑仍然成立，只是这条路已被充分讨论、供应商数得过来也数得比过去多；我宁愿把这份仓位换成更冷、更无可替代的单点。",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "id": 706,
+   "fill_date": "2027-01-01",
+   "master": "serenity",
+   "action": "BUY",
+   "sym": "002428",
+   "reason": "云南锗业是 InP 衬底 A 股唯一的纯标，AI 光通信最硬的料级卡脖子——光学芯片厂建产能绕不过这块料，它已经跌回冷静价位，正好借着中际旭创、新易盛们的放量洪流吃它的 BOM；高波动主题票的风险我认。",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "id": 707,
+   "fill_date": "2027-01-01",
+   "master": "serenity",
+   "action": "BUY",
+   "sym": "002050",
+   "reason": "三花智控是 Optimus 灵巧手已认证的少数节点，精密阀件全村量产卡位就这一家；机器人量产洪流未至，股价也没被拉爆，这正符合我定义的方向性做多；风险是它的走势紧跟特斯拉的量产进度，这一点要接受。",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "id": 708,
+   "fill_date": "2027-01-01",
+   "master": "druckenmiller",
+   "action": "SELL",
+   "sym": "002979",
+   "reason": "雷赛智能买进后一直在成本附近趴着,动量这匹马已经停下,趋势不再兑现就走——错了快砍,不跟仓位谈恋爱。",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "id": 709,
+   "fill_date": "2027-01-01",
+   "master": "druckenmiller",
+   "action": "BUY",
+   "sym": "001280",
+   "reason": "AI数据中心吃电+核电复兴+全球铀供应缺口,这是流动性大潮下游的新故事,还没被机构坐满;用停滞的动量换这条赔率更不对称的马。",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "id": 710,
+   "fill_date": "2027-01-01",
+   "master": "sentiment",
+   "action": "SELL",
+   "sym": "603690",
+   "reason": "三个标签叠加却盘前毫无承接、昨收阴跌，这是典型题材拥挤后资金撤离的走势；等不到增量资金，就先撤，别等到机械止损替你割。",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "id": 711,
+   "fill_date": "2027-01-01",
+   "master": "sentiment",
+   "action": "HOLD",
+   "sym": "",
+   "reason": "军工和商业航发是机构底仓方向，股价仍在成本附近，盘前没有抛压迹象，继续持有、让它跟风，但明确一点：情绪反转极快，一旦放量长阴我立刻走。",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "id": 712,
+   "fill_date": "2027-01-01",
+   "master": "sentiment",
+   "action": "HOLD",
+   "sym": "",
+   "reason": "AI算力加液冷题材仍在，股价基本持平，属于没有资金进、也没有资金出的僵持阶段；先不动，等开盘半小时看量能再定去留。",
+   "status": "pending",
+   "note": ""
   }
  ],
- "next_order_id": 693,
+ "next_order_id": 713,
  "splits": []
 }

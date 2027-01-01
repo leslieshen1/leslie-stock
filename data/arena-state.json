@@ -16346,9 +16346,89 @@
    "reason": "盘前-0.66%是跟着罗素-1.55%跌的，本身没有资金出逃的痕迹；情绪温和顺风，还没变成单边行情，不急着在没有资金流证据时砍掉。",
    "status": "pending",
    "note": ""
+  },
+  {
+   "id": 1054,
+   "fill_date": "2027-01-01",
+   "master": "buffett",
+   "action": "HOLD",
+   "sym": "",
+   "reason": "八仓已满，手头现金才三万多，今天这盘前下跌还没跌到让我愿意拿好生意去换更好生意的地步——什么都不做也是决策。",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "id": 1055,
+   "fill_date": "2027-01-01",
+   "master": "buffett",
+   "action": "HOLD",
+   "sym": "",
+   "reason": "TSM和GOOG浮亏两成，但亏的是价格不是生意：最先进制程的代工和全球搜索的收费站都还在收钱，账面红的不是卖出的理由。",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "id": 1056,
+   "fill_date": "2027-01-01",
+   "master": "buffett",
+   "action": "HOLD",
+   "sym": "",
+   "reason": "候选名单个个都是好公司，可COST还在一千美元上方、其他票盘前也就跌一两个点，这点折扣换不到安全边际，我宁可坐着等。",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "id": 1057,
+   "fill_date": "2027-01-01",
+   "master": "duan",
+   "action": "HOLD",
+   "sym": "",
+   "reason": "这四个生意我都看懂了,跌一点不算事,不折腾。",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "id": 1058,
+   "fill_date": "2027-01-01",
+   "master": "serenity",
+   "action": "BUY",
+   "sym": "LEU",
+   "reason": "美国唯一持牌 HALEU 浓缩商,先进堆和 SMR 装料全得从这条管子过——今天只是跟着大盘被砸 -1.2%,不是故事破了,是给了我一个不用追高的入场价,整仓拿下。",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "id": 1059,
+   "fill_date": "2027-01-01",
+   "master": "sentiment",
+   "action": "HOLD",
+   "sym": "",
+   "reason": "BBD 盘前持平，既没有继续恶化，也没有出现资金踩踏；巴西高股息题材本来就不拥挤，现在还没到情绪冰点该割肉的位置，继续持有并等待价值资金与 EM 配置资金的接力。",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "id": 1060,
+   "fill_date": "2027-01-01",
+   "master": "sentiment",
+   "action": "HOLD",
+   "sym": "",
+   "reason": "ELPC 盘前 -0.57%，温和跟随大盘回调；民营化与股息这条线的资金是配置盘，不是追涨盘，因此只要没有恐慌性抛售，盘口就仍算健康，继续持有。",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "id": 1061,
+   "fill_date": "2027-01-01",
+   "master": "sentiment",
+   "action": "HOLD",
+   "sym": "",
+   "reason": "今天纳指 -1.06%、罗素 -0.96%，而候选里的 HBM +13%、FCX +12.5% 全是铜和贵金属的拥挤追涨筹码；在风险偏好收紧的早盘，追这种最后一棒就是给机构接盘，宁可空着 58 万现金等回落。",
+   "status": "pending",
+   "note": ""
   }
  ],
- "next_order_id": 1054,
+ "next_order_id": 1062,
  "notes": [
   {
    "date": "2026-06-12",
